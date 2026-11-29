@@ -2406,10 +2406,10 @@
     ]
   },
   "alofokeradioshow::eJCJ7SMojz8": {
-    "processed_at": "2026-11-28T21:55:43.410733+00:00",
+    "processed_at": "2026-11-29T01:42:31.191823+00:00",
     "campaign": "alofokeradioshow",
     "title": "LCDA3 MELLAS CONSULTATION SUMMARY 11/28/2026",
-    "attempts": 1,
+    "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "andresaguirreceo::01a200f2-d138-7cc1-b9f2-cfd46e482392": {
@@ -2457,10 +2457,10 @@
     ]
   },
   "escueladenada::Ac0mWhCaOAI": {
-    "processed_at": "2026-11-28T21:55:43.418655+00:00",
+    "processed_at": "2026-11-29T01:42:31.195133+00:00",
     "campaign": "escueladenada",
     "title": "¿Qué artistas podrían llenar el Monumental en Caracas?",
-    "attempts": 1,
+    "attempts": 2,
     "error": "ERROR: [youtube] Ac0mWhCaOAI: Video unavailable. This content isn’t available."
   },
   "jaywheelerpr::01a1add6-9278-7c58-9ec8-68400c480eaf": {
@@ -2778,5 +2778,271 @@
         "score": 9
       }
     ]
+  },
+  "chanty::01a224ba-f550-7fbd-bc32-f62ec4be865e": {
+    "processed_at": "2026-11-29T01:42:31.193548+00:00",
+    "campaign": "chanty",
+    "title": "NOCHE GANGIL",
+    "clips": [
+      {
+        "start": 0.0,
+        "end": 60.0,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 371.07,
+        "end": 396.42,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 837.23,
+        "end": 857.43,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 790.76,
+        "end": 811.35,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1248.87,
+        "end": 1269.51,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "katycardona::01a1ddb3-22b8-72ec-aaf1-9601d33dba25": {
+    "processed_at": "2026-11-29T01:42:31.196620+00:00",
+    "campaign": "katycardona",
+    "title": "Seguimos en las vegas 🔥❤️",
+    "clips": [
+      {
+        "start": 8840.22,
+        "end": 8866.01,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 4895.96,
+        "end": 4918.48,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 5748.07,
+        "end": 5776.73,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 6642.33,
+        "end": 6702.33,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 8236.84,
+        "end": 8257.72,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "lasapaaaaa::01a224c0-6008-7095-8a49-d66d0089e9e3": {
+    "processed_at": "2026-11-29T01:42:31.198170+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "SOLO GRANIZADOS CON LA GANGA",
+    "clips": [
+      {
+        "start": 0.37,
+        "end": 60.37,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 83.86,
+        "end": 104.68,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 112.84,
+        "end": 133.34,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 137.8,
+        "end": 158.38,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 62.08,
+        "end": 82.22,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "reydelacity::01a224db-e300-74fd-a310-6479ddd2609f": {
+    "processed_at": "2026-11-29T01:42:31.199677+00:00",
+    "campaign": "reydelacity",
+    "title": "NTG X REYDELACITY l CONCIERTO EN NYC🏙️",
+    "clips": [
+      {
+        "start": 355.2,
+        "end": 377.15,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 0.56,
+        "end": 34.16,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 174.61,
+        "end": 197.98,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 310.05,
+        "end": 337.52,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 147.07,
+        "end": 168.13,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "soypan::01a1ffda-d188-78bc-ad46-6ede90622c40": {
+    "processed_at": "2026-11-29T01:42:31.201160+00:00",
+    "campaign": "soypan",
+    "title": "STREAM MUY CORTO NO PUDE IR A COLOMBIA :(",
+    "clips": [
+      {
+        "start": 292.5,
+        "end": 319.81,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1280.89,
+        "end": 1302.68,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 339.38,
+        "end": 363.48,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 446.42,
+        "end": 466.44,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1500.92,
+        "end": 1560.92,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "westcol::01a224d8-fcd0-74d0-85ac-e78460700876": {
+    "processed_at": "2026-11-29T01:42:31.202675+00:00",
+    "campaign": "westcol",
+    "title": "NOCHE DE MIERDA CON LA GANGA",
+    "clips": [
+      {
+        "start": 32.04,
+        "end": 92.03999999999999,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 4.0,
+        "end": 28.6,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 427.77,
+        "end": 487.77,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 593.28,
+        "end": 653.28,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 556.59,
+        "end": 593.28,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "willito::01a18b02-c528-7164-8e5d-f5ad5e8889ac": {
+    "processed_at": "2026-11-29T01:42:31.204238+00:00",
+    "campaign": "willito",
+    "title": "FIESTA DE HALLOWEEN CON PUDINES | VEN YA!!",
+    "clips": [
+      {
+        "start": 1325.27,
+        "end": 1346.27,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 676.45,
+        "end": 701.49,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1994.92,
+        "end": 2016.69,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 0.74,
+        "end": 60.74,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 2265.28,
+        "end": 2286.02,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "yt-uclrbnb5::Jy79ujFIWHw": {
+    "processed_at": "2026-11-29T01:42:31.217503+00:00",
+    "campaign": "yt-uclrbnb5",
+    "title": "YOUNG MIKO - DETRÁS DE SU GIRA HISTÓRICA",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
