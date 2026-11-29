@@ -3039,10 +3039,10 @@
     ]
   },
   "yt-uclrbnb5::Jy79ujFIWHw": {
-    "processed_at": "2026-11-29T06:41:05.882357+00:00",
+    "processed_at": "2026-11-29T10:44:58.564937+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "YOUNG MIKO - DETRÁS DE SU GIRA HISTÓRICA",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "chanty::live-chanty-20261129-0129": {
@@ -3937,6 +3937,265 @@
         "end": 60.0,
         "title": "",
         "score": 8
+      }
+    ]
+  },
+  "chanty::01a1d201-c9d8-75e8-89d5-ea15ab8f087d": {
+    "processed_at": "2026-11-29T10:44:58.450435+00:00",
+    "campaign": "chanty",
+    "title": "A DOS DIAS DE LA VICTORIA DE STREAM FIGHTERS | EL #2 DE COLOMBIA ROMPIENDO",
+    "clips": [
+      {
+        "start": 5188.14,
+        "end": 5208.28,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 9986.55,
+        "end": 10006.57,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2208.7,
+        "end": 2229.9,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 880.0,
+        "end": 902.78,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1166.07,
+        "end": 1194.99,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "katycardona::01a1cd46-9f40-7805-93de-5d0902fe50b3": {
+    "processed_at": "2026-11-29T10:44:58.486605+00:00",
+    "campaign": "katycardona",
+    "title": "ESTANOS EN LAS VEGAS 🔥😍",
+    "clips": [
+      {
+        "start": 16020.18,
+        "end": 16043.82,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 16783.61,
+        "end": 16810.2,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 16459.86,
+        "end": 16484.26,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 16909.43,
+        "end": 16942.58,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 14076.17,
+        "end": 14097.89,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lasapaaaaa::01a1e601-efa8-72cf-931a-7afd4507e44a": {
+    "processed_at": "2026-11-29T10:44:58.546567+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "TODA LA GANGA JUNTA POR PRIMERA VEZ",
+    "clips": [
+      {
+        "start": 2194.4,
+        "end": 2216.32,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 116.3,
+        "end": 138.2,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1415.06,
+        "end": 1435.12,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1959.39,
+        "end": 1979.47,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 161.68,
+        "end": 207.16,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "reydelacity::01a1e22f-c968-7250-b79e-2485149bedcd": {
+    "processed_at": "2026-11-29T10:44:58.550226+00:00",
+    "campaign": "reydelacity",
+    "title": "CONTANDO TODO LO QUE PASO EN MI PELEA",
+    "clips": [
+      {
+        "start": 231.38,
+        "end": 253.83,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 3696.75,
+        "end": 3721.41,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 3113.62,
+        "end": 3166.98,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 3184.94,
+        "end": 3206.89,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 194.02,
+        "end": 214.09,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "samulx::01a1d227-8dd0-7be4-ba12-92efa5903f44": {
+    "processed_at": "2026-11-29T10:44:58.553822+00:00",
+    "campaign": "samulx",
+    "title": "CONOCIENDO POR PRIMERA VEZ BOGOTA, ANTES DE MI PELEA",
+    "clips": [
+      {
+        "start": 2710.44,
+        "end": 2732.24,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 7511.57,
+        "end": 7531.59,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 7609.17,
+        "end": 7638.71,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 5316.76,
+        "end": 5376.76,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1873.1,
+        "end": 1901.08,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "soypan::01a1f058-d520-7db4-a553-0ade63c8ad7c": {
+    "processed_at": "2026-11-29T10:44:58.557527+00:00",
+    "campaign": "soypan",
+    "title": "24 HORAS CON LA GANGA EN COLOMBIA",
+    "clips": [
+      {
+        "start": 891.22,
+        "end": 912.7,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 963.52,
+        "end": 983.8,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 916.88,
+        "end": 937.26,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 859.72,
+        "end": 879.76,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1051.78,
+        "end": 1072.0,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "westcol::01a1e6d0-ff78-7a1d-978e-5acf59a5353c": {
+    "processed_at": "2026-11-29T10:44:58.561171+00:00",
+    "campaign": "westcol",
+    "title": "HABLANDO DEL EVENTO",
+    "clips": [
+      {
+        "start": 100.72,
+        "end": 135.97,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 78.94,
+        "end": 100.72,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 27.1,
+        "end": 51.49,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 661.66,
+        "end": 719.78,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1049.69,
+        "end": 1072.55,
+        "title": "",
+        "score": 7
       }
     ]
   }
