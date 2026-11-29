@@ -4725,10 +4725,10 @@
     "note": "recortado en vivo"
   },
   "escueladenada::rv8ANETOwMw": {
-    "processed_at": "2026-11-29T22:09:20.156407+00:00",
+    "processed_at": "2026-11-29T23:09:03.673360+00:00",
     "campaign": "escueladenada",
     "title": "¿Por qué es más fácil resolver problemas ajenos que propios? - EP #777",
-    "attempts": 1,
+    "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "katycardona::01a1a978-ed48-76b7-a5c0-6d0ca2e1fed9": {
@@ -4959,5 +4959,190 @@
     "title": "TERMINANDO GTA 6 PARTE 5 🌆🌴🚘💰 I HOY ES EL DÍA LLEGUEN I REY DEL IRL 👑🇨🇴",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "katycardona::01a1a891-bdb0-7b95-a8c4-931608d44d08": {
+    "processed_at": "2026-11-29T23:09:03.678233+00:00",
+    "campaign": "katycardona",
+    "title": "Baile árabe hoy a mover la cadera mami 😱🔥",
+    "clips": [
+      {
+        "start": 9861.51,
+        "end": 9881.8,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 7272.42,
+        "end": 7332.09,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 7599.95,
+        "end": 7621.31,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 9784.98,
+        "end": 9844.98,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 9754.42,
+        "end": 9784.98,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "reydelacity::01a1997b-5840-7aff-afea-0d517d374cc6": {
+    "processed_at": "2026-11-29T23:09:03.682893+00:00",
+    "campaign": "reydelacity",
+    "title": "MAÑANA ESTAMOS EN COLOMBIA l STAKE",
+    "clips": [
+      {
+        "start": 202.0,
+        "end": 225.31,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 557.04,
+        "end": 581.54,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 87.0,
+        "end": 110.49,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 442.0,
+        "end": 465.46,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 675.34,
+        "end": 699.9,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "samulx::01a1c749-1938-7e25-bb03-9fdd9c2a5589": {
+    "processed_at": "2026-11-29T23:09:03.687425+00:00",
+    "campaign": "samulx",
+    "title": "NO APAGAMOS HASTA PASARNOS EL CUPHEAD DIA 2",
+    "clips": [
+      {
+        "start": 408.27,
+        "end": 456.34,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 34.64,
+        "end": 56.96,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 5039.46,
+        "end": 5077.23,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 177.1,
+        "end": 237.1,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 57.68,
+        "end": 117.68,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "soypan::01a1c8c9-8748-7f6b-9112-ffc5c0563964": {
+    "processed_at": "2026-11-29T23:09:03.691931+00:00",
+    "campaign": "soypan",
+    "title": "Fluyendo con Montoya y Venado en CDMX",
+    "clips": [
+      {
+        "start": 6208.95,
+        "end": 6235.41,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 12845.91,
+        "end": 12868.05,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 10333.38,
+        "end": 10354.3,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 10232.46,
+        "end": 10254.58,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 10192.98,
+        "end": 10222.1,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "westcol::01a1dbe3-2190-7d62-92b5-0511c25da0c7": {
+    "processed_at": "2026-11-29T23:09:03.696464+00:00",
+    "campaign": "westcol",
+    "title": "STREAM FIGHTERS 5",
+    "clips": [
+      {
+        "start": 22851.97,
+        "end": 22872.9,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 21918.17,
+        "end": 21943.48,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 26655.46,
+        "end": 26676.24,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 25648.07,
+        "end": 25698.71,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 23275.08,
+        "end": 23295.73,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
