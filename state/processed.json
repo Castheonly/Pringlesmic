@@ -2741,5 +2741,42 @@
     "title": "SABADO GANGIL",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "samulx::live-samulx-20261129-0033": {
+    "processed_at": "2026-11-29T01:23:40.719593+00:00",
+    "campaign": "samulx",
+    "title": "SABADO GANGIL 2026-11-29 00:33",
+    "clips": [
+      {
+        "start": 401.54,
+        "end": 423.5,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 375.42,
+        "end": 397.38,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 278.99,
+        "end": 301.31,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 318.73,
+        "end": 375.42,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 247.04,
+        "end": 276.47,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
