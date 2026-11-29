@@ -2406,10 +2406,10 @@
     ]
   },
   "alofokeradioshow::eJCJ7SMojz8": {
-    "processed_at": "2026-11-29T01:42:31.191823+00:00",
+    "processed_at": "2026-11-29T06:41:05.856221+00:00",
     "campaign": "alofokeradioshow",
     "title": "LCDA3 MELLAS CONSULTATION SUMMARY 11/28/2026",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "andresaguirreceo::01a200f2-d138-7cc1-b9f2-cfd46e482392": {
@@ -2457,11 +2457,11 @@
     ]
   },
   "escueladenada::Ac0mWhCaOAI": {
-    "processed_at": "2026-11-29T01:42:31.195133+00:00",
+    "processed_at": "2026-11-29T06:41:05.862950+00:00",
     "campaign": "escueladenada",
     "title": "¿Qué artistas podrían llenar el Monumental en Caracas?",
-    "attempts": 2,
-    "error": "ERROR: [youtube] Ac0mWhCaOAI: Video unavailable. This content isn’t available."
+    "attempts": 3,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "jaywheelerpr::01a1add6-9278-7c58-9ec8-68400c480eaf": {
     "processed_at": "2026-11-28T21:55:43.421563+00:00",
@@ -3039,10 +3039,10 @@
     ]
   },
   "yt-uclrbnb5::Jy79ujFIWHw": {
-    "processed_at": "2026-11-29T01:42:31.217503+00:00",
+    "processed_at": "2026-11-29T06:41:05.882357+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "YOUNG MIKO - DETRÁS DE SU GIRA HISTÓRICA",
-    "attempts": 1,
+    "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "chanty::live-chanty-20261129-0129": {
@@ -3717,5 +3717,227 @@
     "title": "Hablemos muy seriamente 😳❤️",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "chanty::01a1d5a5-db38-70e8-b392-f8620d1cab36": {
+    "processed_at": "2026-11-29T06:41:05.859614+00:00",
+    "campaign": "chanty",
+    "title": "PREVIA ANTES DEL PESAJE DE STREAM FIGHTERS 5 🥊",
+    "clips": [
+      {
+        "start": 10501.79,
+        "end": 10561.79,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 7452.06,
+        "end": 7473.64,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 259.0,
+        "end": 319.0,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 6570.24,
+        "end": 6590.68,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1762.03,
+        "end": 1799.16,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lasapaaaaa::01a1f136-e4c8-7e63-912e-ee98c4a650d9": {
+    "processed_at": "2026-11-29T06:41:05.866179+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "48 HORAS CON LA GANGA",
+    "clips": [
+      {
+        "start": 1934.66,
+        "end": 1960.68,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1579.27,
+        "end": 1600.73,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 332.17,
+        "end": 352.25,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 3519.28,
+        "end": 3541.08,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 352.83,
+        "end": 377.21,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "reydelacity::01a1e70c-00f0-70eb-9d73-372f53f6378d": {
+    "processed_at": "2026-11-29T06:41:05.869412+00:00",
+    "campaign": "reydelacity",
+    "title": "CONTANDO TODO LO QUE PASO EN MI PELEA",
+    "clips": [
+      {
+        "start": 8380.92,
+        "end": 8440.92,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 5794.58,
+        "end": 5815.38,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 5667.5,
+        "end": 5688.26,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 8297.58,
+        "end": 8320.14,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 4556.27,
+        "end": 4576.59,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "samulx::01a1e1f0-3410-79ff-9974-23fed858d814": {
+    "processed_at": "2026-11-29T06:41:05.872491+00:00",
+    "campaign": "samulx",
+    "title": "DESPUES DE LA PELEA PASARON MUCHAS COSAS",
+    "clips": [
+      {
+        "start": 384.46,
+        "end": 423.58,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 8009.41,
+        "end": 8031.51,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 453.17,
+        "end": 484.22,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 8043.99,
+        "end": 8098.14,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 8105.56,
+        "end": 8150.4,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "soypan::01a1f683-f308-72cc-9eff-43a5780fecfa": {
+    "processed_at": "2026-11-29T06:41:05.875792+00:00",
+    "campaign": "soypan",
+    "title": "NIÑO RATA JUEGA GTA 6 , REGRESAMOS DE COLOMBIAAA",
+    "clips": [
+      {
+        "start": 22146.09,
+        "end": 22178.13,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 3848.01,
+        "end": 3870.71,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 3819.66,
+        "end": 3844.59,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 3919.7,
+        "end": 3978.54,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 3987.23,
+        "end": 4007.96,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "westcol::01a1f205-0e20-7789-baeb-0a8121624cf7": {
+    "processed_at": "2026-11-29T06:41:05.879090+00:00",
+    "campaign": "westcol",
+    "title": "GTA VI YA ES UNA REALIDAD!",
+    "clips": [
+      {
+        "start": 2339.59,
+        "end": 2396.74,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 521.98,
+        "end": 568.29,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 451.38,
+        "end": 473.26,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 487.01,
+        "end": 512.06,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 0.0,
+        "end": 60.0,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
