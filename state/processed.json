@@ -3451,5 +3451,190 @@
         "score": 5
       }
     ]
+  },
+  "chanty::live-chanty-20261129-0352": {
+    "processed_at": "2026-11-29T04:42:55.111958+00:00",
+    "campaign": "chanty",
+    "title": "TODA LA NOCHE CON LA GANG 💪I KING OF IRL 👑🇨🇴 2026-11-29 03:51",
+    "clips": [
+      {
+        "start": 2248.09,
+        "end": 2269.21,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 357.71,
+        "end": 379.45,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2024.32,
+        "end": 2046.58,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 803.74,
+        "end": 825.26,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 867.04,
+        "end": 887.36,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "katycardona::live-katycardona-20261129-0352": {
+    "processed_at": "2026-11-29T04:42:55.114660+00:00",
+    "campaign": "katycardona",
+    "title": "Hablemos muy seriamente 😳❤️ 2026-11-29 03:51",
+    "clips": [
+      {
+        "start": 2059.23,
+        "end": 2119.23,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1489.2,
+        "end": 1510.32,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1512.66,
+        "end": 1572.66,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1600.82,
+        "end": 1660.82,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 108.0,
+        "end": 134.98,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261129-0352": {
+    "processed_at": "2026-11-29T04:42:55.117241+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "SOLO GRANIZADOS CON LA GANGA 2026-11-29 03:51",
+    "clips": [
+      {
+        "start": 2212.1,
+        "end": 2232.7,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 642.64,
+        "end": 663.76,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 811.32,
+        "end": 832.88,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 865.62,
+        "end": 887.86,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 579.22,
+        "end": 600.62,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261129-0352": {
+    "processed_at": "2026-11-29T04:42:55.119831+00:00",
+    "campaign": "reydelacity",
+    "title": "NTG X REYDELACITY l CONCIERTO EN NYC🏙️ 2026-11-29 03:51",
+    "clips": [
+      {
+        "start": 17.6,
+        "end": 77.6,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1413.16,
+        "end": 1436.78,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 368.46,
+        "end": 389.24,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1914.45,
+        "end": 1935.48,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 657.94,
+        "end": 696.95,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "westcol::live-westcol-20261129-0352": {
+    "processed_at": "2026-11-29T04:42:55.122419+00:00",
+    "campaign": "westcol",
+    "title": "NOCHE DE MIERDA CON LA GANGA 2026-11-29 03:51",
+    "clips": [
+      {
+        "start": 792.44,
+        "end": 814.26,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1991.23,
+        "end": 2011.45,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2199.42,
+        "end": 2221.78,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 843.02,
+        "end": 863.8,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2167.72,
+        "end": 2188.58,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
