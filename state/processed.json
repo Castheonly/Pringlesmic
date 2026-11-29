@@ -3636,5 +3636,79 @@
         "score": 5
       }
     ]
+  },
+  "katycardona::live-katycardona-20261129-0458": {
+    "processed_at": "2026-11-29T05:49:44.429035+00:00",
+    "campaign": "katycardona",
+    "title": "Hablemos muy seriamente 😳❤️ 2026-11-29 04:58",
+    "clips": [
+      {
+        "start": 581.85,
+        "end": 602.85,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 627.98,
+        "end": 656.53,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 607.91,
+        "end": 627.98,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 446.58,
+        "end": 466.98,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1132.32,
+        "end": 1161.16,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261129-0458": {
+    "processed_at": "2026-11-29T05:49:44.431241+00:00",
+    "campaign": "reydelacity",
+    "title": "NTG X REYDELACITY l CONCIERTO EN NYC🏙️ 2026-11-29 04:58",
+    "clips": [
+      {
+        "start": 799.06,
+        "end": 820.62,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1850.82,
+        "end": 1870.88,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 495.09,
+        "end": 515.51,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 822.04,
+        "end": 882.04,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1777.23,
+        "end": 1798.6,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
