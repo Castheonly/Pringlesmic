@@ -4723,5 +4723,197 @@
     "title": "Jugando clubes pro con REAL CHIGORODO",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "escueladenada::rv8ANETOwMw": {
+    "processed_at": "2026-11-29T22:09:20.156407+00:00",
+    "campaign": "escueladenada",
+    "title": "¿Por qué es más fácil resolver problemas ajenos que propios? - EP #777",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "katycardona::01a1a978-ed48-76b7-a5c0-6d0ca2e1fed9": {
+    "processed_at": "2026-11-29T22:09:20.161333+00:00",
+    "campaign": "katycardona",
+    "title": "Baile árabe hoy a mover la cadera mami 😱🔥",
+    "clips": [
+      {
+        "start": 4401.44,
+        "end": 4427.31,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 4519.72,
+        "end": 4579.72,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 434.03,
+        "end": 458.47,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 4642.98,
+        "end": 4664.99,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2495.52,
+        "end": 2516.16,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "reydelacity::01a1a3de-47c0-7836-ad3a-7f6910fa7ca8": {
+    "processed_at": "2026-11-29T22:09:20.165638+00:00",
+    "campaign": "reydelacity",
+    "title": "ESTAMOSS EN COLOMBIAAA l STAKE",
+    "clips": [
+      {
+        "start": 225.12,
+        "end": 249.74,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 106.8,
+        "end": 131.57,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 11809.48,
+        "end": 11830.14,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 249.74,
+        "end": 270.62,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 292.01,
+        "end": 313.19,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "samulx::01a1c796-b468-7ae5-ba29-3f8cd05b7e4d": {
+    "processed_at": "2026-11-29T22:09:20.169887+00:00",
+    "campaign": "samulx",
+    "title": "NO APAGAMOS HASTA PASARNOS EL CUPHEAD DIA 2",
+    "clips": [
+      {
+        "start": 235.0,
+        "end": 255.36,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 140.53,
+        "end": 163.32,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 48.94,
+        "end": 69.36,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 210.54,
+        "end": 231.72,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 104.53,
+        "end": 125.21,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "soypan::01a1cd49-8570-7d64-91af-8d2678d25f42": {
+    "processed_at": "2026-11-29T22:09:20.174162+00:00",
+    "campaign": "soypan",
+    "title": "Fluyendo con Montoya y Venado en CDMX",
+    "clips": [
+      {
+        "start": 17204.31,
+        "end": 17224.58,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 6917.18,
+        "end": 6938.88,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 17899.92,
+        "end": 17924.74,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 17761.81,
+        "end": 17782.11,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 11339.56,
+        "end": 11364.5,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "westcol::01a1dedd-3368-7489-9a54-cad70b4301cf": {
+    "processed_at": "2026-11-29T22:09:20.178487+00:00",
+    "campaign": "westcol",
+    "title": "STREAM FIGHTERS 5 - ENGLISH HIGHLIGHTS",
+    "clips": [
+      {
+        "start": 3110.26,
+        "end": 3132.26,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 4229.79,
+        "end": 4289.79,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 5314.45,
+        "end": 5335.1,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 5646.57,
+        "end": 5667.94,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 4202.41,
+        "end": 4223.11,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
