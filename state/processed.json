@@ -5794,5 +5794,116 @@
         "score": 5
       }
     ]
+  },
+  "katycardona::live-katycardona-20261130-0355": {
+    "processed_at": "2026-11-30T04:43:30.082210+00:00",
+    "campaign": "katycardona",
+    "title": "📷 ¡Dia de Sesión de Fotos con nuestra reina 👑 ¡ 2026-11-30 03:55",
+    "clips": [
+      {
+        "start": 2085.14,
+        "end": 2108.96,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2038.16,
+        "end": 2061.98,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 602.11,
+        "end": 623.46,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2243.84,
+        "end": 2266.0,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2277.12,
+        "end": 2294.16,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261130-0355": {
+    "processed_at": "2026-11-30T04:43:30.087682+00:00",
+    "campaign": "reydelacity",
+    "title": "IRL EN NYC CON STERLYN Y G MONEY 2026-11-30 03:55",
+    "clips": [
+      {
+        "start": 2282.23,
+        "end": 2302.71,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2115.06,
+        "end": 2139.23,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2332.23,
+        "end": 2370.66,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1236.38,
+        "end": 1257.26,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 2380.38,
+        "end": 2397.62,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "soypan::live-soypan-20261130-0355": {
+    "processed_at": "2026-11-30T04:43:30.093894+00:00",
+    "campaign": "soypan",
+    "title": "UBER con Masita y despues TopGolf con @yoloaventuras 2026-11-30 03:55",
+    "clips": [
+      {
+        "start": 2081.33,
+        "end": 2101.69,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 316.45,
+        "end": 337.77,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 161.88,
+        "end": 184.66,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1480.64,
+        "end": 1503.08,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 294.1,
+        "end": 314.25,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
