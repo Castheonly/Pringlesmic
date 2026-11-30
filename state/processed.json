@@ -4725,10 +4725,10 @@
     "note": "recortado en vivo"
   },
   "escueladenada::rv8ANETOwMw": {
-    "processed_at": "2026-11-29T23:09:03.673360+00:00",
+    "processed_at": "2026-11-30T03:11:57.037544+00:00",
     "campaign": "escueladenada",
     "title": "¿Por qué es más fácil resolver problemas ajenos que propios? - EP #777",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "katycardona::01a1a978-ed48-76b7-a5c0-6d0ca2e1fed9": {
@@ -5572,5 +5572,116 @@
     "title": "📷 ¡Dia de Sesión de Fotos con nuestra reina 👑 ¡",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "reydelacity::01a22a33-f978-7ee6-93ad-f9e8072f2b3a": {
+    "processed_at": "2026-11-30T03:11:57.042708+00:00",
+    "campaign": "reydelacity",
+    "title": "INTENTO DE 12 HR EN NYC",
+    "clips": [
+      {
+        "start": 81.71,
+        "end": 110.69,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 205.34,
+        "end": 229.7,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 232.02,
+        "end": 252.05,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 0.11,
+        "end": 21.11,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 157.68,
+        "end": 190.22,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "samulx::01a1c1ee-0138-754b-a67a-47049eb1b331": {
+    "processed_at": "2026-11-30T03:11:57.048770+00:00",
+    "campaign": "samulx",
+    "title": "NO APAGAMOS HASTA PASARNOS EL CUPHEAD",
+    "clips": [
+      {
+        "start": 475.23,
+        "end": 503.67,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 402.95,
+        "end": 442.27,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 370.5,
+        "end": 391.67,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 0.11,
+        "end": 22.51,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 68.52,
+        "end": 93.86,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "westcol::01a1d6d1-5730-791b-8ea0-054fdd46de28": {
+    "processed_at": "2026-11-30T03:11:57.053694+00:00",
+    "campaign": "westcol",
+    "title": "EL PESAJE - STREAM FIGHTERS 5",
+    "clips": [
+      {
+        "start": 10159.32,
+        "end": 10180.94,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 8103.72,
+        "end": 8125.04,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2321.42,
+        "end": 2341.82,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 11138.74,
+        "end": 11163.36,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2418.46,
+        "end": 2439.0,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
