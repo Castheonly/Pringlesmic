@@ -6197,5 +6197,116 @@
         "score": 7
       }
     ]
+  },
+  "chanty::live-chanty-20261130-2215": {
+    "processed_at": "2026-11-30T23:04:24.872032+00:00",
+    "campaign": "chanty",
+    "title": "¡LLEGÓ LA ALBORADA QUERIIIICOOO! 🎇🎄 I COMPRAS NAVIDEÑAS CON MAZZA @mazzatomas Y MI HERMANA🎁 2026-11-30 22:14",
+    "clips": [
+      {
+        "start": 71.08,
+        "end": 91.16,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 684.0,
+        "end": 706.16,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 652.74,
+        "end": 673.78,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 305.1,
+        "end": 325.78,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 345.5,
+        "end": 366.0,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "katycardona::live-katycardona-20261130-2215": {
+    "processed_at": "2026-11-30T23:04:24.876828+00:00",
+    "campaign": "katycardona",
+    "title": "Comprando la decoración de navidad 🎄 stream todo el día ❤️ 2026-11-30 22:14",
+    "clips": [
+      {
+        "start": 234.8,
+        "end": 294.8,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 193.38,
+        "end": 215.27,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1801.66,
+        "end": 1825.95,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1096.86,
+        "end": 1131.18,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1039.66,
+        "end": 1092.96,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "momoladinastia::live-momoladinastia-20261130-2215": {
+    "processed_at": "2026-11-30T23:04:24.881129+00:00",
+    "campaign": "momoladinastia",
+    "title": "QUE SEMANITA POR DIO 2026-11-30 22:14",
+    "clips": [
+      {
+        "start": 1256.86,
+        "end": 1280.86,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 494.06,
+        "end": 515.7,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1281.36,
+        "end": 1305.11,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1204.46,
+        "end": 1226.44,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 146.3,
+        "end": 170.96,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
