@@ -6072,5 +6072,79 @@
         "score": 6
       }
     ]
+  },
+  "katycardona::01a1a38c-8de0-719f-9e87-d7b19be8ce09": {
+    "processed_at": "2026-11-30T07:13:53.897606+00:00",
+    "campaign": "katycardona",
+    "title": "Simulacro Navideño con mi familia ❤️🎄",
+    "clips": [
+      {
+        "start": 950.66,
+        "end": 972.52,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 928.5,
+        "end": 949.28,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 0.5,
+        "end": 60.5,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 773.22,
+        "end": 794.4,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 202.07,
+        "end": 222.19,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "westcol::01a1cd02-2bd0-7c47-a568-db10b8d9da52": {
+    "processed_at": "2026-11-30T07:13:54.021255+00:00",
+    "campaign": "westcol",
+    "title": "W SOUND 11 CON DELAROSE ESCUCHALA YA MISMO",
+    "clips": [
+      {
+        "start": 877.02,
+        "end": 904.02,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 350.08,
+        "end": 376.06,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 302.84,
+        "end": 330.26,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 456.89,
+        "end": 479.29,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 487.29,
+        "end": 547.29,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
