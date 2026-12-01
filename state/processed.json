@@ -7496,5 +7496,42 @@
     "title": "PODCASTEROS VENDEN MÁS QUE ARTISTAS",
     "attempts": 1,
     "error": "ERROR: [youtube] TaefWzpJCxI: This content isn’t available."
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261201-2247": {
+    "processed_at": "2026-12-01T23:36:04.820218+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "ven amor 2026-12-01 22:47",
+    "clips": [
+      {
+        "start": 1288.03,
+        "end": 1313.92,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 587.86,
+        "end": 608.51,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1960.6,
+        "end": 1984.2,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1917.7,
+        "end": 1939.58,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 35.08,
+        "end": 56.76,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
