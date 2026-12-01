@@ -6628,10 +6628,47 @@
     "note": "recortado en vivo"
   },
   "yt-uclrbnb5::PJJLHBkSlI4": {
-    "processed_at": "2026-12-01T01:31:17.142858+00:00",
+    "processed_at": "2026-12-01T02:20:33.102084+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "REAL HASTA LA MUERTE #1 GLOBAL",
-    "attempts": 1,
+    "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "reydelacity::01a22f50-acd0-741f-ae28-23b5b10f6063": {
+    "processed_at": "2026-12-01T02:20:33.095735+00:00",
+    "campaign": "reydelacity",
+    "title": "LLEGO LA MOCHILA SE VIENE MUCHO CONTENIDO",
+    "clips": [
+      {
+        "start": 549.54,
+        "end": 570.77,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 307.61,
+        "end": 332.21,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 425.95,
+        "end": 450.48,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 65.72,
+        "end": 95.55,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 189.72,
+        "end": 213.82,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
