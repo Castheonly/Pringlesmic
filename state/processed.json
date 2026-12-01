@@ -7452,5 +7452,42 @@
     "title": "ven amor",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261201-2155": {
+    "processed_at": "2026-12-01T22:41:26.562569+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "ven amor 2026-12-01 21:55",
+    "clips": [
+      {
+        "start": 75.28,
+        "end": 121.84,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2188.9,
+        "end": 2232.62,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1564.78,
+        "end": 1600.28,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 629.42,
+        "end": 649.66,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2239.96,
+        "end": 2260.79,
+        "title": "",
+        "score": 10
+      }
+    ]
   }
 }
