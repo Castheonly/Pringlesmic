@@ -7336,5 +7336,42 @@
         "score": 8
       }
     ]
+  },
+  "soypan::live-soypan-20261201-0537": {
+    "processed_at": "2026-12-01T06:23:59.151129+00:00",
+    "campaign": "soypan",
+    "title": "STREAM CORTO ME JODI LA CABEZA 2026-12-01 05:37",
+    "clips": [
+      {
+        "start": 1686.96,
+        "end": 1707.52,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 347.7,
+        "end": 368.66,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 995.94,
+        "end": 1017.86,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 321.62,
+        "end": 341.96,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2082.16,
+        "end": 2108.4,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
