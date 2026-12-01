@@ -6456,5 +6456,147 @@
         "score": 9
       }
     ]
+  },
+  "chanty::live-chanty-20261201-0025": {
+    "processed_at": "2026-12-01T01:14:13.206567+00:00",
+    "campaign": "chanty",
+    "title": "¡LLEGÓ LA ALBORADA QUERIIIICOOO!🎇🎄 COMPRAS NAVIDEÑAS CON MAZZA @mazzatomas Y MI HERMANA🎁 MÀS TARDE CON KINGTERO I KING OF IRL 👑🇨🇴 2026-12-01 00:25",
+    "clips": [
+      {
+        "start": 624.94,
+        "end": 644.94,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 51.5,
+        "end": 71.78,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 761.42,
+        "end": 782.71,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 910.58,
+        "end": 931.36,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 821.82,
+        "end": 841.98,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "katycardona::live-katycardona-20261201-0025": {
+    "processed_at": "2026-12-01T01:14:13.210655+00:00",
+    "campaign": "katycardona",
+    "title": "Comprando la decoración de navidad 🎄 stream todo el día ❤️ 2026-12-01 00:25",
+    "clips": [
+      {
+        "start": 664.69,
+        "end": 687.21,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1848.19,
+        "end": 1871.63,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1083.27,
+        "end": 1103.31,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 737.47,
+        "end": 759.15,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1769.27,
+        "end": 1790.59,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "momoladinastia::live-momoladinastia-20261201-0025": {
+    "processed_at": "2026-12-01T01:14:13.214517+00:00",
+    "campaign": "momoladinastia",
+    "title": "QUE SEMANITA POR DIO 2026-12-01 00:25",
+    "clips": [
+      {
+        "start": 2344.57,
+        "end": 2366.03,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 504.74,
+        "end": 531.87,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2264.35,
+        "end": 2285.59,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 89.86,
+        "end": 113.5,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 67.56,
+        "end": 89.86,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "samulx::live-samulx-20261201-0025": {
+    "processed_at": "2026-12-01T01:14:13.218336+00:00",
+    "campaign": "samulx",
+    "title": "PUNTUANDO ARBOLES, PINTAS Y SETUP NAVIDEÑOS CON RETORNA 2026-12-01 00:25",
+    "clips": [
+      {
+        "start": 0.0,
+        "end": 28.8,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 50.02,
+        "end": 75.91,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 75.91,
+        "end": 98.43,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 105.92,
+        "end": 126.65,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
