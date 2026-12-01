@@ -7394,5 +7394,42 @@
     "title": "DIA DE PLAYOFFS!!!",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "soypan::live-soypan-20261201-0629": {
+    "processed_at": "2026-12-01T06:54:21.472372+00:00",
+    "campaign": "soypan",
+    "title": "STREAM CORTO ME JODI LA CABEZA 2026-12-01 06:29",
+    "clips": [
+      {
+        "start": 875.5,
+        "end": 905.54,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 211.25,
+        "end": 246.04,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 409.95,
+        "end": 448.47,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 845.68,
+        "end": 865.97,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 596.85,
+        "end": 624.94,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
