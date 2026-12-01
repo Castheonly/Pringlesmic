@@ -6155,10 +6155,10 @@
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "yt-uclrbnb5::AJiJ9Kebo5Q": {
-    "processed_at": "2026-11-30T20:53:53.277112+00:00",
+    "processed_at": "2026-12-01T10:40:48.140651+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "WeGotKicks - PELEA, PELO DE CHENTE y GTA",
-    "attempts": 1,
+    "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "chanty::live-chanty-20261130-2120": {
