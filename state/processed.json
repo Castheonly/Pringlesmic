@@ -6628,10 +6628,10 @@
     "note": "recortado en vivo"
   },
   "yt-uclrbnb5::PJJLHBkSlI4": {
-    "processed_at": "2026-12-01T02:20:33.102084+00:00",
+    "processed_at": "2026-12-01T06:30:47.683767+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "REAL HASTA LA MUERTE #1 GLOBAL",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "reydelacity::01a22f50-acd0-741f-ae28-23b5b10f6063": {
