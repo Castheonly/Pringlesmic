@@ -7431,5 +7431,19 @@
         "score": 7
       }
     ]
+  },
+  "escueladenada::JPi8eYlewvY": {
+    "processed_at": "2026-12-01T19:23:01.958028+00:00",
+    "campaign": "escueladenada",
+    "title": "¿No estresarse es la clave para vivir más de 100 años?",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "yt-uclrbnb5::lyQNwDQSB-s": {
+    "processed_at": "2026-12-01T19:23:01.963382+00:00",
+    "campaign": "yt-uclrbnb5",
+    "title": "MAIKY NOS DEBE DINERO",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
