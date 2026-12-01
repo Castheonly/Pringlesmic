@@ -6670,5 +6670,79 @@
         "score": 7
       }
     ]
+  },
+  "chanty::live-chanty-20261201-0129": {
+    "processed_at": "2026-12-01T02:16:52.661895+00:00",
+    "campaign": "chanty",
+    "title": "¡LLEGÓ LA ALBORADA QUERIIIICOOO!🎇🎄 COMPRAS NAVIDEÑAS CON MAZZA @mazzatomas Y MI HERMANA🎁 MÀS TARDE CON KINGTERO I KING OF IRL 👑🇨🇴 2026-12-01 01:29",
+    "clips": [
+      {
+        "start": 1106.42,
+        "end": 1131.18,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1067.5,
+        "end": 1087.68,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1919.38,
+        "end": 1939.38,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 901.58,
+        "end": 921.96,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1939.38,
+        "end": 1959.91,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "katycardona::live-katycardona-20261201-0129": {
+    "processed_at": "2026-12-01T02:16:52.666831+00:00",
+    "campaign": "katycardona",
+    "title": "Comprando la decoración de navidad 🎄 stream todo el día ❤️ 2026-12-01 01:29",
+    "clips": [
+      {
+        "start": 109.36,
+        "end": 130.88,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 62.47,
+        "end": 84.78,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 517.32,
+        "end": 577.32,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 17.68,
+        "end": 41.6,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 130.88,
+        "end": 190.88,
+        "title": "",
+        "score": 10
+      }
+    ]
   }
 }
