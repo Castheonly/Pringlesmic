@@ -6744,5 +6744,190 @@
         "score": 10
       }
     ]
+  },
+  "bigligas::live-bigligas-20261201-0227": {
+    "processed_at": "2026-12-01T03:15:34.526135+00:00",
+    "campaign": "bigligas",
+    "title": "DIA DE PLAYOFFS!!! 2026-12-01 02:27",
+    "clips": [
+      {
+        "start": 2012.32,
+        "end": 2035.04,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1288.32,
+        "end": 1308.68,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1259.88,
+        "end": 1279.96,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 649.79,
+        "end": 671.71,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1145.44,
+        "end": 1201.98,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "chanty::live-chanty-20261201-0227": {
+    "processed_at": "2026-12-01T03:15:34.531336+00:00",
+    "campaign": "chanty",
+    "title": "¡LLEGÓ LA ALBORADA QUERIIIICOOO!🎇🎄 COMPRAS NAVIDEÑAS CON MAZZA @mazzatomas Y MI HERMANA🎁 MÀS TARDE CON KINGTERO I KING OF IRL 👑🇨🇴 2026-12-01 02:27",
+    "clips": [
+      {
+        "start": 1057.89,
+        "end": 1089.0,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1128.74,
+        "end": 1151.77,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1407.95,
+        "end": 1428.98,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2233.05,
+        "end": 2253.43,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1689.46,
+        "end": 1713.66,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "katycardona::live-katycardona-20261201-0227": {
+    "processed_at": "2026-12-01T03:15:34.536073+00:00",
+    "campaign": "katycardona",
+    "title": "Comprando la decoración de navidad 🎄 stream todo el día ❤️ 2026-12-01 02:27",
+    "clips": [
+      {
+        "start": 2042.51,
+        "end": 2065.71,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1965.0,
+        "end": 1987.94,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1706.12,
+        "end": 1731.54,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1683.5,
+        "end": 1704.65,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2259.34,
+        "end": 2305.97,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261201-0227": {
+    "processed_at": "2026-12-01T03:15:34.540780+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "SOLO GRANIZADOS CON LA GANGA 2026-12-01 02:27",
+    "clips": [
+      {
+        "start": 1348.18,
+        "end": 1373.25,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1114.7,
+        "end": 1136.78,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1687.86,
+        "end": 1707.98,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2222.84,
+        "end": 2243.62,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1714.62,
+        "end": 1746.48,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261201-0227": {
+    "processed_at": "2026-12-01T03:15:34.545715+00:00",
+    "campaign": "reydelacity",
+    "title": "LLEGO LA MOCHILA SE VIENE MUCHO CONTENIDO 2026-12-01 02:27",
+    "clips": [
+      {
+        "start": 891.56,
+        "end": 912.9,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 959.92,
+        "end": 1019.92,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1179.86,
+        "end": 1199.96,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1520.4,
+        "end": 1568.74,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1445.42,
+        "end": 1473.38,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
