@@ -8456,5 +8456,42 @@
     "title": "CANCELARON A CARLOS MERCADER Y PEDRO SÁNCHEZ",
     "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261202-2215": {
+    "processed_at": "2026-12-02T23:15:47.454354+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "STREAM CON DAREN Y MAZZA EN MEDELLIN 2026-12-02 22:15",
+    "clips": [
+      {
+        "start": 1580.04,
+        "end": 1640.04,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1770.23,
+        "end": 1790.3,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1240.65,
+        "end": 1264.29,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1433.96,
+        "end": 1486.06,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1799.09,
+        "end": 1821.19,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
