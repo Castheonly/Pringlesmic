@@ -8035,5 +8035,116 @@
         "score": 8
       }
     ]
+  },
+  "bigligas::live-bigligas-20261202-0353": {
+    "processed_at": "2026-12-02T04:40:05.636169+00:00",
+    "campaign": "bigligas",
+    "title": "FINALES FCI!!! 2026-12-02 03:53",
+    "clips": [
+      {
+        "start": 1697.85,
+        "end": 1720.42,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 986.67,
+        "end": 1042.33,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1900.53,
+        "end": 1921.45,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1659.22,
+        "end": 1679.81,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 602.16,
+        "end": 629.61,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261202-0353": {
+    "processed_at": "2026-12-02T04:40:05.641204+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "IRL CON MAZZA Y DAREN 2026-12-02 03:53",
+    "clips": [
+      {
+        "start": 788.52,
+        "end": 810.14,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 369.12,
+        "end": 389.12,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 740.95,
+        "end": 771.58,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 15.03,
+        "end": 35.92,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 674.73,
+        "end": 697.13,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "soypan::live-soypan-20261202-0353": {
+    "processed_at": "2026-12-02T04:40:05.646086+00:00",
+    "campaign": "soypan",
+    "title": "IRL Cocinando con AndyBatiz y Kat 2026-12-02 03:53",
+    "clips": [
+      {
+        "start": 473.06,
+        "end": 493.88,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 444.42,
+        "end": 465.67,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 493.88,
+        "end": 553.88,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 386.71,
+        "end": 409.79,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 218.12,
+        "end": 239.62,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
