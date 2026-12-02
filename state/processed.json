@@ -8442,5 +8442,19 @@
         "score": 9
       }
     ]
+  },
+  "escueladenada::LEt6CiEleeY": {
+    "processed_at": "2026-12-02T19:24:12.819614+00:00",
+    "campaign": "escueladenada",
+    "title": "La alta cocina vs los gustos cotidianos  - EP #778",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "yt-uclrbnb5::jXLTHdmA434": {
+    "processed_at": "2026-12-02T19:24:12.827974+00:00",
+    "campaign": "yt-uclrbnb5",
+    "title": "CANCELARON A CARLOS MERCADER Y PEDRO SÁNCHEZ",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
