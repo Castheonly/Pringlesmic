@@ -7433,10 +7433,10 @@
     ]
   },
   "escueladenada::JPi8eYlewvY": {
-    "processed_at": "2026-12-01T23:03:52.704325+00:00",
+    "processed_at": "2026-12-02T02:49:42.101597+00:00",
     "campaign": "escueladenada",
     "title": "¿No estresarse es la clave para vivir más de 100 años?",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "yt-uclrbnb5::lyQNwDQSB-s": {
@@ -7491,11 +7491,11 @@
     ]
   },
   "yt-uclrbnb5::TaefWzpJCxI": {
-    "processed_at": "2026-12-01T23:03:52.711172+00:00",
+    "processed_at": "2026-12-02T02:49:42.105730+00:00",
     "campaign": "yt-uclrbnb5",
-    "title": "PODCASTEROS VENDEN MÁS QUE ARTISTAS",
-    "attempts": 1,
-    "error": "ERROR: [youtube] TaefWzpJCxI: This content isn’t available."
+    "title": "GUERRA DE LOS PODCASTS",
+    "attempts": 2,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "lasapaaaaa::live-lasapaaaaa-20261201-2247": {
     "processed_at": "2026-12-01T23:36:04.820218+00:00",
