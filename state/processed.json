@@ -7755,5 +7755,153 @@
         "score": 9
       }
     ]
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261202-0145": {
+    "processed_at": "2026-12-02T02:32:37.104217+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "visitando mis negocios en IRL 2026-12-02 01:45",
+    "clips": [
+      {
+        "start": 748.71,
+        "end": 769.05,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 85.9,
+        "end": 106.44,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 592.18,
+        "end": 612.9,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 456.58,
+        "end": 476.98,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 791.23,
+        "end": 851.23,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "bigligas::live-bigligas-20261202-0145": {
+    "processed_at": "2026-12-02T02:32:37.109698+00:00",
+    "campaign": "bigligas",
+    "title": "AVANZANDO EN GTA VI!!! 2026-12-02 01:45",
+    "clips": [
+      {
+        "start": 2183.26,
+        "end": 2207.91,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1969.96,
+        "end": 1993.31,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1687.02,
+        "end": 1747.02,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2024.23,
+        "end": 2044.33,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1993.33,
+        "end": 2015.57,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261202-0145": {
+    "processed_at": "2026-12-02T02:32:37.137958+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "IRL CON MAZZA Y DAREN 2026-12-02 01:45",
+    "clips": [
+      {
+        "start": 238.46,
+        "end": 258.75,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 304.06,
+        "end": 324.12,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2328.76,
+        "end": 2349.64,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1608.0,
+        "end": 1628.08,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 948.98,
+        "end": 969.62,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "soypan::live-soypan-20261202-0145": {
+    "processed_at": "2026-12-02T02:32:37.143338+00:00",
+    "campaign": "soypan",
+    "title": "MINECRAFT MINECRAFT MINECRAFT MINECRAFT MINECRAFT MINECRAFT MINECRAFT MINECRAFT MINECRAFT MINECRAFT MINECRAFT MINECRAFT MINECRAFT 2026-12-02 01:45",
+    "clips": [
+      {
+        "start": 59.0,
+        "end": 88.68,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 92.54,
+        "end": 128.44,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 9.27,
+        "end": 37.72,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 215.78,
+        "end": 237.14,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 188.68,
+        "end": 215.44,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
