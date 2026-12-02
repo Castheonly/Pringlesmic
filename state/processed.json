@@ -8220,5 +8220,79 @@
         "score": 6
       }
     ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261202-0554": {
+    "processed_at": "2026-12-02T06:43:32.895066+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "STREAM CON DAREN Y MAZZA EN MEDELLIN 2026-12-02 05:54",
+    "clips": [
+      {
+        "start": 1499.05,
+        "end": 1519.91,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1857.95,
+        "end": 1878.47,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1824.63,
+        "end": 1845.07,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2138.92,
+        "end": 2165.54,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1362.76,
+        "end": 1383.62,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "soypan::live-soypan-20261202-0554": {
+    "processed_at": "2026-12-02T06:43:32.901827+00:00",
+    "campaign": "soypan",
+    "title": "IRL Cocinando con AndyBatiz y Kat 2026-12-02 05:54",
+    "clips": [
+      {
+        "start": 2226.3,
+        "end": 2250.5,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2183.14,
+        "end": 2203.64,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1911.56,
+        "end": 1944.8,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 378.76,
+        "end": 400.19,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1167.81,
+        "end": 1227.81,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
