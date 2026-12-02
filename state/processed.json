@@ -7924,5 +7924,116 @@
     "title": "FINALES FCI!!!",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "bigligas::live-bigligas-20261202-0248": {
+    "processed_at": "2026-12-02T03:37:51.259279+00:00",
+    "campaign": "bigligas",
+    "title": "FINALES FCI!!! 2026-12-02 02:48",
+    "clips": [
+      {
+        "start": 719.69,
+        "end": 743.23,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1575.26,
+        "end": 1600.82,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 534.39,
+        "end": 555.02,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1015.72,
+        "end": 1040.68,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1787.63,
+        "end": 1815.71,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261202-0248": {
+    "processed_at": "2026-12-02T03:37:51.266371+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "IRL CON MAZZA Y DAREN 2026-12-02 02:48",
+    "clips": [
+      {
+        "start": 712.08,
+        "end": 733.05,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 738.76,
+        "end": 798.76,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 220.23,
+        "end": 246.17,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 622.5,
+        "end": 645.9,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 272.75,
+        "end": 293.02,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "soypan::live-soypan-20261202-0248": {
+    "processed_at": "2026-12-02T03:37:51.273166+00:00",
+    "campaign": "soypan",
+    "title": "MINECRAFT MINECRAFT MINECRAFT MINECRAFT MINECRAFT MINECRAFT MINECRAFT MINECRAFT MINECRAFT MINECRAFT MINECRAFT MINECRAFT MINECRAFT 2026-12-02 02:48",
+    "clips": [
+      {
+        "start": 199.48,
+        "end": 259.48,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1656.48,
+        "end": 1679.19,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 354.1,
+        "end": 375.74,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1681.51,
+        "end": 1711.22,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1724.6,
+        "end": 1747.78,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
