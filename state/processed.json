@@ -7533,5 +7533,79 @@
         "score": 9
       }
     ]
+  },
+  "bigligas::live-bigligas-20261201-2341": {
+    "processed_at": "2026-12-02T00:30:01.837434+00:00",
+    "campaign": "bigligas",
+    "title": "AVANZANDO EN GTA VI!!! 2026-12-01 23:41",
+    "clips": [
+      {
+        "start": 1183.98,
+        "end": 1204.68,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 53.44,
+        "end": 88.45,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 6.9,
+        "end": 30.49,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1821.11,
+        "end": 1845.67,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 427.21,
+        "end": 449.0,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261201-2341": {
+    "processed_at": "2026-12-02T00:30:01.842085+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "ven amor 2026-12-01 23:41",
+    "clips": [
+      {
+        "start": 1708.09,
+        "end": 1729.43,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1390.9,
+        "end": 1411.08,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1790.87,
+        "end": 1811.35,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1901.44,
+        "end": 1926.94,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1950.68,
+        "end": 1971.45,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
