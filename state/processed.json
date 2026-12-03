@@ -8444,10 +8444,10 @@
     ]
   },
   "escueladenada::LEt6CiEleeY": {
-    "processed_at": "2026-12-02T21:39:02.636195+00:00",
+    "processed_at": "2026-12-03T02:50:16.406782+00:00",
     "campaign": "escueladenada",
     "title": "La alta cocina vs los gustos cotidianos  - EP #778",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "yt-uclrbnb5::jXLTHdmA434": {
@@ -8817,5 +8817,49 @@
     "title": "FELIZ DICIEMBRE! MAÑANA EMPIEZA NAVIGANG",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "bigligas::01a23997-a810-780a-b440-7740628ccec7": {
+    "processed_at": "2026-12-03T02:50:16.400213+00:00",
+    "campaign": "bigligas",
+    "title": "FINALES FINALES DE FC 27I!!!",
+    "clips": [
+      {
+        "start": 2004.2,
+        "end": 2026.62,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2326.25,
+        "end": 2346.77,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2191.02,
+        "end": 2213.2,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1911.68,
+        "end": 1931.9,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1774.56,
+        "end": 1800.75,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "yt-uclrbnb5::ehww7Gv6GSU": {
+    "processed_at": "2026-12-03T02:50:16.412572+00:00",
+    "campaign": "yt-uclrbnb5",
+    "title": "JON Z QUIERE DARLE UN PUÑO A CHENTE (Y SE EMBRIAGA EN PLENO PODCAST)",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
