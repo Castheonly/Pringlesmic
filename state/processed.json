@@ -9312,5 +9312,79 @@
         "score": 8
       }
     ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261203-0743": {
+    "processed_at": "2026-12-03T08:30:30.619327+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "IRL CON SAMI, DAREN Y MAZZA EN MEDELLIN 2026-12-03 07:43",
+    "clips": [
+      {
+        "start": 63.16,
+        "end": 91.24,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 833.49,
+        "end": 857.75,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 857.75,
+        "end": 879.35,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 351.06,
+        "end": 371.88,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 959.68,
+        "end": 980.4,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lonche::live-lonche-20261203-0743": {
+    "processed_at": "2026-12-03T08:30:30.627802+00:00",
+    "campaign": "lonche",
+    "title": "TODA LA VERDAD SOBRE MI ARRESTO… MI ÚLTIMO STREAM. 2026-12-03 07:43",
+    "clips": [
+      {
+        "start": 1980.55,
+        "end": 2002.51,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1760.48,
+        "end": 1781.06,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2005.25,
+        "end": 2025.81,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 620.02,
+        "end": 640.24,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1790.5,
+        "end": 1811.06,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
