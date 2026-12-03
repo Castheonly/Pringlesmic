@@ -8493,5 +8493,79 @@
         "score": 7
       }
     ]
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261202-2321": {
+    "processed_at": "2026-12-03T00:10:56.152808+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "APRENDIENDO ACERCA DE LA INTELIGENCIA FINANCIERA 2026-12-02 23:21",
+    "clips": [
+      {
+        "start": 2049.75,
+        "end": 2072.33,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 464.3,
+        "end": 485.08,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 381.5,
+        "end": 402.7,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1129.14,
+        "end": 1149.38,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1453.0,
+        "end": 1475.02,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261202-2321": {
+    "processed_at": "2026-12-03T00:10:56.161335+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "IRL CON SAMI, DAREN Y MAZZA EN MEDELLIN 2026-12-02 23:21",
+    "clips": [
+      {
+        "start": 1408.78,
+        "end": 1434.31,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 35.0,
+        "end": 55.42,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1226.5,
+        "end": 1286.5,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1897.08,
+        "end": 1918.28,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 128.92,
+        "end": 149.98,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
