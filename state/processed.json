@@ -8972,5 +8972,116 @@
         "score": 6
       }
     ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261203-0335": {
+    "processed_at": "2026-12-03T04:23:59.700280+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "IRL CON SAMI, DAREN Y MAZZA EN MEDELLIN 2026-12-03 03:35",
+    "clips": [
+      {
+        "start": 1853.5,
+        "end": 1877.57,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1018.26,
+        "end": 1039.04,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 179.1,
+        "end": 201.95,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 669.35,
+        "end": 691.71,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 890.0,
+        "end": 950.0,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "lonche::live-lonche-20261203-0335": {
+    "processed_at": "2026-12-03T04:23:59.706473+00:00",
+    "campaign": "lonche",
+    "title": "TODA LA VERDAD SOBRE MI ARRESTO… MI ÚLTIMO STREAM. 2026-12-03 03:35",
+    "clips": [
+      {
+        "start": 2293.12,
+        "end": 2314.3,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 83.4,
+        "end": 104.18,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 222.85,
+        "end": 243.71,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1164.08,
+        "end": 1185.44,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 31.3,
+        "end": 51.8,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "willito::live-willito-20261203-0335": {
+    "processed_at": "2026-12-03T04:23:59.711707+00:00",
+    "campaign": "willito",
+    "title": "72 HORAS CON LA GANGA DIA 3/4 2026-12-03 03:35",
+    "clips": [
+      {
+        "start": 1742.42,
+        "end": 1763.04,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1160.89,
+        "end": 1181.35,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 204.77,
+        "end": 229.23,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1131.51,
+        "end": 1152.09,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 173.11,
+        "end": 204.77,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
