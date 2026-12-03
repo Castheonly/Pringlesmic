@@ -9717,5 +9717,42 @@
         "score": 7
       }
     ]
+  },
+  "samulx::live-samulx-20261203-2112": {
+    "processed_at": "2026-12-03T21:58:55.100437+00:00",
+    "campaign": "samulx",
+    "title": "NAVIGANG DIA 1 2026-12-03 21:12",
+    "clips": [
+      {
+        "start": 1059.49,
+        "end": 1081.65,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 419.47,
+        "end": 439.75,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2153.59,
+        "end": 2174.59,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 26.32,
+        "end": 47.72,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 354.84,
+        "end": 390.5,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
