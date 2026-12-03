@@ -9652,5 +9652,33 @@
         "score": 7
       }
     ]
+  },
+  "chanty::01a23d52-5a68-7ef9-9aa7-dcbdca164c2c": {
+    "processed_at": "2026-12-03T20:14:32.571834+00:00",
+    "campaign": "chanty",
+    "title": "NAVIGANG DÍA 1 🎅🎄I LOS REYES DEL STREAM 🇨🇴🇻🇪 🇦🇷 🇩🇴I @Samulx @LaSapaaaaa @Westcol @Reydelacity @mazzatomas",
+    "clips": [],
+    "note": "recortado en vivo"
+  },
+  "lasapaaaaa::01a23d53-3140-7f15-bdd5-cf6889ae036a": {
+    "processed_at": "2026-12-03T20:14:32.830058+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NAVIGANG DIA 1",
+    "clips": [],
+    "note": "recortado en vivo"
+  },
+  "reydelacity::01a23d55-4480-7f68-aa39-2bc37c359fc4": {
+    "processed_at": "2026-12-03T20:14:37.272571+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DIA #1/15 | 🎄 La Ganga 🔥",
+    "clips": [],
+    "note": "recortado en vivo"
+  },
+  "samulx::01a23d52-71d8-7495-846d-567a9fef991c": {
+    "processed_at": "2026-12-03T20:14:38.458501+00:00",
+    "campaign": "samulx",
+    "title": "NAVIGANG DIA 1",
+    "clips": [],
+    "note": "recortado en vivo"
   }
 }
