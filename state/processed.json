@@ -9680,5 +9680,42 @@
     "title": "NAVIGANG DIA 1",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "samulx::live-samulx-20261203-2014": {
+    "processed_at": "2026-12-03T21:07:04.818632+00:00",
+    "campaign": "samulx",
+    "title": "NAVIGANG DIA 1 2026-12-03 20:14",
+    "clips": [
+      {
+        "start": 1520.37,
+        "end": 1541.36,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1316.02,
+        "end": 1344.02,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1353.63,
+        "end": 1413.63,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1493.02,
+        "end": 1513.78,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2043.72,
+        "end": 2086.29,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
