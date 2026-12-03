@@ -9238,5 +9238,79 @@
     "title": "72 HORAS CON LA GANGA DIA 3/4",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261203-0643": {
+    "processed_at": "2026-12-03T07:32:24.331621+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "IRL CON SAMI, DAREN Y MAZZA EN MEDELLIN 2026-12-03 06:43",
+    "clips": [
+      {
+        "start": 1083.02,
+        "end": 1122.56,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 920.77,
+        "end": 941.73,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 98.59,
+        "end": 157.36,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 833.0,
+        "end": 853.16,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1477.87,
+        "end": 1502.44,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "lonche::live-lonche-20261203-0643": {
+    "processed_at": "2026-12-03T07:32:24.340124+00:00",
+    "campaign": "lonche",
+    "title": "TODA LA VERDAD SOBRE MI ARRESTO… MI ÚLTIMO STREAM. 2026-12-03 06:43",
+    "clips": [
+      {
+        "start": 1557.06,
+        "end": 1578.26,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2268.28,
+        "end": 2289.18,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 257.3,
+        "end": 279.76,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1860.92,
+        "end": 1886.32,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1895.86,
+        "end": 1917.36,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
