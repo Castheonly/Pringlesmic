@@ -9423,5 +9423,42 @@
         "score": 7
       }
     ]
+  },
+  "lonche::live-lonche-20261203-0933": {
+    "processed_at": "2026-12-03T10:23:59.187420+00:00",
+    "campaign": "lonche",
+    "title": "TODA LA VERDAD SOBRE MI ARRESTO… MI ÚLTIMO STREAM. 2026-12-03 09:33",
+    "clips": [
+      {
+        "start": 1575.02,
+        "end": 1597.92,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 469.71,
+        "end": 529.71,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1531.71,
+        "end": 1552.56,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 416.84,
+        "end": 438.14,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1494.61,
+        "end": 1524.77,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
