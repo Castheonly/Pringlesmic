@@ -9571,5 +9571,42 @@
         "score": 10
       }
     ]
+  },
+  "lonche::live-lonche-20261203-1230": {
+    "processed_at": "2026-12-03T12:44:13.144119+00:00",
+    "campaign": "lonche",
+    "title": "STAKE CHILL !stake 2026-12-03 12:30",
+    "clips": [
+      {
+        "start": 283.37,
+        "end": 305.63,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 83.94,
+        "end": 104.85,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 546.04,
+        "end": 566.91,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 498.91,
+        "end": 519.82,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 467.21,
+        "end": 489.41,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
