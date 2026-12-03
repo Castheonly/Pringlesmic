@@ -8856,10 +8856,10 @@
     ]
   },
   "yt-uclrbnb5::ehww7Gv6GSU": {
-    "processed_at": "2026-12-03T06:44:45.243183+00:00",
+    "processed_at": "2026-12-03T11:39:20.787320+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "JON Z QUIERE DARLE UN PUÑO A CHENTE (Y SE EMBRIAGA EN PLENO PODCAST)",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "bigligas::live-bigligas-20261203-0231": {
@@ -9495,6 +9495,43 @@
         "end": 347.46,
         "title": "",
         "score": 6
+      }
+    ]
+  },
+  "soypan::01a23abe-2e80-741a-aad0-5968f7475618": {
+    "processed_at": "2026-12-03T11:39:20.781440+00:00",
+    "campaign": "soypan",
+    "title": "IRL CON LONCHE, JELTY Y WILLITO",
+    "clips": [
+      {
+        "start": 9104.18,
+        "end": 9149.46,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 12659.4,
+        "end": 12687.66,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 4855.02,
+        "end": 4878.51,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 4761.09,
+        "end": 4781.39,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 12632.48,
+        "end": 12654.0,
+        "title": "",
+        "score": 7
       }
     ]
   }
