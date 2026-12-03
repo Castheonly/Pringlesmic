@@ -8861,5 +8861,116 @@
     "title": "JON Z QUIERE DARLE UN PUÑO A CHENTE (Y SE EMBRIAGA EN PLENO PODCAST)",
     "attempts": 1,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "bigligas::live-bigligas-20261203-0231": {
+    "processed_at": "2026-12-03T03:19:55.454529+00:00",
+    "campaign": "bigligas",
+    "title": "FINALES FINALES DE FC 27I!!! 2026-12-03 02:31",
+    "clips": [
+      {
+        "start": 777.02,
+        "end": 825.34,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 581.96,
+        "end": 604.16,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 698.4,
+        "end": 720.04,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 676.42,
+        "end": 696.88,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 911.59,
+        "end": 932.41,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261203-0231": {
+    "processed_at": "2026-12-03T03:19:55.460301+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "IRL CON SAMI, DAREN Y MAZZA EN MEDELLIN 2026-12-03 02:31",
+    "clips": [
+      {
+        "start": 2343.8,
+        "end": 2366.48,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2283.4,
+        "end": 2310.98,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2319.8,
+        "end": 2343.8,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2110.93,
+        "end": 2155.29,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 841.14,
+        "end": 863.7,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lonche::live-lonche-20261203-0231": {
+    "processed_at": "2026-12-03T03:19:55.465350+00:00",
+    "campaign": "lonche",
+    "title": "TODA LA VERDAD SOBRE MI ARRESTO… MI ÚLTIMO STREAM. 2026-12-03 02:31",
+    "clips": [
+      {
+        "start": 539.66,
+        "end": 559.93,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 514.2,
+        "end": 537.4,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 605.72,
+        "end": 634.64,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 457.54,
+        "end": 505.24,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1350.4,
+        "end": 1410.4,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
