@@ -10523,5 +10523,79 @@
         "score": 8
       }
     ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261204-0800": {
+    "processed_at": "2026-12-04T08:49:28.736826+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NAVIGANG DIA 1 2026-12-04 08:00",
+    "clips": [
+      {
+        "start": 545.22,
+        "end": 571.58,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1903.14,
+        "end": 1924.02,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 258.62,
+        "end": 287.42,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1371.68,
+        "end": 1393.22,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1685.38,
+        "end": 1720.9,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lonche::live-lonche-20261204-0800": {
+    "processed_at": "2026-12-04T08:49:28.745265+00:00",
+    "campaign": "lonche",
+    "title": "IRL CON JELTY, PAN Y TIGER 2026-12-04 08:00",
+    "clips": [
+      {
+        "start": 1435.19,
+        "end": 1456.19,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2275.46,
+        "end": 2296.5,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 160.77,
+        "end": 181.85,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1113.9,
+        "end": 1136.5,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 70.64,
+        "end": 92.04,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
