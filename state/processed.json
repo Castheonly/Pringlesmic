@@ -9859,5 +9859,86 @@
         "score": 8
       }
     ]
+  },
+  "lonche::01a23e6b-6f70-7c90-bf16-5f66ee8fb480": {
+    "processed_at": "2026-12-04T01:13:05.273849+00:00",
+    "campaign": "lonche",
+    "title": "IRL CON JELTY, PAN Y TIGER",
+    "clips": [
+      {
+        "start": 241.83,
+        "end": 262.28,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1017.91,
+        "end": 1039.91,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 393.52,
+        "end": 414.08,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 896.89,
+        "end": 917.39,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 565.71,
+        "end": 586.84,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "soypan::01a23e60-7ac0-7036-a6d8-abfd4163dc2a": {
+    "processed_at": "2026-12-04T01:13:05.280452+00:00",
+    "campaign": "soypan",
+    "title": "IRL CON LONCHE, JELTY Y WILLITO",
+    "clips": [
+      {
+        "start": 873.62,
+        "end": 895.12,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 683.5,
+        "end": 705.42,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 946.28,
+        "end": 967.1,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1764.99,
+        "end": 1785.94,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 619.1,
+        "end": 639.94,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "yt-uclrbnb5::D5-5ypYqQco": {
+    "processed_at": "2026-12-04T01:13:05.286523+00:00",
+    "campaign": "yt-uclrbnb5",
+    "title": "EL POKéMON MÁS COTIZADO: RAMBO BORICUA",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
