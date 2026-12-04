@@ -9954,5 +9954,116 @@
         "score": 7
       }
     ]
+  },
+  "katycardona::live-katycardona-20261204-0148": {
+    "processed_at": "2026-12-04T02:39:17.332034+00:00",
+    "campaign": "katycardona",
+    "title": "Hablemos un rato… ❤️ se vienen muchas cosas 🔥 2026-12-04 01:48",
+    "clips": [
+      {
+        "start": 169.21,
+        "end": 197.14,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 197.2,
+        "end": 222.02,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 509.48,
+        "end": 537.7,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 373.75,
+        "end": 397.53,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 703.47,
+        "end": 725.51,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lonche::live-lonche-20261204-0148": {
+    "processed_at": "2026-12-04T02:39:17.339743+00:00",
+    "campaign": "lonche",
+    "title": "IRL CON JELTY, PAN Y TIGER 2026-12-04 01:48",
+    "clips": [
+      {
+        "start": 26.54,
+        "end": 49.12,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 188.4,
+        "end": 211.9,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 938.88,
+        "end": 959.44,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 720.64,
+        "end": 740.66,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 0.0,
+        "end": 21.08,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "samulx::live-samulx-20261204-0148": {
+    "processed_at": "2026-12-04T02:39:17.347140+00:00",
+    "campaign": "samulx",
+    "title": "NAVIGANG DIA 1 2026-12-04 01:48",
+    "clips": [
+      {
+        "start": 2230.67,
+        "end": 2257.85,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2187.58,
+        "end": 2209.14,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2085.89,
+        "end": 2108.26,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2262.24,
+        "end": 2282.54,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1809.86,
+        "end": 1831.58,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
