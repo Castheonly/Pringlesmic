@@ -10752,5 +10752,79 @@
         "score": 9
       }
     ]
+  },
+  "lonche::live-lonche-20261204-1047": {
+    "processed_at": "2026-12-04T11:32:22.922441+00:00",
+    "campaign": "lonche",
+    "title": "NOCHE CHILL DE STAKE !stake 2026-12-04 10:47",
+    "clips": [
+      {
+        "start": 280.56,
+        "end": 301.13,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 3.54,
+        "end": 24.53,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 446.99,
+        "end": 471.37,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 93.1,
+        "end": 117.17,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 513.29,
+        "end": 553.92,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "soypan::live-soypan-20261204-1047": {
+    "processed_at": "2026-12-04T11:32:22.928934+00:00",
+    "campaign": "soypan",
+    "title": "CASINITO NOCTURNO !BC 2026-12-04 10:47",
+    "clips": [
+      {
+        "start": 915.35,
+        "end": 945.93,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 56.88,
+        "end": 78.26,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2041.1,
+        "end": 2077.02,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2077.02,
+        "end": 2116.19,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1597.16,
+        "end": 1619.34,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
