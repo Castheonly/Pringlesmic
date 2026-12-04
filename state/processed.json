@@ -11152,17 +11152,17 @@
     "note": "recortado en vivo"
   },
   "escueladenada::l78t8xdOZNY": {
-    "processed_at": "2026-12-04T22:26:00.096828+00:00",
+    "processed_at": "2026-12-04T23:18:44.115129+00:00",
     "campaign": "escueladenada",
     "title": "¿La alta cocina es muy pretenciosa para nuestros paladares?",
-    "attempts": 1,
+    "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "yt-uclrbnb5::m2onobktCc0": {
-    "processed_at": "2026-12-04T22:26:00.104177+00:00",
+    "processed_at": "2026-12-04T23:18:44.124247+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "CONFRONTAMOS A MAIKY BACKSTAGE POR EL DINERO QUE DEBE",
-    "attempts": 1,
-    "error": "ERROR: [youtube] m2onobktCc0: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
+    "attempts": 2,
+    "error": "ERROR: [youtube] m2onobktCc0: This content isn’t available."
   }
 }
