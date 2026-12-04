@@ -9875,10 +9875,10 @@
     "note": "recortado en vivo"
   },
   "yt-uclrbnb5::D5-5ypYqQco": {
-    "processed_at": "2026-12-04T01:53:51.263954+00:00",
+    "processed_at": "2026-12-04T06:03:49.856771+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "EL POKéMON MÁS COTIZADO: RAMBO BORICUA",
-    "attempts": 1,
+    "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "lonche::live-lonche-20261204-0045": {
