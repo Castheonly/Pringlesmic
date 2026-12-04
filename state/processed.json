@@ -10671,5 +10671,42 @@
         "score": 7
       }
     ]
+  },
+  "soypan::live-soypan-20261204-0957": {
+    "processed_at": "2026-12-04T10:41:49.801159+00:00",
+    "campaign": "soypan",
+    "title": "IRL CON LONCHE, JELTY Y WILLITO 2026-12-04 09:57",
+    "clips": [
+      {
+        "start": 1988.18,
+        "end": 2009.28,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1967.53,
+        "end": 1987.58,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 996.89,
+        "end": 1022.58,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2017.5,
+        "end": 2039.06,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 692.54,
+        "end": 713.72,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
