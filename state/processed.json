@@ -10375,5 +10375,79 @@
     "title": "Hablemos un rato… ❤️ se vienen muchas cosas 🔥",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "lonche::live-lonche-20261204-0602": {
+    "processed_at": "2026-12-04T06:51:27.630452+00:00",
+    "campaign": "lonche",
+    "title": "IRL CON JELTY, PAN Y TIGER 2026-12-04 06:02",
+    "clips": [
+      {
+        "start": 897.61,
+        "end": 918.56,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 926.56,
+        "end": 986.56,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 528.86,
+        "end": 552.0,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1011.44,
+        "end": 1033.02,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 579.85,
+        "end": 600.13,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "samulx::live-samulx-20261204-0602": {
+    "processed_at": "2026-12-04T06:51:27.639247+00:00",
+    "campaign": "samulx",
+    "title": "NAVIGANG DIA 1 2026-12-04 06:02",
+    "clips": [
+      {
+        "start": 1052.5,
+        "end": 1074.28,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 671.76,
+        "end": 694.66,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1010.74,
+        "end": 1031.42,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2011.64,
+        "end": 2032.72,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1370.53,
+        "end": 1390.79,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
