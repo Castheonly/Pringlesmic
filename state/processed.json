@@ -9875,11 +9875,11 @@
     "note": "recortado en vivo"
   },
   "yt-uclrbnb5::D5-5ypYqQco": {
-    "processed_at": "2026-12-04T06:03:49.856771+00:00",
+    "processed_at": "2026-12-04T11:01:52.448462+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "EL POKéMON MÁS COTIZADO: RAMBO BORICUA",
-    "attempts": 2,
-    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+    "attempts": 3,
+    "error": "ERROR: [youtube] D5-5ypYqQco: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
   },
   "lonche::live-lonche-20261204-0045": {
     "processed_at": "2026-12-04T01:37:56.737484+00:00",
@@ -10715,5 +10715,42 @@
     "title": "CASINITO NOCTURNO !BC",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "lonche::01a2407d-f7d8-7477-b9e7-737318397216": {
+    "processed_at": "2026-12-04T11:01:52.440099+00:00",
+    "campaign": "lonche",
+    "title": "NOCHE CHILL DE STAKE !stake",
+    "clips": [
+      {
+        "start": 474.23,
+        "end": 515.16,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 11.55,
+        "end": 71.55,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2583.5,
+        "end": 2604.38,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 924.58,
+        "end": 946.46,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 692.55,
+        "end": 731.68,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
