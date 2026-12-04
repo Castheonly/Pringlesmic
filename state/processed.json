@@ -10065,5 +10065,153 @@
         "score": 8
       }
     ]
+  },
+  "bigligas::live-bigligas-20261204-0255": {
+    "processed_at": "2026-12-04T03:56:36.899671+00:00",
+    "campaign": "bigligas",
+    "title": "GRAN FINAL LIGA COLOMBIANA FC 27I!!! 2026-12-04 02:55",
+    "clips": [
+      {
+        "start": 471.7,
+        "end": 531.7,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 451.22,
+        "end": 471.44,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 782.04,
+        "end": 806.36,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 54.22,
+        "end": 76.64,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 421.58,
+        "end": 442.6,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "katycardona::live-katycardona-20261204-0255": {
+    "processed_at": "2026-12-04T03:56:36.909575+00:00",
+    "campaign": "katycardona",
+    "title": "Hablemos un rato… ❤️ se vienen muchas cosas 🔥 2026-12-04 02:55",
+    "clips": [
+      {
+        "start": 29.6,
+        "end": 50.69,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2109.04,
+        "end": 2129.11,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2172.64,
+        "end": 2193.1,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 933.66,
+        "end": 954.86,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2002.41,
+        "end": 2029.04,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "lonche::live-lonche-20261204-0255": {
+    "processed_at": "2026-12-04T03:56:36.919093+00:00",
+    "campaign": "lonche",
+    "title": "IRL CON JELTY, PAN Y TIGER 2026-12-04 02:55",
+    "clips": [
+      {
+        "start": 1276.86,
+        "end": 1336.86,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1720.76,
+        "end": 1743.2,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2228.14,
+        "end": 2250.54,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1476.51,
+        "end": 1497.05,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1393.11,
+        "end": 1421.18,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "samulx::live-samulx-20261204-0255": {
+    "processed_at": "2026-12-04T03:56:36.928595+00:00",
+    "campaign": "samulx",
+    "title": "NAVIGANG DIA 1 2026-12-04 02:55",
+    "clips": [
+      {
+        "start": 1656.49,
+        "end": 1680.01,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1348.33,
+        "end": 1369.64,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 352.26,
+        "end": 373.1,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 381.9,
+        "end": 402.44,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1570.96,
+        "end": 1592.09,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
