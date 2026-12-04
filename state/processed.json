@@ -10449,5 +10449,79 @@
         "score": 8
       }
     ]
+  },
+  "lonche::live-lonche-20261204-0702": {
+    "processed_at": "2026-12-04T07:49:53.561637+00:00",
+    "campaign": "lonche",
+    "title": "IRL CON JELTY, PAN Y TIGER 2026-12-04 07:02",
+    "clips": [
+      {
+        "start": 1747.59,
+        "end": 1768.44,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1252.34,
+        "end": 1272.9,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1990.26,
+        "end": 2010.96,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1963.22,
+        "end": 1983.86,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1341.36,
+        "end": 1362.82,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "samulx::live-samulx-20261204-0702": {
+    "processed_at": "2026-12-04T07:49:53.568617+00:00",
+    "campaign": "samulx",
+    "title": "NAVIGANG DIA 1 2026-12-04 07:02",
+    "clips": [
+      {
+        "start": 1306.82,
+        "end": 1327.55,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 287.2,
+        "end": 307.5,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 240.23,
+        "end": 261.07,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 3.26,
+        "end": 36.76,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 842.0,
+        "end": 902.0,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
