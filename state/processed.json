@@ -12110,5 +12110,190 @@
         "score": 7
       }
     ]
+  },
+  "chanty::live-chanty-20261205-0400": {
+    "processed_at": "2026-12-05T04:53:11.474818+00:00",
+    "campaign": "chanty",
+    "title": "NAVIGANG DÍA 2 🎅🎄I LOS REYES DEL STREAM 🇨🇴🇻🇪🇦🇷🇩🇴 2026-12-05 03:59",
+    "clips": [
+      {
+        "start": 2249.01,
+        "end": 2270.28,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 232.1,
+        "end": 252.72,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1231.5,
+        "end": 1252.1,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1023.05,
+        "end": 1063.51,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1063.51,
+        "end": 1095.31,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261205-0400": {
+    "processed_at": "2026-12-05T04:53:11.481008+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NAVIGANG DIA 2 2026-12-05 03:59",
+    "clips": [
+      {
+        "start": 2259.24,
+        "end": 2280.12,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1032.73,
+        "end": 1055.73,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 863.56,
+        "end": 886.45,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1059.63,
+        "end": 1081.27,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1239.06,
+        "end": 1259.68,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lonche::live-lonche-20261205-0400": {
+    "processed_at": "2026-12-05T04:53:11.486947+00:00",
+    "campaign": "lonche",
+    "title": "VISITANDO MI NUEVA MANSIÓN CON JELTY, PAN, TIGER Y WILLITO 2026-12-05 03:59",
+    "clips": [
+      {
+        "start": 709.2,
+        "end": 731.38,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 959.39,
+        "end": 979.83,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 262.0,
+        "end": 298.51,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 877.41,
+        "end": 897.71,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 112.66,
+        "end": 133.84,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261205-0400": {
+    "processed_at": "2026-12-05T04:53:11.493222+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DIA 2/15 | 🎄 La Ganga 🔥 2026-12-05 03:59",
+    "clips": [
+      {
+        "start": 2257.45,
+        "end": 2280.51,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 236.8,
+        "end": 260.41,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1029.59,
+        "end": 1052.79,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 859.0,
+        "end": 879.2,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1056.71,
+        "end": 1078.49,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "samulx::live-samulx-20261205-0400": {
+    "processed_at": "2026-12-05T04:53:11.499404+00:00",
+    "campaign": "samulx",
+    "title": "NAVIGANG DIA 2 2026-12-05 03:59",
+    "clips": [
+      {
+        "start": 1001.8,
+        "end": 1023.06,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1041.94,
+        "end": 1063.7,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1221.48,
+        "end": 1241.98,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1075.06,
+        "end": 1096.94,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 845.64,
+        "end": 868.72,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
