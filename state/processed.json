@@ -12813,5 +12813,42 @@
         "score": 8
       }
     ]
+  },
+  "lonche::live-lonche-20261205-0823": {
+    "processed_at": "2026-12-05T09:12:56.131087+00:00",
+    "campaign": "lonche",
+    "title": "VISITANDO MI NUEVA MANSIÓN CON JELTY, PAN, TIGER Y WILLITO 2026-12-05 08:23",
+    "clips": [
+      {
+        "start": 339.59,
+        "end": 359.91,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1676.48,
+        "end": 1697.22,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2332.04,
+        "end": 2352.64,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1266.28,
+        "end": 1287.68,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 879.26,
+        "end": 901.92,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
