@@ -13123,5 +13123,190 @@
         "score": 8
       }
     ]
+  },
+  "chanty::live-chanty-20261205-2036": {
+    "processed_at": "2026-12-05T21:25:17.944637+00:00",
+    "campaign": "chanty",
+    "title": "NAVIGANG DÍA 3 🎄🎁 | FIN DE SEMANA DE MUCHO DESCONTROL | REYES DEL STREAM 🇨🇴🇻🇪🇦🇷🇩🇴 2026-12-05 20:35",
+    "clips": [
+      {
+        "start": 2293.0,
+        "end": 2320.84,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1535.06,
+        "end": 1558.81,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 0.0,
+        "end": 21.9,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2360.28,
+        "end": 2380.32,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2336.64,
+        "end": 2357.6,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261205-2036": {
+    "processed_at": "2026-12-05T21:25:17.956962+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NAVIGANG DIA 3 2026-12-05 20:35",
+    "clips": [
+      {
+        "start": 2283.0,
+        "end": 2310.6,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 710.42,
+        "end": 770.42,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2374.58,
+        "end": 2397.14,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 676.6,
+        "end": 697.98,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2319.4,
+        "end": 2339.74,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lonche::live-lonche-20261205-2036": {
+    "processed_at": "2026-12-05T21:25:17.969392+00:00",
+    "campaign": "lonche",
+    "title": "AMANECIMOS CON TODO EL POWER 2026-12-05 20:36",
+    "clips": [
+      {
+        "start": 447.61,
+        "end": 468.55,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 383.13,
+        "end": 404.15,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 268.96,
+        "end": 289.06,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 693.06,
+        "end": 716.9,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1680.78,
+        "end": 1701.2,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261205-2036": {
+    "processed_at": "2026-12-05T21:25:17.981725+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DIA 3/15 🎄La Ganga🔥 2026-12-05 20:36",
+    "clips": [
+      {
+        "start": 2280.44,
+        "end": 2306.54,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2363.9,
+        "end": 2383.93,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1518.42,
+        "end": 1544.88,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2322.66,
+        "end": 2343.7,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 432.06,
+        "end": 492.06,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "samulx::live-samulx-20261205-2036": {
+    "processed_at": "2026-12-05T21:25:17.994380+00:00",
+    "campaign": "samulx",
+    "title": "NAVIGANG DIA 3 2026-12-05 20:36",
+    "clips": [
+      {
+        "start": 2265.62,
+        "end": 2291.7,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 692.66,
+        "end": 752.66,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2353.8,
+        "end": 2375.78,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2297.28,
+        "end": 2317.98,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1503.84,
+        "end": 1528.33,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
