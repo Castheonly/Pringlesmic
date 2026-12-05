@@ -12665,5 +12665,153 @@
         "score": 9
       }
     ]
+  },
+  "chanty::live-chanty-20261205-0722": {
+    "processed_at": "2026-12-05T08:07:22.627049+00:00",
+    "campaign": "chanty",
+    "title": "NAVIGANG DÍA 2 🎅🎄I LOS REYES DEL STREAM 🇨🇴🇻🇪🇦🇷🇩🇴 2026-12-05 07:22",
+    "clips": [
+      {
+        "start": 1570.06,
+        "end": 1592.38,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1192.66,
+        "end": 1214.34,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 551.24,
+        "end": 579.94,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1601.1,
+        "end": 1631.52,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 498.0,
+        "end": 525.38,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261205-0722": {
+    "processed_at": "2026-12-05T08:07:22.634907+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NAVIGANG DIA 2 2026-12-05 07:22",
+    "clips": [
+      {
+        "start": 1572.26,
+        "end": 1594.84,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1193.64,
+        "end": 1215.42,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 513.75,
+        "end": 535.23,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1163.34,
+        "end": 1184.2,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1763.0,
+        "end": 1783.6,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lonche::live-lonche-20261205-0722": {
+    "processed_at": "2026-12-05T08:07:22.642185+00:00",
+    "campaign": "lonche",
+    "title": "VISITANDO MI NUEVA MANSIÓN CON JELTY, PAN, TIGER Y WILLITO 2026-12-05 07:22",
+    "clips": [
+      {
+        "start": 1237.37,
+        "end": 1257.85,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1755.96,
+        "end": 1776.78,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1939.0,
+        "end": 1962.14,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1970.4,
+        "end": 1991.54,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1372.26,
+        "end": 1432.26,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "samulx::live-samulx-20261205-0722": {
+    "processed_at": "2026-12-05T08:07:22.649591+00:00",
+    "campaign": "samulx",
+    "title": "NAVIGANG DIA 2 2026-12-05 07:22",
+    "clips": [
+      {
+        "start": 1580.24,
+        "end": 1600.48,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 513.34,
+        "end": 534.84,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 562.68,
+        "end": 584.8,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1193.28,
+        "end": 1213.86,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 376.98,
+        "end": 408.52,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
