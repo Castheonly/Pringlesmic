@@ -12938,5 +12938,42 @@
     "title": "KIKA TERMINA NOVIAZGO CON HECTOR PONCELAS ANTES TODOS EN LA CASA DE ALOFOKE 3",
     "attempts": 1,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "lonche::live-lonche-20261205-1614": {
+    "processed_at": "2026-12-05T17:00:23.843795+00:00",
+    "campaign": "lonche",
+    "title": "VISITANDO MI NUEVA MANSIÓN CON JELTY, PAN, TIGER Y WILLITO 2026-12-05 16:14",
+    "clips": [
+      {
+        "start": 1978.02,
+        "end": 2003.64,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 425.91,
+        "end": 454.18,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 0.0,
+        "end": 26.55,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1374.16,
+        "end": 1410.18,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2107.57,
+        "end": 2128.22,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
