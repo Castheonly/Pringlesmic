@@ -11867,5 +11867,197 @@
         "score": 8
       }
     ]
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261205-0253": {
+    "processed_at": "2026-12-05T03:44:09.613207+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "clase #2 de dropshipping 2026-12-05 02:53",
+    "clips": [],
+    "note": "sin voz"
+  },
+  "chanty::live-chanty-20261205-0253": {
+    "processed_at": "2026-12-05T03:44:09.624711+00:00",
+    "campaign": "chanty",
+    "title": "NAVIGANG DÍA 2 🎅🎄I LOS REYES DEL STREAM 🇨🇴🇻🇪🇦🇷🇩🇴 2026-12-05 02:53",
+    "clips": [
+      {
+        "start": 2100.78,
+        "end": 2121.24,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1869.8,
+        "end": 1890.64,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2177.34,
+        "end": 2198.16,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2030.6,
+        "end": 2051.7,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 22.22,
+        "end": 42.36,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261205-0253": {
+    "processed_at": "2026-12-05T03:44:09.636032+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NAVIGANG DIA 2 2026-12-05 02:53",
+    "clips": [
+      {
+        "start": 2123.58,
+        "end": 2144.28,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1889.74,
+        "end": 1910.57,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2049.5,
+        "end": 2072.98,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2198.84,
+        "end": 2220.22,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 60.27,
+        "end": 80.33,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lonche::live-lonche-20261205-0253": {
+    "processed_at": "2026-12-05T03:44:09.646984+00:00",
+    "campaign": "lonche",
+    "title": "VISITANDO MI NUEVA MANSIÓN CON JELTY, PAN, TIGER Y WILLITO 2026-12-05 02:53",
+    "clips": [
+      {
+        "start": 813.08,
+        "end": 834.34,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1179.14,
+        "end": 1202.28,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1110.0,
+        "end": 1133.24,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 249.42,
+        "end": 269.42,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1790.72,
+        "end": 1812.82,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261205-0253": {
+    "processed_at": "2026-12-05T03:44:09.657941+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DIA 2/15 | 🎄 La Ganga 🔥 2026-12-05 02:53",
+    "clips": [
+      {
+        "start": 1848.96,
+        "end": 1869.4,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2138.68,
+        "end": 2159.74,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2165.24,
+        "end": 2185.46,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2066.34,
+        "end": 2087.9,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1992.16,
+        "end": 2015.48,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "samulx::live-samulx-20261205-0253": {
+    "processed_at": "2026-12-05T03:44:09.668959+00:00",
+    "campaign": "samulx",
+    "title": "NAVIGANG DIA 2 2026-12-05 02:53",
+    "clips": [
+      {
+        "start": 1887.66,
+        "end": 1908.57,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2048.82,
+        "end": 2070.98,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2118.68,
+        "end": 2140.22,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2178.16,
+        "end": 2199.44,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2221.0,
+        "end": 2241.66,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
