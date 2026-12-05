@@ -11312,5 +11312,153 @@
         "score": 8
       }
     ]
+  },
+  "chanty::live-chanty-20261204-2332": {
+    "processed_at": "2026-12-05T00:25:12.527444+00:00",
+    "campaign": "chanty",
+    "title": "NAVIGANG DÍA 2 🎅🎄I LOS REYES DEL STREAM 🇨🇴🇻🇪🇦🇷🇩🇴 2026-12-04 23:32",
+    "clips": [
+      {
+        "start": 1662.69,
+        "end": 1683.06,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 675.53,
+        "end": 695.58,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 159.94,
+        "end": 179.96,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 116.3,
+        "end": 136.76,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 714.38,
+        "end": 734.68,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261204-2332": {
+    "processed_at": "2026-12-05T00:25:12.538128+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NAVIGANG DIA 2 2026-12-04 23:32",
+    "clips": [
+      {
+        "start": 1661.43,
+        "end": 1683.26,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 673.63,
+        "end": 693.69,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 157.84,
+        "end": 177.88,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 115.36,
+        "end": 140.16,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1503.53,
+        "end": 1561.18,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261204-2332": {
+    "processed_at": "2026-12-05T00:25:12.548982+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DIA 2/15 | 🎄 La Ganga 🔥 2026-12-04 23:32",
+    "clips": [
+      {
+        "start": 719.95,
+        "end": 740.73,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 661.4,
+        "end": 681.46,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 144.04,
+        "end": 165.12,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1652.61,
+        "end": 1673.27,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 116.0,
+        "end": 136.98,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "samulx::live-samulx-20261204-2332": {
+    "processed_at": "2026-12-05T00:25:12.561290+00:00",
+    "campaign": "samulx",
+    "title": "NAVIGANG DIA 2 2026-12-04 23:32",
+    "clips": [
+      {
+        "start": 151.1,
+        "end": 172.9,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 670.02,
+        "end": 692.46,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 108.22,
+        "end": 128.64,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1553.46,
+        "end": 1573.84,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 715.34,
+        "end": 740.14,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
