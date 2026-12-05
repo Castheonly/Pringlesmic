@@ -11152,18 +11152,18 @@
     "note": "recortado en vivo"
   },
   "escueladenada::l78t8xdOZNY": {
-    "processed_at": "2026-12-04T23:18:44.115129+00:00",
+    "processed_at": "2026-12-05T04:23:25.208145+00:00",
     "campaign": "escueladenada",
     "title": "¿La alta cocina es muy pretenciosa para nuestros paladares?",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "yt-uclrbnb5::m2onobktCc0": {
-    "processed_at": "2026-12-04T23:18:44.124247+00:00",
+    "processed_at": "2026-12-05T04:23:25.245965+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "CONFRONTAMOS A MAIKY BACKSTAGE POR EL DINERO QUE DEBE",
-    "attempts": 2,
-    "error": "ERROR: [youtube] m2onobktCc0: This content isn’t available."
+    "attempts": 3,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "chanty::live-chanty-20261204-2223": {
     "processed_at": "2026-12-04T23:16:22.248079+00:00",
@@ -12073,5 +12073,42 @@
     "title": "VISITANDO MI NUEVA MANSIÓN CON JELTY, PAN, TIGER Y WILLITO",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "soypan::01a243b9-dd40-7510-91f5-f318f56f7731": {
+    "processed_at": "2026-12-05T04:23:25.226253+00:00",
+    "campaign": "soypan",
+    "title": "IRL CON LONCHE, JELTY Y TIGER",
+    "clips": [
+      {
+        "start": 9735.18,
+        "end": 9756.58,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 9889.93,
+        "end": 9910.19,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 636.56,
+        "end": 657.7,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 10613.98,
+        "end": 10635.8,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 8444.16,
+        "end": 8464.92,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
