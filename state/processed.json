@@ -13049,5 +13049,42 @@
         "score": 8
       }
     ]
+  },
+  "lonche::live-lonche-20261205-1852": {
+    "processed_at": "2026-12-05T19:37:49.015274+00:00",
+    "campaign": "lonche",
+    "title": "AMANECIMOS CON TODO EL POWER 2026-12-05 18:51",
+    "clips": [
+      {
+        "start": 1682.79,
+        "end": 1711.3,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1245.63,
+        "end": 1305.63,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 294.91,
+        "end": 354.91,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1712.16,
+        "end": 1741.93,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1408.88,
+        "end": 1430.72,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
