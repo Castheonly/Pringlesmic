@@ -15050,5 +15050,42 @@
         "score": 6
       }
     ]
+  },
+  "soypan::live-soypan-20261206-0729": {
+    "processed_at": "2026-12-06T08:16:51.140464+00:00",
+    "campaign": "soypan",
+    "title": "IRL CON LONCHE, JELTY Y TIGER 2026-12-06 07:29",
+    "clips": [
+      {
+        "start": 2076.04,
+        "end": 2100.29,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2011.53,
+        "end": 2031.86,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2049.68,
+        "end": 2071.1,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2102.69,
+        "end": 2123.61,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 250.44,
+        "end": 299.92,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
