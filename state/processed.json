@@ -15492,5 +15492,56 @@
     "title": "NAVIGANG DIA 4",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "andresaguirreceo::01a24d3c-01e0-7222-993f-8a2f93105922": {
+    "processed_at": "2026-12-06T22:11:05.963680+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "Segunda clase de inteligencia financiera",
+    "clips": [
+      {
+        "start": 374.0,
+        "end": 395.24,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 685.28,
+        "end": 705.9,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1819.2,
+        "end": 1839.98,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1062.67,
+        "end": 1083.87,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1234.69,
+        "end": 1255.49,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "escueladenada::9QR8T4PxuCA": {
+    "processed_at": "2026-12-06T22:11:05.973615+00:00",
+    "campaign": "escueladenada",
+    "title": "La vida después del Miss Universo feat. Clara Vegas y Amanda Dudamel",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "ibaillanos::AZS-lwtCNEA": {
+    "processed_at": "2026-12-06T22:11:05.982775+00:00",
+    "campaign": "ibaillanos",
+    "title": "Una Niña de 5 Años Arruinó Mi Vida",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
