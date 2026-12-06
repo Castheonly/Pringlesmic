@@ -15543,5 +15543,190 @@
     "title": "Una Niña de 5 Años Arruinó Mi Vida",
     "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261206-2157": {
+    "processed_at": "2026-12-06T22:47:29.743407+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "Segunda clase de inteligencia financiera 2026-12-06 21:57",
+    "clips": [
+      {
+        "start": 2269.8,
+        "end": 2295.82,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 980.34,
+        "end": 1006.87,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 35.12,
+        "end": 56.4,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1419.47,
+        "end": 1439.49,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1442.29,
+        "end": 1502.29,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "chanty::live-chanty-20261206-2157": {
+    "processed_at": "2026-12-06T22:47:29.752665+00:00",
+    "campaign": "chanty",
+    "title": "NAVIGANG DÍA 4 🎄🎁 | DOMIINGO DE SORPRESAS | REYES DEL STREAM 🇨🇴🇻🇪🇦🇷🇩🇴 | THE KING OF IRL👑🇨🇴 2026-12-06 21:57",
+    "clips": [
+      {
+        "start": 172.5,
+        "end": 232.5,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 549.48,
+        "end": 609.48,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1155.92,
+        "end": 1176.12,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 152.5,
+        "end": 172.5,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 242.98,
+        "end": 302.98,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261206-2157": {
+    "processed_at": "2026-12-06T22:47:29.761570+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NAVIGANG DIA 4 DE RECUPERACION 2026-12-06 21:57",
+    "clips": [
+      {
+        "start": 178.53,
+        "end": 238.53,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 555.29,
+        "end": 615.29,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1161.94,
+        "end": 1182.16,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 445.85,
+        "end": 505.85,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1033.51,
+        "end": 1093.51,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261206-2157": {
+    "processed_at": "2026-12-06T22:47:29.770506+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DIA 4/15 | 🎄 La Ganga 🔥 2026-12-06 21:57",
+    "clips": [
+      {
+        "start": 89.89,
+        "end": 149.89,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 168.77,
+        "end": 228.77,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1149.7,
+        "end": 1170.7,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 63.56,
+        "end": 84.63,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 544.72,
+        "end": 604.72,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "samulx::live-samulx-20261206-2157": {
+    "processed_at": "2026-12-06T22:47:29.779876+00:00",
+    "campaign": "samulx",
+    "title": "NAVIGANG DIA 4 2026-12-06 21:57",
+    "clips": [
+      {
+        "start": 95.91,
+        "end": 155.91,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 556.42,
+        "end": 616.42,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 170.4,
+        "end": 230.4,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 66.76,
+        "end": 95.91,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1387.47,
+        "end": 1412.04,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
