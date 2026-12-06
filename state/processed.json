@@ -15316,5 +15316,153 @@
     "title": "CASINITO BCGAME.MX",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "chanty::live-chanty-20261206-2055": {
+    "processed_at": "2026-12-06T21:42:07.562614+00:00",
+    "campaign": "chanty",
+    "title": "NAVIGANG DÍA 4 🎄🎁 | DOMIINGO DE SORPRESAS | REYES DEL STREAM 🇨🇴🇻🇪🇦🇷🇩🇴 | THE KING OF IRL👑🇨🇴 2026-12-06 20:54",
+    "clips": [
+      {
+        "start": 1695.4,
+        "end": 1715.68,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1620.78,
+        "end": 1642.3,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1968.86,
+        "end": 1988.9,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1887.14,
+        "end": 1907.8,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1513.18,
+        "end": 1534.84,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261206-2055": {
+    "processed_at": "2026-12-06T21:42:07.576856+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NAVIGANG DIA 4 DE RECUPERACION 2026-12-06 20:54",
+    "clips": [
+      {
+        "start": 1694.2,
+        "end": 1715.24,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1623.0,
+        "end": 1646.32,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1885.06,
+        "end": 1906.02,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1965.75,
+        "end": 1986.93,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 948.2,
+        "end": 968.22,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261206-2055": {
+    "processed_at": "2026-12-06T21:42:07.590200+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DIA 4/15 | 🎄 La Ganga 🔥 2026-12-06 20:55",
+    "clips": [
+      {
+        "start": 1681.38,
+        "end": 1703.02,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 930.92,
+        "end": 951.32,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1962.18,
+        "end": 1982.92,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1726.74,
+        "end": 1786.74,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1905.03,
+        "end": 1925.52,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "samulx::live-samulx-20261206-2055": {
+    "processed_at": "2026-12-06T21:42:07.603478+00:00",
+    "campaign": "samulx",
+    "title": "NAVIGANG DIA 4 2026-12-06 20:55",
+    "clips": [
+      {
+        "start": 1684.72,
+        "end": 1705.02,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1629.0,
+        "end": 1652.16,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 944.88,
+        "end": 965.98,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1958.08,
+        "end": 1978.24,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1978.42,
+        "end": 1998.44,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
