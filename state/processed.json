@@ -13794,5 +13794,172 @@
     "title": "🛞CONCIERTO🛞IRL🛞España🛞LVF🛞",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "chanty::live-chanty-20261206-0054": {
+    "processed_at": "2026-12-06T01:47:45.272721+00:00",
+    "campaign": "chanty",
+    "title": "NAVIGANG DÍA 3 🎄🎁 | FIN DE SEMANA DE MUCHO DESCONTROL | REYES DEL STREAM 🇨🇴🇻🇪🇦🇷🇩🇴 | THE KING OF IRL👑🇨🇴 2026-12-06 00:54",
+    "clips": [
+      {
+        "start": 1820.82,
+        "end": 1845.25,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 858.44,
+        "end": 880.14,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 816.78,
+        "end": 837.68,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1304.96,
+        "end": 1325.6,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1568.36,
+        "end": 1588.42,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "jaywheelerpr::live-jaywheelerpr-20261206-0054": {
+    "processed_at": "2026-12-06T01:47:45.285812+00:00",
+    "campaign": "jaywheelerpr",
+    "title": "🛞CONCIERTO🛞IRL🛞España🛞LVF🛞 2026-12-06 00:54",
+    "clips": [
+      {
+        "start": 23.58,
+        "end": 44.82,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 3.1,
+        "end": 23.34,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261206-0054": {
+    "processed_at": "2026-12-06T01:47:45.298325+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NAVIGANG DIA 3 2026-12-06 00:54",
+    "clips": [
+      {
+        "start": 1137.68,
+        "end": 1164.12,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 830.2,
+        "end": 850.28,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1574.12,
+        "end": 1594.14,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1312.04,
+        "end": 1333.94,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 312.34,
+        "end": 336.29,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261206-0054": {
+    "processed_at": "2026-12-06T01:47:45.311390+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DIA 3/15 | 🎄 La Ganga 🔥 2026-12-06 00:54",
+    "clips": [
+      {
+        "start": 1528.24,
+        "end": 1548.24,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 772.16,
+        "end": 794.65,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1106.42,
+        "end": 1126.94,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1780.97,
+        "end": 1804.84,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 818.28,
+        "end": 839.84,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "samulx::live-samulx-20261206-0054": {
+    "processed_at": "2026-12-06T01:47:45.324542+00:00",
+    "campaign": "samulx",
+    "title": "NAVIGANG DIA 3 2026-12-06 00:54",
+    "clips": [
+      {
+        "start": 812.21,
+        "end": 832.92,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1145.86,
+        "end": 1166.7,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1297.72,
+        "end": 1321.26,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1563.5,
+        "end": 1583.8,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1818.24,
+        "end": 1840.51,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
