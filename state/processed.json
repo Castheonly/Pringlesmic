@@ -14883,5 +14883,172 @@
     "title": "DICIEMBRE",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "chanty::live-chanty-20261206-0625": {
+    "processed_at": "2026-12-06T07:13:27.761227+00:00",
+    "campaign": "chanty",
+    "title": "NAVIGANG DÍA 3 🎄🎁 | FIN DE SEMANA DE MUCHO DESCONTROL | REYES DEL STREAM 🇨🇴🇻🇪🇦🇷🇩🇴 | THE KING OF IRL👑🇨🇴 2026-12-06 06:25",
+    "clips": [
+      {
+        "start": 126.23,
+        "end": 149.47,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 282.39,
+        "end": 342.39,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 667.0,
+        "end": 691.51,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261206-0625": {
+    "processed_at": "2026-12-06T07:13:27.769511+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NAVIGANG DIA 3 2026-12-06 06:25",
+    "clips": [
+      {
+        "start": 137.61,
+        "end": 161.51,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 273.0,
+        "end": 295.5,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 366.59,
+        "end": 426.59,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 679.0,
+        "end": 703.56,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 713.8,
+        "end": 773.8,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261206-0625": {
+    "processed_at": "2026-12-06T07:13:27.778485+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DIA 3/15 | 🎄 La Ganga 🔥 2026-12-06 06:25",
+    "clips": [
+      {
+        "start": 113.1,
+        "end": 136.34,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 248.44,
+        "end": 270.34,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 341.09,
+        "end": 401.09,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1064.22,
+        "end": 1090.4,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 658.46,
+        "end": 681.1,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "samulx::live-samulx-20261206-0625": {
+    "processed_at": "2026-12-06T07:13:27.786675+00:00",
+    "campaign": "samulx",
+    "title": "NAVIGANG DIA 3 2026-12-06 06:25",
+    "clips": [
+      {
+        "start": 141.29,
+        "end": 164.52,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 294.51,
+        "end": 354.51,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 367.94,
+        "end": 427.94,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 682.02,
+        "end": 727.76,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "soypan::live-soypan-20261206-0625": {
+    "processed_at": "2026-12-06T07:13:27.794775+00:00",
+    "campaign": "soypan",
+    "title": "IRL CON LONCHE, JELTY Y TIGER 2026-12-06 06:25",
+    "clips": [
+      {
+        "start": 2315.86,
+        "end": 2344.67,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2228.5,
+        "end": 2251.0,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2269.08,
+        "end": 2289.86,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 375.18,
+        "end": 395.66,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 58.64,
+        "end": 78.8,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
