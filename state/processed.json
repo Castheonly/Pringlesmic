@@ -15272,5 +15272,42 @@
         "score": 9
       }
     ]
+  },
+  "soypan::live-soypan-20261206-1254": {
+    "processed_at": "2026-12-06T13:00:32.532232+00:00",
+    "campaign": "soypan",
+    "title": "CASINITO BCGAME.MX 2026-12-06 12:54",
+    "clips": [
+      {
+        "start": 6.45,
+        "end": 29.15,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 104.73,
+        "end": 126.05,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 30.55,
+        "end": 55.8,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 133.21,
+        "end": 154.85,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 68.94,
+        "end": 89.34,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
