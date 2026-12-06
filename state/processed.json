@@ -13961,5 +13961,79 @@
         "score": 9
       }
     ]
+  },
+  "andresaguirreceo::01a248e6-3868-76d5-af99-5953ae18c6fe": {
+    "processed_at": "2026-12-06T01:57:10.878082+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "voleando puño en UFC",
+    "clips": [
+      {
+        "start": 941.1,
+        "end": 961.86,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 873.21,
+        "end": 894.11,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 541.53,
+        "end": 561.6,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 768.01,
+        "end": 798.08,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 204.8,
+        "end": 226.81,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "katycardona::01a248da-d270-7a14-b348-4fde47cc28e2": {
+    "processed_at": "2026-12-06T01:57:10.885675+00:00",
+    "campaign": "katycardona",
+    "title": "20 hombres VS yo!!! Tengo miedo….. 🤣🤣",
+    "clips": [
+      {
+        "start": 436.42,
+        "end": 457.82,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 502.56,
+        "end": 522.6,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 876.77,
+        "end": 898.01,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 563.68,
+        "end": 587.52,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 321.36,
+        "end": 344.71,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
