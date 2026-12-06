@@ -15124,5 +15124,42 @@
         "score": 7
       }
     ]
+  },
+  "soypan::live-soypan-20261206-0912": {
+    "processed_at": "2026-12-06T10:00:11.145731+00:00",
+    "campaign": "soypan",
+    "title": "EXPLORACION URBANA CON TIGER 2026-12-06 09:12",
+    "clips": [
+      {
+        "start": 976.52,
+        "end": 997.0,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 346.84,
+        "end": 372.55,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 7.62,
+        "end": 27.82,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1015.42,
+        "end": 1036.72,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 87.5,
+        "end": 107.62,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
