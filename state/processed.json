@@ -15531,17 +15531,17 @@
     ]
   },
   "escueladenada::9QR8T4PxuCA": {
-    "processed_at": "2026-12-06T22:49:17.273757+00:00",
+    "processed_at": "2026-12-07T03:27:14.417279+00:00",
     "campaign": "escueladenada",
     "title": "La vida después del Miss Universo feat. Clara Vegas y Amanda Dudamel",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "ibaillanos::AZS-lwtCNEA": {
-    "processed_at": "2026-12-06T22:49:17.287884+00:00",
+    "processed_at": "2026-12-07T03:27:14.427878+00:00",
     "campaign": "ibaillanos",
     "title": "Una Niña de 5 Años Arruinó Mi Vida",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "andresaguirreceo::live-andresaguirreceo-20261206-2157": {
