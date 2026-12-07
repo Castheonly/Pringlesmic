@@ -17796,5 +17796,227 @@
     "title": "DE NIÑOS ERAMOS PEORES - KIKO Y CHENTE RELATAN SU NIÑEZ",
     "attempts": 1,
     "error": "ERROR: unable to download video data: HTTP Error 403: Forbidden"
+  },
+  "chanty::live-chanty-20261207-2121": {
+    "processed_at": "2026-12-07T22:11:36.184404+00:00",
+    "campaign": "chanty",
+    "title": "NOCHE DE VELITAS Y ALUMBRADOS | NAVIGANG DÍA 5 🎄🎁 | KING OF IRL 🇨🇴👑 2026-12-07 21:21",
+    "clips": [
+      {
+        "start": 1374.66,
+        "end": 1395.04,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1166.5,
+        "end": 1191.0,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2299.91,
+        "end": 2335.97,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1395.84,
+        "end": 1416.18,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1730.62,
+        "end": 1752.9,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261207-2121": {
+    "processed_at": "2026-12-07T22:11:36.201101+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NOCHE DE VELITAS CON LA GANGA | NAVIGANG DIA 5 2026-12-07 21:21",
+    "clips": [
+      {
+        "start": 1386.02,
+        "end": 1406.66,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1173.76,
+        "end": 1194.22,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1701.16,
+        "end": 1722.68,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1772.12,
+        "end": 1798.14,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1727.38,
+        "end": 1751.74,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "lonche::live-lonche-20261207-2121": {
+    "processed_at": "2026-12-07T22:11:36.216633+00:00",
+    "campaign": "lonche",
+    "title": "12 HORAS ESQUIANDO CON JELTY, PAN sin WILLITO! 2026-12-07 21:21",
+    "clips": [
+      {
+        "start": 700.32,
+        "end": 760.32,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1189.89,
+        "end": 1210.51,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1670.29,
+        "end": 1696.04,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1729.12,
+        "end": 1754.24,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1245.94,
+        "end": 1305.94,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261207-2121": {
+    "processed_at": "2026-12-07T22:11:36.232327+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DIA 5/15 l 🎄La Ganga🔥 2026-12-07 21:21",
+    "clips": [
+      {
+        "start": 1390.18,
+        "end": 1410.32,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2311.74,
+        "end": 2344.84,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1175.92,
+        "end": 1196.76,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1733.42,
+        "end": 1758.18,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1707.22,
+        "end": 1728.72,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "samulx::live-samulx-20261207-2121": {
+    "processed_at": "2026-12-07T22:11:36.249000+00:00",
+    "campaign": "samulx",
+    "title": "MI PRIMERA VEZ EN VELITAS EN COLOMBIA | NAVIGANG DIA 5 2026-12-07 21:21",
+    "clips": [
+      {
+        "start": 1379.9,
+        "end": 1402.56,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1732.82,
+        "end": 1753.08,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1705.14,
+        "end": 1725.66,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1779.12,
+        "end": 1799.88,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2002.44,
+        "end": 2062.44,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "westcol::live-westcol-20261207-2121": {
+    "processed_at": "2026-12-07T22:11:36.265184+00:00",
+    "campaign": "westcol",
+    "title": "NAVIGANG DIA 5 ESPECIAL VELITAS 2026-12-07 21:21",
+    "clips": [
+      {
+        "start": 1369.76,
+        "end": 1392.9,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2318.86,
+        "end": 2339.68,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1151.66,
+        "end": 1172.32,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1756.38,
+        "end": 1777.78,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1992.46,
+        "end": 2052.46,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
