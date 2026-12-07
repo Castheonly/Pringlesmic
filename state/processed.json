@@ -17414,5 +17414,42 @@
         "score": 9
       }
     ]
+  },
+  "lonche::live-lonche-20261207-1820": {
+    "processed_at": "2026-12-07T19:06:18.458801+00:00",
+    "campaign": "lonche",
+    "title": "12 HORAS ESQUIANDO CON JELTY, PAN sin WILLITO! 2026-12-07 18:20",
+    "clips": [
+      {
+        "start": 674.82,
+        "end": 695.92,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 444.34,
+        "end": 465.41,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 591.22,
+        "end": 611.76,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 971.28,
+        "end": 991.74,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 419.0,
+        "end": 439.94,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
