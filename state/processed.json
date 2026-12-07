@@ -16852,5 +16852,190 @@
         "score": 5
       }
     ]
+  },
+  "chanty::live-chanty-20261207-0438": {
+    "processed_at": "2026-12-07T05:34:23.262895+00:00",
+    "campaign": "chanty",
+    "title": "NAVIGANG DÍA 4 🎄🎁 | DOMIINGO DE SORPRESAS | REYES DEL STREAM 🇨🇴🇻🇪🇦🇷🇩🇴 | THE KING OF IRL👑🇨🇴 2026-12-07 04:38",
+    "clips": [
+      {
+        "start": 715.76,
+        "end": 736.94,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 492.2,
+        "end": 513.1,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 599.24,
+        "end": 629.6,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 78.08,
+        "end": 98.42,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1382.5,
+        "end": 1403.28,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261207-0438": {
+    "processed_at": "2026-12-07T05:34:23.275438+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NAVIGANG DIA 4 DE RECUPERACION 2026-12-07 04:38",
+    "clips": [
+      {
+        "start": 506.98,
+        "end": 535.52,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 159.74,
+        "end": 181.68,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1398.26,
+        "end": 1419.32,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 80.0,
+        "end": 102.44,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1725.92,
+        "end": 1746.28,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261207-0438": {
+    "processed_at": "2026-12-07T05:34:23.287310+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DIA 4/15 | 🎄 La Ganga 🔥 2026-12-07 04:38",
+    "clips": [
+      {
+        "start": 716.76,
+        "end": 739.2,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1752.36,
+        "end": 1775.1,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 169.84,
+        "end": 190.84,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 511.76,
+        "end": 533.9,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 553.64,
+        "end": 574.42,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "samulx::live-samulx-20261207-0438": {
+    "processed_at": "2026-12-07T05:34:23.299002+00:00",
+    "campaign": "samulx",
+    "title": "NAVIGANG DIA 4 2026-12-07 04:38",
+    "clips": [
+      {
+        "start": 1428.32,
+        "end": 1449.36,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 164.44,
+        "end": 186.68,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 89.0,
+        "end": 128.06,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 550.56,
+        "end": 570.58,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 667.92,
+        "end": 688.18,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "westcol::live-westcol-20261207-0438": {
+    "processed_at": "2026-12-07T05:34:23.311108+00:00",
+    "campaign": "westcol",
+    "title": "NAVIGANG REINCORPORANDO 2026-12-07 04:38",
+    "clips": [
+      {
+        "start": 1737.02,
+        "end": 1757.04,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1891.7,
+        "end": 1909.98,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 620.04,
+        "end": 645.64,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 395.18,
+        "end": 455.18,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 276.96,
+        "end": 298.54,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
