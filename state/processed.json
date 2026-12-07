@@ -17752,5 +17752,49 @@
     "title": "MI PRIMERA VEZ EN VELITAS EN COLOMBIA | NAVIGANG DIA 5",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "soypan::01a251b1-b738-7894-b150-bacca9131860": {
+    "processed_at": "2026-12-07T21:42:25.452703+00:00",
+    "campaign": "soypan",
+    "title": "IRL EN LA NIEVE CON LONCHE Y JELTY",
+    "clips": [
+      {
+        "start": 1420.11,
+        "end": 1440.74,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 468.02,
+        "end": 489.9,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1452.02,
+        "end": 1474.65,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1159.22,
+        "end": 1180.0,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1180.76,
+        "end": 1202.85,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "yt-uclrbnb5::U004dIt8RcA": {
+    "processed_at": "2026-12-07T21:42:25.463091+00:00",
+    "campaign": "yt-uclrbnb5",
+    "title": "DE NIÑOS ERAMOS PEORES - KIKO Y CHENTE RELATAN SU NIÑEZ",
+    "attempts": 1,
+    "error": "ERROR: unable to download video data: HTTP Error 403: Forbidden"
   }
 }
