@@ -17377,5 +17377,42 @@
     "title": "NOCHE DE STAKE PRE BIG BEAR !stake",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "lonche::live-lonche-20261207-1726": {
+    "processed_at": "2026-12-07T18:14:49.893625+00:00",
+    "campaign": "lonche",
+    "title": "12 HORAS ESQUIANDO CON JELTY, PAN Y WILLITO! 2026-12-07 17:26",
+    "clips": [
+      {
+        "start": 2357.25,
+        "end": 2378.29,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1187.16,
+        "end": 1207.75,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1602.83,
+        "end": 1639.5,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 945.81,
+        "end": 969.59,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 351.95,
+        "end": 372.68,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
