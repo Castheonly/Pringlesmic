@@ -2,31 +2,6 @@
   {
     "campaign": "lasapaaaaa",
     "started": 1795819098,
-    "until": "2026-11-28T00:58:26+00:00"
-  },
-  {
-    "campaign": "soypan",
-    "started": 1795823988,
-    "until": "2026-11-28T00:58:26+00:00"
-  },
-  {
-    "campaign": "chanty",
-    "started": 1795807770,
-    "until": "2026-11-28T00:58:26+00:00"
-  },
-  {
-    "campaign": "reydelacity",
-    "started": 1795821198,
-    "until": "2026-11-28T00:58:26+00:00"
-  },
-  {
-    "campaign": "andresaguirreceo",
-    "started": 1795817311,
-    "until": "2026-11-28T00:58:26+00:00"
-  },
-  {
-    "campaign": "lasapaaaaa",
-    "started": 1795819098,
     "until": "2026-11-28T02:01:44+00:00"
   },
   {
@@ -2258,5 +2233,40 @@
     "campaign": "chanty",
     "started": 1796671706,
     "until": "2026-12-08T00:39:20+00:00"
+  },
+  {
+    "campaign": "westcol",
+    "started": 1796671704,
+    "until": "2026-12-08T01:46:02+00:00"
+  },
+  {
+    "campaign": "lonche",
+    "started": 1796664342,
+    "until": "2026-12-08T01:46:02+00:00"
+  },
+  {
+    "campaign": "soypan",
+    "started": 1796664342,
+    "until": "2026-12-08T01:46:02+00:00"
+  },
+  {
+    "campaign": "lasapaaaaa",
+    "started": 1796671708,
+    "until": "2026-12-08T01:46:02+00:00"
+  },
+  {
+    "campaign": "samulx",
+    "started": 1796671713,
+    "until": "2026-12-08T01:46:02+00:00"
+  },
+  {
+    "campaign": "chanty",
+    "started": 1796671706,
+    "until": "2026-12-08T01:46:02+00:00"
+  },
+  {
+    "campaign": "reydelacity",
+    "started": 1796671711,
+    "until": "2026-12-08T01:46:02+00:00"
   }
 ]
