@@ -17791,10 +17791,10 @@
     ]
   },
   "yt-uclrbnb5::U004dIt8RcA": {
-    "processed_at": "2026-12-08T01:47:22.114837+00:00",
+    "processed_at": "2026-12-08T02:04:36.423957+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "DE NIÑOS ERAMOS PEORES - KIKO Y CHENTE RELATAN SU NIÑEZ",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "chanty::live-chanty-20261207-2121": {
@@ -18686,10 +18686,10 @@
     ]
   },
   "alofokeradioshow::5tNYggGYWQE": {
-    "processed_at": "2026-12-08T01:47:22.099412+00:00",
+    "processed_at": "2026-12-08T02:04:36.406325+00:00",
     "campaign": "alofokeradioshow",
     "title": "RONY ALCA REVEALS WHETHER NESI IS LEAVING THE ALOFOKE HOUSE OR NOT AFTER THE BOTTLE INCIDENT AT H...",
-    "attempts": 1,
+    "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
