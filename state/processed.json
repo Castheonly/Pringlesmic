@@ -19623,5 +19623,42 @@
         "score": 9
       }
     ]
+  },
+  "lonche::live-lonche-20261208-1922": {
+    "processed_at": "2026-12-08T20:09:15.334824+00:00",
+    "campaign": "lonche",
+    "title": "ESQUIANDO CON PAN Y WILLITO 24 HORAS 2026-12-08 19:22",
+    "clips": [
+      {
+        "start": 1541.82,
+        "end": 1562.98,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1597.18,
+        "end": 1618.98,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1383.13,
+        "end": 1403.73,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 591.23,
+        "end": 613.14,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1331.86,
+        "end": 1352.21,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
