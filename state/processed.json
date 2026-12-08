@@ -19667,5 +19667,230 @@
     "title": "ESQUIANDO CON PAN Y WILLITO 24 HORAS",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "alofokeradioshow::IpAF6cLrRUo": {
+    "processed_at": "2026-12-08T20:46:56.711848+00:00",
+    "campaign": "alofokeradioshow",
+    "title": "MASHA ARRIVES READY TO TURN UP AT THE ALOFOKE 3 HOUSE",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "chanty::01a2574a-64d8-7e69-a5a1-31f580ce52ac": {
+    "processed_at": "2026-12-08T20:46:56.730242+00:00",
+    "campaign": "chanty",
+    "title": "PARTIDO CON LEYENDAS | NAVIGANG DÍA 6 🎄🎁 | KING OF IRL 🇨🇴👑",
+    "clips": [
+      {
+        "start": 3.28,
+        "end": 24.38,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 126.57,
+        "end": 151.15,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 42.68,
+        "end": 83.46,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 94.22,
+        "end": 116.2,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "lasapaaaaa::01a2574a-7090-7e69-8fbe-75a87334c8d4": {
+    "processed_at": "2026-12-08T20:46:56.749193+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NAVIGANG DIA 6 | DEPORTE AL FALLO",
+    "clips": [
+      {
+        "start": 0.0,
+        "end": 20.82,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 123.7,
+        "end": 146.01,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 25.66,
+        "end": 48.84,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 56.62,
+        "end": 113.18,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "reydelacity::01a2574a-35f8-7e60-b101-9fd404562350": {
+    "processed_at": "2026-12-08T20:46:56.767641+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DIA 5/15 | 🎄 La Ganga 🔥",
+    "clips": [
+      {
+        "start": 110.2,
+        "end": 149.51,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 21.08,
+        "end": 69.8,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "samulx::01a2574a-5150-7e65-a58c-8c9dd25a3d5b": {
+    "processed_at": "2026-12-08T20:46:56.786326+00:00",
+    "campaign": "samulx",
+    "title": "PARTIDO DE FUTBOL CON LA GANGA | NAVIGANG DIA 6",
+    "clips": [
+      {
+        "start": 12.85,
+        "end": 50.71,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 50.71,
+        "end": 96.84,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 108.81,
+        "end": 133.53,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "soypan::01a25724-4320-7da2-9b67-b522d1e9aedb": {
+    "processed_at": "2026-12-08T20:46:56.804487+00:00",
+    "campaign": "soypan",
+    "title": "IRL EN LA NIEVE CON LONCHE Y WILLITO",
+    "clips": [
+      {
+        "start": 2464.13,
+        "end": 2484.13,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 3085.18,
+        "end": 3105.2,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 3042.52,
+        "end": 3063.64,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 3108.3,
+        "end": 3128.47,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2484.85,
+        "end": 2505.35,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "westcol::01a2574a-2270-7e5d-a18c-d83b1dd326e1": {
+    "processed_at": "2026-12-08T20:46:56.822878+00:00",
+    "campaign": "westcol",
+    "title": "NAVIGANG DIA 6 DEPORTIVO",
+    "clips": [
+      {
+        "start": 53.98,
+        "end": 74.11,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 77.45,
+        "end": 101.52,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 119.19,
+        "end": 139.29,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 27.03,
+        "end": 48.16,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "willito::01a25703-bb00-77ea-b67c-24d30464927a": {
+    "processed_at": "2026-12-08T20:46:56.841373+00:00",
+    "campaign": "willito",
+    "title": "72 HORAS CON LA GANGA DIA 3/4",
+    "clips": [
+      {
+        "start": 4596.43,
+        "end": 4616.87,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 4651.33,
+        "end": 4672.22,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 4620.91,
+        "end": 4641.29,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 4569.19,
+        "end": 4590.61,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 4769.2,
+        "end": 4789.58,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "yt-uclrbnb5::ebhHi2XOT-0": {
+    "processed_at": "2026-12-08T20:46:56.860226+00:00",
+    "campaign": "yt-uclrbnb5",
+    "title": "BAD BUNNY ÍCONO GLOBAL",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
