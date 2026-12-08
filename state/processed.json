@@ -19586,5 +19586,42 @@
     "title": "NESI PR SAYS GOODBYE TO EVERYONE AFTER HITTING RONI ALCA WITH A BOTTLE AT ALOFOKE'S HOUSE 3",
     "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "lonche::live-lonche-20261208-1831": {
+    "processed_at": "2026-12-08T19:16:31.207406+00:00",
+    "campaign": "lonche",
+    "title": "ESQUIANDO CON PAN Y WILLITO 24 HORAS 2026-12-08 18:31",
+    "clips": [
+      {
+        "start": 266.18,
+        "end": 287.55,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1627.05,
+        "end": 1647.49,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1118.96,
+        "end": 1146.8,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1146.8,
+        "end": 1181.68,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 945.98,
+        "end": 984.04,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
