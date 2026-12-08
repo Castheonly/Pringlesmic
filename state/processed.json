@@ -17791,11 +17791,11 @@
     ]
   },
   "yt-uclrbnb5::U004dIt8RcA": {
-    "processed_at": "2026-12-07T21:42:25.463091+00:00",
+    "processed_at": "2026-12-08T01:47:22.114837+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "DE NIÑOS ERAMOS PEORES - KIKO Y CHENTE RELATAN SU NIÑEZ",
-    "attempts": 1,
-    "error": "ERROR: unable to download video data: HTTP Error 403: Forbidden"
+    "attempts": 2,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "chanty::live-chanty-20261207-2121": {
     "processed_at": "2026-12-07T22:11:36.184404+00:00",
@@ -18684,5 +18684,12 @@
         "score": 9
       }
     ]
+  },
+  "alofokeradioshow::5tNYggGYWQE": {
+    "processed_at": "2026-12-08T01:47:22.099412+00:00",
+    "campaign": "alofokeradioshow",
+    "title": "RONY ALCA REVEALS WHETHER NESI IS LEAVING THE ALOFOKE HOUSE OR NOT AFTER THE BOTTLE INCIDENT AT H...",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
