@@ -19892,5 +19892,227 @@
     "title": "BAD BUNNY ÍCONO GLOBAL",
     "attempts": 1,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "chanty::live-chanty-20261208-2015": {
+    "processed_at": "2026-12-08T21:04:57.074053+00:00",
+    "campaign": "chanty",
+    "title": "PARTIDO CON LEYENDAS | NAVIGANG DÍA 6 🎄🎁 | KING OF IRL 🇨🇴👑 2026-12-08 20:15",
+    "clips": [
+      {
+        "start": 1373.64,
+        "end": 1396.26,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1396.88,
+        "end": 1417.27,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1351.52,
+        "end": 1373.52,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1230.26,
+        "end": 1290.26,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1322.58,
+        "end": 1343.04,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261208-2015": {
+    "processed_at": "2026-12-08T21:04:57.089638+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NAVIGANG DIA 6 | DEPORTE AL FALLO 2026-12-08 20:15",
+    "clips": [
+      {
+        "start": 1373.03,
+        "end": 1393.57,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1393.57,
+        "end": 1413.65,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1222.15,
+        "end": 1245.66,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1339.06,
+        "end": 1359.88,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1310.5,
+        "end": 1330.86,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "lonche::live-lonche-20261208-2015": {
+    "processed_at": "2026-12-08T21:04:57.104335+00:00",
+    "campaign": "lonche",
+    "title": "ESQUIANDO CON PAN Y WILLITO 24 HORAS 2026-12-08 20:15",
+    "clips": [
+      {
+        "start": 1748.04,
+        "end": 1772.55,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 444.3,
+        "end": 464.48,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 402.0,
+        "end": 422.86,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 758.36,
+        "end": 782.35,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 798.43,
+        "end": 819.25,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261208-2015": {
+    "processed_at": "2026-12-08T21:04:57.118970+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DIA 6/15 | 🎄 La Ganga 🔥 2026-12-08 20:15",
+    "clips": [
+      {
+        "start": 1264.14,
+        "end": 1285.86,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1287.96,
+        "end": 1308.0,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1240.94,
+        "end": 1264.08,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1121.22,
+        "end": 1181.22,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1213.24,
+        "end": 1233.54,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "samulx::live-samulx-20261208-2015": {
+    "processed_at": "2026-12-08T21:04:57.133259+00:00",
+    "campaign": "samulx",
+    "title": "PARTIDO DE FUTBOL CON LA GANGA | NAVIGANG DIA 6 2026-12-08 20:15",
+    "clips": [
+      {
+        "start": 1244.6,
+        "end": 1265.18,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1271.84,
+        "end": 1293.08,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1209.05,
+        "end": 1231.57,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1105.79,
+        "end": 1165.79,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 29.94,
+        "end": 89.94,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "westcol::live-westcol-20261208-2015": {
+    "processed_at": "2026-12-08T21:04:57.147818+00:00",
+    "campaign": "westcol",
+    "title": "NAVIGANG DIA 6 DEPORTIVO 2026-12-08 20:15",
+    "clips": [
+      {
+        "start": 1219.88,
+        "end": 1240.46,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1194.59,
+        "end": 1216.23,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1242.4,
+        "end": 1262.86,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1077.15,
+        "end": 1137.15,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1164.43,
+        "end": 1185.93,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
