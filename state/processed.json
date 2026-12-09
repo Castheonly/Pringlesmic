@@ -21573,10 +21573,10 @@
     "note": "recortado en vivo"
   },
   "alofokeradioshow::L4QlkBPadlw": {
-    "processed_at": "2026-12-09T17:58:35.552367+00:00",
+    "processed_at": "2026-12-09T22:58:32.101374+00:00",
     "campaign": "alofokeradioshow",
     "title": "ALOFOKE DOES THE IMPOSSIBLE: UNITES SUPREMO, SALMA, AND DAVIS FLOW IN THE SAME INTERVIEW",
-    "attempts": 1,
+    "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "katycardona::live-katycardona-20261209-2043": {
@@ -21879,5 +21879,56 @@
     "title": "🛞ESTAMOS CHILLING🛞España🛞LVF🛞",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "escueladenada::KUpaB8JxEfo": {
+    "processed_at": "2026-12-09T22:58:32.113789+00:00",
+    "campaign": "escueladenada",
+    "title": "¿Qué tanto te forjó la primera película que viste en el cine? - EP #779",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "lasapaaaaa::01a25cc5-87f8-7eb8-9246-82022d2a036b": {
+    "processed_at": "2026-12-09T22:58:32.126395+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NAVIGANG DIA 7 | DIA DE VIDEOGAMES",
+    "clips": [
+      {
+        "start": 1762.14,
+        "end": 1782.72,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1314.01,
+        "end": 1341.31,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 3062.2,
+        "end": 3085.42,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1288.15,
+        "end": 1311.33,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2002.49,
+        "end": 2022.55,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "yt-uclrbnb5::Pc0XWp_7Om4": {
+    "processed_at": "2026-12-09T22:58:32.139059+00:00",
+    "campaign": "yt-uclrbnb5",
+    "title": "ES ARCÁNGEL EL MEJOR DE TODOS LOS TIEMPOS?",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
