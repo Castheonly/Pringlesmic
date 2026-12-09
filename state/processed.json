@@ -20780,5 +20780,227 @@
         "score": 8
       }
     ]
+  },
+  "chanty::live-chanty-20261209-0110": {
+    "processed_at": "2026-12-09T02:05:27.059385+00:00",
+    "campaign": "chanty",
+    "title": "PARTIDO CON LEYENDAS | NAVIGANG DÍA 6 🎄🎁 | KING OF IRL 🇨🇴👑 2026-12-09 01:10",
+    "clips": [
+      {
+        "start": 251.31,
+        "end": 272.89,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 402.46,
+        "end": 425.2,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 53.2,
+        "end": 113.2,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 296.09,
+        "end": 317.64,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 317.64,
+        "end": 339.32,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261209-0110": {
+    "processed_at": "2026-12-09T02:05:27.078410+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NAVIGANG DIA 6 | DEPORTE AL FALLO 2026-12-09 01:10",
+    "clips": [
+      {
+        "start": 263.69,
+        "end": 283.77,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 307.07,
+        "end": 328.56,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 414.42,
+        "end": 436.12,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 63.32,
+        "end": 123.32,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 223.79,
+        "end": 244.27,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lonche::live-lonche-20261209-0110": {
+    "processed_at": "2026-12-09T02:05:27.096851+00:00",
+    "campaign": "lonche",
+    "title": "ESQUIANDO CON PAN Y WILLITO 24 HORAS 2026-12-09 01:10",
+    "clips": [
+      {
+        "start": 930.5,
+        "end": 955.29,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1030.54,
+        "end": 1051.11,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 970.78,
+        "end": 992.26,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1246.7,
+        "end": 1270.84,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1271.84,
+        "end": 1293.2,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261209-0110": {
+    "processed_at": "2026-12-09T02:05:27.116134+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DIA 6/15 | 🎄 La Ganga 🔥 2026-12-09 01:10",
+    "clips": [
+      {
+        "start": 296.82,
+        "end": 318.54,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 254.02,
+        "end": 277.78,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 403.58,
+        "end": 423.96,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 37.59,
+        "end": 58.18,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 318.86,
+        "end": 343.56,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "samulx::live-samulx-20261209-0110": {
+    "processed_at": "2026-12-09T02:05:27.135885+00:00",
+    "campaign": "samulx",
+    "title": "PARTIDO DE FUTBOL CON LA GANGA | NAVIGANG DIA 6 2026-12-09 01:10",
+    "clips": [
+      {
+        "start": 294.48,
+        "end": 318.32,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 241.9,
+        "end": 263.06,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 399.34,
+        "end": 419.6,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 47.5,
+        "end": 107.5,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 351.38,
+        "end": 372.14,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "westcol::live-westcol-20261209-0110": {
+    "processed_at": "2026-12-09T02:05:27.155944+00:00",
+    "campaign": "westcol",
+    "title": "NAVIGANG DIA 6 DEPORTIVO 2026-12-09 01:10",
+    "clips": [
+      {
+        "start": 311.71,
+        "end": 332.01,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 269.17,
+        "end": 292.25,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 418.77,
+        "end": 439.19,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 69.38,
+        "end": 129.38,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 375.39,
+        "end": 395.39,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
