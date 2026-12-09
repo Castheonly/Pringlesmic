@@ -1,10 +1,5 @@
 [
   {
-    "campaign": "samulx",
-    "started": 1795911761,
-    "until": "2026-11-29T00:33:27+00:00"
-  },
-  {
     "campaign": "westcol",
     "started": 1795914530,
     "until": "2026-11-29T01:29:14+00:00"
@@ -2478,5 +2473,45 @@
     "campaign": "chanty",
     "started": 1796760823,
     "until": "2026-12-08T23:59:21+00:00"
+  },
+  {
+    "campaign": "westcol",
+    "started": 1796760806,
+    "until": "2026-12-09T01:10:35+00:00"
+  },
+  {
+    "campaign": "lonche",
+    "started": 1796753998,
+    "until": "2026-12-09T01:10:35+00:00"
+  },
+  {
+    "campaign": "soypan",
+    "started": 1796753998,
+    "until": "2026-12-09T01:10:35+00:00"
+  },
+  {
+    "campaign": "willito",
+    "started": 1796753998,
+    "until": "2026-12-09T01:10:35+00:00"
+  },
+  {
+    "campaign": "lasapaaaaa",
+    "started": 1796760826,
+    "until": "2026-12-09T01:10:35+00:00"
+  },
+  {
+    "campaign": "reydelacity",
+    "started": 1796760811,
+    "until": "2026-12-09T01:10:35+00:00"
+  },
+  {
+    "campaign": "samulx",
+    "started": 1796760818,
+    "until": "2026-12-09T01:10:35+00:00"
+  },
+  {
+    "campaign": "chanty",
+    "started": 1796760823,
+    "until": "2026-12-09T01:10:35+00:00"
   }
 ]
