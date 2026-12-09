@@ -21615,5 +21615,227 @@
         "score": 7
       }
     ]
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261209-2135": {
+    "processed_at": "2026-12-09T22:24:02.229033+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "IRL POR MIS DISCOTECAS 2026-12-09 21:35",
+    "clips": [
+      {
+        "start": 2007.57,
+        "end": 2058.52,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 85.33,
+        "end": 105.53,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1959.86,
+        "end": 1980.12,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 50.53,
+        "end": 70.81,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1114.94,
+        "end": 1135.02,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "chanty::live-chanty-20261209-2135": {
+    "processed_at": "2026-12-09T22:24:02.248911+00:00",
+    "campaign": "chanty",
+    "title": "DIA CHILL | NAVIGANG DÍA 7 🎄🎁 | 2026-12-09 21:35",
+    "clips": [
+      {
+        "start": 1490.48,
+        "end": 1550.48,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2288.97,
+        "end": 2310.99,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2210.61,
+        "end": 2230.91,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1838.51,
+        "end": 1860.6,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2258.67,
+        "end": 2278.77,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "jaywheelerpr::live-jaywheelerpr-20261209-2135": {
+    "processed_at": "2026-12-09T22:24:02.270868+00:00",
+    "campaign": "jaywheelerpr",
+    "title": "🛞ESTAMOS CHILLING🛞España🛞LVF🛞 2026-12-09 21:35",
+    "clips": [
+      {
+        "start": 2347.54,
+        "end": 2368.32,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1386.0,
+        "end": 1406.2,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1224.62,
+        "end": 1274.52,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1171.0,
+        "end": 1195.14,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1039.76,
+        "end": 1063.28,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "katycardona::live-katycardona-20261209-2135": {
+    "processed_at": "2026-12-09T22:24:02.291148+00:00",
+    "campaign": "katycardona",
+    "title": "REPORTÁNDOME… hoy vamos de largo! 2026-12-09 21:35",
+    "clips": [
+      {
+        "start": 621.75,
+        "end": 650.61,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 488.26,
+        "end": 513.2,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 285.38,
+        "end": 306.86,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 954.8,
+        "end": 1010.83,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 312.98,
+        "end": 336.12,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "samulx::live-samulx-20261209-2135": {
+    "processed_at": "2026-12-09T22:24:02.311173+00:00",
+    "campaign": "samulx",
+    "title": "DIA DE RECUPERACION | NAVIGANG DIA 7 2026-12-09 21:35",
+    "clips": [
+      {
+        "start": 2377.12,
+        "end": 2397.14,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2333.58,
+        "end": 2353.92,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1932.72,
+        "end": 1953.46,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2157.62,
+        "end": 2179.64,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2290.5,
+        "end": 2311.74,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "westcol::live-westcol-20261209-2135": {
+    "processed_at": "2026-12-09T22:24:02.331064+00:00",
+    "campaign": "westcol",
+    "title": "NAVIGANG DIA 7 DIA DE VIDEOGAMES 2026-12-09 21:35",
+    "clips": [
+      {
+        "start": 2363.78,
+        "end": 2384.08,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1900.62,
+        "end": 1922.8,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2300.32,
+        "end": 2320.5,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2322.52,
+        "end": 2343.36,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1783.72,
+        "end": 1804.4,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
