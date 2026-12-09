@@ -19669,10 +19669,10 @@
     "note": "recortado en vivo"
   },
   "alofokeradioshow::IpAF6cLrRUo": {
-    "processed_at": "2026-12-09T01:12:09.377018+00:00",
+    "processed_at": "2026-12-09T01:53:39.065889+00:00",
     "campaign": "alofokeradioshow",
     "title": "MASHA ARRIVES READY TO TURN UP AT THE ALOFOKE 3 HOUSE",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "chanty::01a2574a-64d8-7e69-a5a1-31f580ce52ac": {
@@ -19887,10 +19887,10 @@
     ]
   },
   "yt-uclrbnb5::ebhHi2XOT-0": {
-    "processed_at": "2026-12-09T01:12:09.392513+00:00",
+    "processed_at": "2026-12-09T01:53:39.081452+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "BAD BUNNY ÍCONO GLOBAL",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "chanty::live-chanty-20261208-2015": {
