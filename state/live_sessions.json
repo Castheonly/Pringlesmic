@@ -1,15 +1,5 @@
 [
   {
-    "campaign": "reydelacity",
-    "started": 1795914720,
-    "until": "2026-11-29T04:58:41+00:00"
-  },
-  {
-    "campaign": "katycardona",
-    "started": 1795916213,
-    "until": "2026-11-29T04:58:41+00:00"
-  },
-  {
     "campaign": "andresaguirreceo",
     "started": 1795985198,
     "until": "2026-11-29T20:49:29+00:00"
@@ -2513,5 +2503,10 @@
     "campaign": "andresaguirreceo",
     "started": 1796784582,
     "until": "2026-12-09T04:39:39+00:00"
+  },
+  {
+    "campaign": "katycardona",
+    "started": 1796848619,
+    "until": "2026-12-09T20:43:46+00:00"
   }
 ]
