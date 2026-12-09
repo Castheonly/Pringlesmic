@@ -21930,5 +21930,227 @@
     "title": "ES ARCÁNGEL EL MEJOR DE TODOS LOS TIEMPOS?",
     "attempts": 1,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261209-2239": {
+    "processed_at": "2026-12-09T23:30:46.219111+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "IRL POR MIS DISCOTECAS 2026-12-09 22:39",
+    "clips": [
+      {
+        "start": 29.66,
+        "end": 50.27,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 80.35,
+        "end": 101.83,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 55.63,
+        "end": 76.65,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 118.93,
+        "end": 138.69,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 0.0,
+        "end": 26.72,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "chanty::live-chanty-20261209-2239": {
+    "processed_at": "2026-12-09T23:30:46.235504+00:00",
+    "campaign": "chanty",
+    "title": "DIA CHILL | NAVIGANG DÍA 7 🎄🎁 | 2026-12-09 22:39",
+    "clips": [
+      {
+        "start": 2380.58,
+        "end": 2399.22,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1256.53,
+        "end": 1278.71,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1291.59,
+        "end": 1351.59,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2310.57,
+        "end": 2343.85,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1218.43,
+        "end": 1256.53,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "jaywheelerpr::live-jaywheelerpr-20261209-2239": {
+    "processed_at": "2026-12-09T23:30:46.251850+00:00",
+    "campaign": "jaywheelerpr",
+    "title": "🛞ESTAMOS CHILLING🛞España🛞LVF🛞 2026-12-09 22:39",
+    "clips": [
+      {
+        "start": 1209.84,
+        "end": 1233.01,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 480.09,
+        "end": 539.92,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1783.82,
+        "end": 1808.12,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 42.56,
+        "end": 62.84,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 384.5,
+        "end": 405.5,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "katycardona::live-katycardona-20261209-2239": {
+    "processed_at": "2026-12-09T23:30:46.268323+00:00",
+    "campaign": "katycardona",
+    "title": "REPORTÁNDOME… hoy vamos de largo! 2026-12-09 22:39",
+    "clips": [
+      {
+        "start": 501.56,
+        "end": 540.51,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 813.28,
+        "end": 833.44,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 597.5,
+        "end": 637.37,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 683.86,
+        "end": 704.33,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 85.49,
+        "end": 108.84,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "samulx::live-samulx-20261209-2239": {
+    "processed_at": "2026-12-09T23:30:46.286635+00:00",
+    "campaign": "samulx",
+    "title": "DIA DE RECUPERACION | NAVIGANG DIA 7 2026-12-09 22:39",
+    "clips": [
+      {
+        "start": 470.91,
+        "end": 490.92,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 414.54,
+        "end": 434.66,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 317.63,
+        "end": 338.66,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2328.5,
+        "end": 2349.11,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 898.21,
+        "end": 919.79,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "westcol::live-westcol-20261209-2239": {
+    "processed_at": "2026-12-09T23:30:46.303502+00:00",
+    "campaign": "westcol",
+    "title": "NAVIGANG DIA 7 DIA DE VIDEOGAMES 2026-12-09 22:39",
+    "clips": [
+      {
+        "start": 1379.86,
+        "end": 1439.86,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2008.18,
+        "end": 2028.46,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 510.05,
+        "end": 530.12,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 452.59,
+        "end": 482.91,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 0.0,
+        "end": 26.58,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
