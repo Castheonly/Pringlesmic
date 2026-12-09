@@ -21409,5 +21409,160 @@
         "score": 6
       }
     ]
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261209-0439": {
+    "processed_at": "2026-12-09T05:35:05.101022+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "HICE SOLD OUT EN MI PRIMERA FIESTA EN BOGOTA 2026-12-09 04:39",
+    "clips": [],
+    "note": "sin voz"
+  },
+  "chanty::live-chanty-20261209-0439": {
+    "processed_at": "2026-12-09T05:35:05.113027+00:00",
+    "campaign": "chanty",
+    "title": "PARTIDO CON LEYENDAS | NAVIGANG DÍA 6 🎄🎁 | KING OF IRL 🇨🇴👑 2026-12-09 04:39",
+    "clips": [
+      {
+        "start": 910.38,
+        "end": 931.28,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 848.5,
+        "end": 868.74,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2059.76,
+        "end": 2081.28,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 93.56,
+        "end": 113.98,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 871.5,
+        "end": 895.52,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261209-0439": {
+    "processed_at": "2026-12-09T05:35:05.125170+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NAVIGANG DIA 6 | DEPORTE AL FALLO 2026-12-09 04:39",
+    "clips": [
+      {
+        "start": 1656.82,
+        "end": 1677.54,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 111.86,
+        "end": 157.42,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 948.28,
+        "end": 974.62,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1319.76,
+        "end": 1340.9,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 992.16,
+        "end": 1024.8,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "samulx::live-samulx-20261209-0439": {
+    "processed_at": "2026-12-09T05:35:05.137182+00:00",
+    "campaign": "samulx",
+    "title": "PARTIDO DE FUTBOL CON LA GANGA | NAVIGANG DIA 6 2026-12-09 04:39",
+    "clips": [
+      {
+        "start": 187.64,
+        "end": 247.64,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 817.5,
+        "end": 838.72,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 904.9,
+        "end": 925.76,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1313.06,
+        "end": 1333.62,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1646.22,
+        "end": 1667.18,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "westcol::live-westcol-20261209-0439": {
+    "processed_at": "2026-12-09T05:35:05.149010+00:00",
+    "campaign": "westcol",
+    "title": "NAVIGANG DIA 6 DEPORTIVO 2026-12-09 04:39",
+    "clips": [
+      {
+        "start": 1088.68,
+        "end": 1111.54,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1003.66,
+        "end": 1025.34,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2024.96,
+        "end": 2047.67,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1320.62,
+        "end": 1344.5,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 149.52,
+        "end": 169.76,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
