@@ -21578,5 +21578,42 @@
     "title": "ALOFOKE DOES THE IMPOSSIBLE: UNITES SUPREMO, SALMA, AND DAVIS FLOW IN THE SAME INTERVIEW",
     "attempts": 1,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "katycardona::live-katycardona-20261209-2043": {
+    "processed_at": "2026-12-09T21:29:39.636376+00:00",
+    "campaign": "katycardona",
+    "title": "REPORTÁNDOME… hoy vamos de largo! 2026-12-09 20:43",
+    "clips": [
+      {
+        "start": 2002.9,
+        "end": 2062.9,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 347.99,
+        "end": 368.47,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 551.39,
+        "end": 573.39,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 487.94,
+        "end": 510.14,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 153.28,
+        "end": 174.04,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
