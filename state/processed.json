@@ -21881,11 +21881,11 @@
     "note": "recortado en vivo"
   },
   "escueladenada::KUpaB8JxEfo": {
-    "processed_at": "2026-12-10T03:25:31.974585+00:00",
+    "processed_at": "2026-12-10T07:27:15.919272+00:00",
     "campaign": "escueladenada",
     "title": "¿Qué tanto te forjó la primera película que viste en el cine? - EP #779",
-    "attempts": 2,
-    "error": "ERROR: [youtube] KUpaB8JxEfo: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
+    "attempts": 3,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "lasapaaaaa::01a25cc5-87f8-7eb8-9246-82022d2a036b": {
     "processed_at": "2026-12-09T22:58:32.126395+00:00",
@@ -21925,10 +21925,10 @@
     ]
   },
   "yt-uclrbnb5::Pc0XWp_7Om4": {
-    "processed_at": "2026-12-10T03:25:31.999437+00:00",
+    "processed_at": "2026-12-10T07:27:15.931807+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "ES ARCÁNGEL EL MEJOR DE TODOS LOS TIEMPOS?",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "andresaguirreceo::live-andresaguirreceo-20261209-2239": {
