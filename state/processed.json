@@ -22300,5 +22300,153 @@
         "score": 7
       }
     ]
+  },
+  "chanty::live-chanty-20261210-0054": {
+    "processed_at": "2026-12-10T01:45:50.391967+00:00",
+    "campaign": "chanty",
+    "title": "DIA CHILL | NAVIGANG DÍA 7 🎄🎁 | 2026-12-10 00:54",
+    "clips": [
+      {
+        "start": 2351.34,
+        "end": 2372.39,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1540.3,
+        "end": 1568.64,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1936.5,
+        "end": 1959.46,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1100.73,
+        "end": 1120.83,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1040.74,
+        "end": 1061.78,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "katycardona::live-katycardona-20261210-0054": {
+    "processed_at": "2026-12-10T01:45:50.412296+00:00",
+    "campaign": "katycardona",
+    "title": "visitando las casas y las cuadras mejor adornadas en Cali ❤️ 2026-12-10 00:54",
+    "clips": [
+      {
+        "start": 796.16,
+        "end": 816.79,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 823.64,
+        "end": 867.26,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2237.4,
+        "end": 2260.1,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 321.68,
+        "end": 343.34,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 766.6,
+        "end": 788.32,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "samulx::live-samulx-20261210-0054": {
+    "processed_at": "2026-12-10T01:45:50.433159+00:00",
+    "campaign": "samulx",
+    "title": "DIA DE RECUPERACION | NAVIGANG DIA 7 2026-12-10 00:54",
+    "clips": [
+      {
+        "start": 1652.42,
+        "end": 1674.22,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1609.28,
+        "end": 1640.39,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1584.73,
+        "end": 1609.28,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 192.9,
+        "end": 213.47,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1128.43,
+        "end": 1148.66,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "westcol::live-westcol-20261210-0054": {
+    "processed_at": "2026-12-10T01:45:50.453596+00:00",
+    "campaign": "westcol",
+    "title": "NAVIGANG DIA 7 DIA DE VIDEOGAMES 2026-12-10 00:54",
+    "clips": [
+      {
+        "start": 1114.87,
+        "end": 1136.97,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1063.52,
+        "end": 1083.68,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1937.82,
+        "end": 1959.03,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 182.12,
+        "end": 203.27,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1338.06,
+        "end": 1358.2,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
