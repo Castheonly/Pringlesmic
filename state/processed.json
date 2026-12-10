@@ -21573,10 +21573,10 @@
     "note": "recortado en vivo"
   },
   "alofokeradioshow::L4QlkBPadlw": {
-    "processed_at": "2026-12-09T22:58:32.101374+00:00",
+    "processed_at": "2026-12-10T03:25:31.962531+00:00",
     "campaign": "alofokeradioshow",
     "title": "ALOFOKE DOES THE IMPOSSIBLE: UNITES SUPREMO, SALMA, AND DAVIS FLOW IN THE SAME INTERVIEW",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "katycardona::live-katycardona-20261209-2043": {
@@ -21881,11 +21881,11 @@
     "note": "recortado en vivo"
   },
   "escueladenada::KUpaB8JxEfo": {
-    "processed_at": "2026-12-09T22:58:32.113789+00:00",
+    "processed_at": "2026-12-10T03:25:31.974585+00:00",
     "campaign": "escueladenada",
     "title": "¿Qué tanto te forjó la primera película que viste en el cine? - EP #779",
-    "attempts": 1,
-    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+    "attempts": 2,
+    "error": "ERROR: [youtube] KUpaB8JxEfo: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
   },
   "lasapaaaaa::01a25cc5-87f8-7eb8-9246-82022d2a036b": {
     "processed_at": "2026-12-09T22:58:32.126395+00:00",
@@ -21925,10 +21925,10 @@
     ]
   },
   "yt-uclrbnb5::Pc0XWp_7Om4": {
-    "processed_at": "2026-12-09T22:58:32.139059+00:00",
+    "processed_at": "2026-12-10T03:25:31.999437+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "ES ARCÁNGEL EL MEJOR DE TODOS LOS TIEMPOS?",
-    "attempts": 1,
+    "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "andresaguirreceo::live-andresaguirreceo-20261209-2239": {
@@ -22640,5 +22640,42 @@
     "title": "FINAL Y SEMIFINAL DE FC 27I!!!",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "katycardona::01a25dc2-b478-767c-a115-217b9ccd0170": {
+    "processed_at": "2026-12-10T03:25:31.987138+00:00",
+    "campaign": "katycardona",
+    "title": "Stream con mi abuelo 🤣🤣",
+    "clips": [
+      {
+        "start": 1592.77,
+        "end": 1615.76,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 552.65,
+        "end": 574.04,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2048.44,
+        "end": 2069.41,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2073.37,
+        "end": 2093.49,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 204.46,
+        "end": 224.88,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
