@@ -23906,10 +23906,10 @@
     "note": "recortado en vivo"
   },
   "yt-uclrbnb5::21Y_VXmL23U": {
-    "processed_at": "2026-12-11T14:15:02.829180+00:00",
+    "processed_at": "2026-12-11T18:26:06.837012+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "JAY FONSECA REACCIONA A COMENTARIOS HACIA SU PERSONA",
-    "attempts": 1,
+    "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
