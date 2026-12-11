@@ -23557,5 +23557,42 @@
         "score": 9
       }
     ]
+  },
+  "soypan::live-soypan-20261211-0445": {
+    "processed_at": "2026-12-11T05:30:56.340947+00:00",
+    "campaign": "soypan",
+    "title": "RIP HUMO HOUSE 2026-12-11 04:45",
+    "clips": [
+      {
+        "start": 490.95,
+        "end": 518.18,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 654.74,
+        "end": 676.02,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 49.78,
+        "end": 72.02,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2367.64,
+        "end": 2388.18,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 724.04,
+        "end": 745.23,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
