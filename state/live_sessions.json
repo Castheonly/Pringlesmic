@@ -1,85 +1,5 @@
 [
   {
-    "campaign": "reydelacity",
-    "started": 1796004379,
-    "until": "2026-11-30T06:02:40+00:00"
-  },
-  {
-    "campaign": "katycardona",
-    "started": 1795993655,
-    "until": "2026-11-30T06:02:40+00:00"
-  },
-  {
-    "campaign": "chanty",
-    "started": 1796073115,
-    "until": "2026-11-30T21:20:51+00:00"
-  },
-  {
-    "campaign": "chanty",
-    "started": 1796073115,
-    "until": "2026-11-30T22:15:02+00:00"
-  },
-  {
-    "campaign": "katycardona",
-    "started": 1796074207,
-    "until": "2026-11-30T22:15:02+00:00"
-  },
-  {
-    "campaign": "momoladinastia",
-    "started": 1796075097,
-    "until": "2026-11-30T22:15:02+00:00"
-  },
-  {
-    "campaign": "samulx",
-    "started": 1796078080,
-    "until": "2026-11-30T23:20:10+00:00"
-  },
-  {
-    "campaign": "chanty",
-    "started": 1796073115,
-    "until": "2026-11-30T23:20:10+00:00"
-  },
-  {
-    "campaign": "katycardona",
-    "started": 1796074207,
-    "until": "2026-11-30T23:20:10+00:00"
-  },
-  {
-    "campaign": "momoladinastia",
-    "started": 1796075097,
-    "until": "2026-11-30T23:20:10+00:00"
-  },
-  {
-    "campaign": "samulx",
-    "started": 1796078080,
-    "until": "2026-12-01T00:25:20+00:00"
-  },
-  {
-    "campaign": "chanty",
-    "started": 1796073115,
-    "until": "2026-12-01T00:25:20+00:00"
-  },
-  {
-    "campaign": "katycardona",
-    "started": 1796074207,
-    "until": "2026-12-01T00:25:20+00:00"
-  },
-  {
-    "campaign": "momoladinastia",
-    "started": 1796075097,
-    "until": "2026-12-01T00:25:20+00:00"
-  },
-  {
-    "campaign": "chanty",
-    "started": 1796073115,
-    "until": "2026-12-01T01:29:57+00:00"
-  },
-  {
-    "campaign": "katycardona",
-    "started": 1796074207,
-    "until": "2026-12-01T01:29:57+00:00"
-  },
-  {
     "campaign": "chanty",
     "started": 1796073115,
     "until": "2026-12-01T02:27:31+00:00"
@@ -2603,5 +2523,30 @@
     "campaign": "chanty",
     "started": 1796850399,
     "until": "2026-12-10T05:27:00+00:00"
+  },
+  {
+    "campaign": "westcol",
+    "started": 1796932410,
+    "until": "2026-12-11T01:35:57+00:00"
+  },
+  {
+    "campaign": "chanty",
+    "started": 1796932416,
+    "until": "2026-12-11T01:35:57+00:00"
+  },
+  {
+    "campaign": "lasapaaaaa",
+    "started": 1796932423,
+    "until": "2026-12-11T01:35:57+00:00"
+  },
+  {
+    "campaign": "reydelacity",
+    "started": 1796932443,
+    "until": "2026-12-11T01:35:57+00:00"
+  },
+  {
+    "campaign": "samulx",
+    "started": 1796932433,
+    "until": "2026-12-11T01:35:57+00:00"
   }
 ]
