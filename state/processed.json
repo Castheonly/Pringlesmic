@@ -23261,5 +23261,42 @@
     "title": "ENTREGANDO REGALOS | NAVIGANG DIA 8",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "soypan::01a262e8-4d28-7086-b210-41542c2c70c5": {
+    "processed_at": "2026-12-11T02:56:39.374561+00:00",
+    "campaign": "soypan",
+    "title": "RIP HUMO HOUSE",
+    "clips": [
+      {
+        "start": 552.58,
+        "end": 572.96,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1005.34,
+        "end": 1026.48,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 131.9,
+        "end": 151.95,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 984.67,
+        "end": 1005.34,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 256.41,
+        "end": 278.37,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
