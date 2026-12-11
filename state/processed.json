@@ -23041,5 +23041,190 @@
         "score": 5
       }
     ]
+  },
+  "chanty::live-chanty-20261211-0135": {
+    "processed_at": "2026-12-11T02:26:54.233544+00:00",
+    "campaign": "chanty",
+    "title": "DÍA EN EL BARRIO | NAVIGANG DÍA 8 🎄🎁 | REY DEL IRL 🇨🇴👑 2026-12-11 01:35",
+    "clips": [
+      {
+        "start": 995.7,
+        "end": 1017.1,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1447.73,
+        "end": 1468.39,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 466.42,
+        "end": 487.34,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 973.24,
+        "end": 993.42,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1425.59,
+        "end": 1445.63,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261211-0135": {
+    "processed_at": "2026-12-11T02:26:54.256098+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NAVIGANG DIA 8 | 2026-12-11 01:35",
+    "clips": [
+      {
+        "start": 985.96,
+        "end": 1006.52,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1439.14,
+        "end": 1459.82,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 964.18,
+        "end": 985.84,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 487.4,
+        "end": 547.4,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1416.6,
+        "end": 1438.92,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261211-0135": {
+    "processed_at": "2026-12-11T02:26:54.278487+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DIA 8/15 | 🎄 La Ganga 🔥 2026-12-11 01:35",
+    "clips": [
+      {
+        "start": 1458.98,
+        "end": 1479.52,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 981.62,
+        "end": 1003.32,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 504.88,
+        "end": 564.88,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1434.06,
+        "end": 1455.58,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2329.69,
+        "end": 2351.53,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "samulx::live-samulx-20261211-0135": {
+    "processed_at": "2026-12-11T02:26:54.299922+00:00",
+    "campaign": "samulx",
+    "title": "ENTREGANDO REGALOS | NAVIGANG DIA 8 2026-12-11 01:35",
+    "clips": [
+      {
+        "start": 1441.91,
+        "end": 1462.43,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 985.69,
+        "end": 1006.91,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 487.94,
+        "end": 547.94,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1417.01,
+        "end": 1438.45,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 456.28,
+        "end": 477.16,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "westcol::live-westcol-20261211-0135": {
+    "processed_at": "2026-12-11T02:26:54.321676+00:00",
+    "campaign": "westcol",
+    "title": "NAVIGANG DIA 8 #WESTKOAJ 2026-12-11 01:35",
+    "clips": [
+      {
+        "start": 1383.9,
+        "end": 1415.58,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1456.21,
+        "end": 1476.49,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 976.92,
+        "end": 997.68,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 999.08,
+        "end": 1020.38,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 501.22,
+        "end": 523.86,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
