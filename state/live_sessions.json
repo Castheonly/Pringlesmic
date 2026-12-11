@@ -1,15 +1,5 @@
 [
   {
-    "campaign": "soypan",
-    "started": 1796095791,
-    "until": "2026-12-01T05:37:57+00:00"
-  },
-  {
-    "campaign": "soypan",
-    "started": 1796095791,
-    "until": "2026-12-01T06:29:43+00:00"
-  },
-  {
     "campaign": "lasapaaaaa",
     "started": 1796161350,
     "until": "2026-12-01T21:55:52+00:00"
@@ -2513,5 +2503,20 @@
     "campaign": "soypan",
     "started": 1796955721,
     "until": "2026-12-11T05:36:34+00:00"
+  },
+  {
+    "campaign": "lonche",
+    "started": 1796970183,
+    "until": "2026-12-11T06:31:06+00:00"
+  },
+  {
+    "campaign": "soypan",
+    "started": 1796955721,
+    "until": "2026-12-11T06:31:06+00:00"
+  },
+  {
+    "campaign": "willito",
+    "started": 1796970368,
+    "until": "2026-12-11T06:31:06+00:00"
   }
 ]
