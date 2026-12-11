@@ -23631,5 +23631,116 @@
         "score": 8
       }
     ]
+  },
+  "lonche::live-lonche-20261211-0631": {
+    "processed_at": "2026-12-11T07:20:49.633254+00:00",
+    "campaign": "lonche",
+    "title": "OLIVIA LA FLAKA 2 | STREAM CON NATA, TITO DOBLE P, VICTOR MENDIVIL Y OVI 2026-12-11 06:31",
+    "clips": [
+      {
+        "start": 1237.92,
+        "end": 1277.91,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 228.59,
+        "end": 250.23,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 968.96,
+        "end": 1028.96,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 175.68,
+        "end": 198.06,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 761.78,
+        "end": 781.9,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "soypan::live-soypan-20261211-0631": {
+    "processed_at": "2026-12-11T07:20:49.646591+00:00",
+    "campaign": "soypan",
+    "title": "RIP HUMO HOUSE 2026-12-11 06:31",
+    "clips": [
+      {
+        "start": 1690.38,
+        "end": 1715.73,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1296.56,
+        "end": 1318.0,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1026.25,
+        "end": 1055.25,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 865.08,
+        "end": 886.79,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 421.76,
+        "end": 442.07,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "willito::live-willito-20261211-0631": {
+    "processed_at": "2026-12-11T07:20:49.659250+00:00",
+    "campaign": "willito",
+    "title": "OLIVIA LA FLAKA 2 2026-12-11 06:31",
+    "clips": [
+      {
+        "start": 217.98,
+        "end": 239.06,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 879.23,
+        "end": 899.43,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1816.8,
+        "end": 1838.18,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1908.19,
+        "end": 1929.11,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 159.02,
+        "end": 179.14,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
