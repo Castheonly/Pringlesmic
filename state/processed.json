@@ -23816,5 +23816,79 @@
         "score": 5
       }
     ]
+  },
+  "lonche::live-lonche-20261211-0836": {
+    "processed_at": "2026-12-11T09:05:45.416951+00:00",
+    "campaign": "lonche",
+    "title": "OLIVIA LA FLAKA 2 | STREAM CON NATA, TITO DOBLE P, VICTOR MENDIVIL Y OVI 2026-12-11 08:35",
+    "clips": [
+      {
+        "start": 1180.32,
+        "end": 1204.2,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 296.63,
+        "end": 318.57,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1205.42,
+        "end": 1225.56,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 418.8,
+        "end": 442.3,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 483.64,
+        "end": 543.64,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "willito::live-willito-20261211-0836": {
+    "processed_at": "2026-12-11T09:05:45.434551+00:00",
+    "campaign": "willito",
+    "title": "OLIVIA LA FLAKA 2 2026-12-11 08:35",
+    "clips": [
+      {
+        "start": 504.65,
+        "end": 564.65,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1183.2,
+        "end": 1203.9,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1208.02,
+        "end": 1228.88,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 305.3,
+        "end": 327.46,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 447.08,
+        "end": 467.36,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
