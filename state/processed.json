@@ -25625,5 +25625,79 @@
         "score": 8
       }
     ]
+  },
+  "reydelacity::live-reydelacity-20261212-2211": {
+    "processed_at": "2026-12-12T23:02:15.497329+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DIA 10/15 l 🎄La Ganga🔥 2026-12-12 22:11",
+    "clips": [
+      {
+        "start": 932.19,
+        "end": 952.33,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 706.42,
+        "end": 728.14,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 868.81,
+        "end": 891.27,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1931.15,
+        "end": 1952.69,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1714.52,
+        "end": 1735.82,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "westcol::live-westcol-20261212-2211": {
+    "processed_at": "2026-12-12T23:02:15.513198+00:00",
+    "campaign": "westcol",
+    "title": "NAVIGANG DIA 10 | LA GANGA VS 50 MUJERES 2026-12-12 22:11",
+    "clips": [
+      {
+        "start": 1725.87,
+        "end": 1746.69,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 789.02,
+        "end": 809.02,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 554.85,
+        "end": 575.53,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 731.3,
+        "end": 751.74,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 758.76,
+        "end": 782.1,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
