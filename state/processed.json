@@ -23906,10 +23906,10 @@
     "note": "recortado en vivo"
   },
   "yt-uclrbnb5::21Y_VXmL23U": {
-    "processed_at": "2026-12-11T18:26:06.837012+00:00",
+    "processed_at": "2026-12-11T23:54:50.318747+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "JAY FONSECA REACCIONA A COMENTARIOS HACIA SU PERSONA",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "chanty::live-chanty-20261211-2116": {
@@ -24316,5 +24316,86 @@
     "title": "RETOS GANGILES | NAVIGANG DIA 9",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "alofokeradioshow::VrS9_kluc0w": {
+    "processed_at": "2026-12-11T23:54:50.252938+00:00",
+    "campaign": "alofokeradioshow",
+    "title": "LA DINAMICA QUE CASI DERRUMBA DE LA CASA DE ALOFOKE 3 (VALU, ALONDRA Y ANDREA BALDIRI)",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "jaywheelerpr::01a26755-8e70-7f41-9d47-1c0cdc593022": {
+    "processed_at": "2026-12-11T23:54:50.275018+00:00",
+    "campaign": "jaywheelerpr",
+    "title": "🛞ESTAMOS CON CONE🛞España🛞LVF🛞",
+    "clips": [
+      {
+        "start": 800.79,
+        "end": 821.17,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1314.51,
+        "end": 1336.35,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1559.06,
+        "end": 1579.2,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1459.16,
+        "end": 1480.16,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 301.07,
+        "end": 322.41,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "katycardona::01a26756-3668-7f69-87c9-9c6df50e800c": {
+    "processed_at": "2026-12-11T23:54:50.296927+00:00",
+    "campaign": "katycardona",
+    "title": "Navigang día 9!! Llegué yo MAMI 🔥🔥🔥",
+    "clips": [
+      {
+        "start": 705.18,
+        "end": 730.9,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1464.69,
+        "end": 1485.25,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1181.94,
+        "end": 1204.54,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1081.5,
+        "end": 1104.95,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1740.83,
+        "end": 1762.06,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
