@@ -25551,5 +25551,79 @@
     "title": "SALIDA DE SALMA Y ENTRADA DE ELSA OSEGUERA DE LA CASA DE ALOFOKE 3",
     "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "reydelacity::live-reydelacity-20261212-2113": {
+    "processed_at": "2026-12-12T22:01:04.158555+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DIA 10/15 l 🎄La Ganga🔥 2026-12-12 21:13",
+    "clips": [
+      {
+        "start": 2020.34,
+        "end": 2040.5,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 770.94,
+        "end": 791.06,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1601.29,
+        "end": 1622.13,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1962.18,
+        "end": 1987.86,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 837.18,
+        "end": 858.36,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "westcol::live-westcol-20261212-2113": {
+    "processed_at": "2026-12-12T22:01:04.181493+00:00",
+    "campaign": "westcol",
+    "title": "NAVIGANG DIA 10 | LA GANGA VS 30 MUJERES 2026-12-12 21:13",
+    "clips": [
+      {
+        "start": 2021.46,
+        "end": 2041.62,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 711.38,
+        "end": 731.78,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1601.31,
+        "end": 1622.05,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 770.96,
+        "end": 791.9,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1962.9,
+        "end": 1987.76,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
