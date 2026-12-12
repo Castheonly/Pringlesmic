@@ -25137,5 +25137,227 @@
         "score": 9
       }
     ]
+  },
+  "chanty::live-chanty-20261212-0255": {
+    "processed_at": "2026-12-12T03:53:31.117241+00:00",
+    "campaign": "chanty",
+    "title": "CONCURSO GANGIL | NAVIGANG DÍA 9 🎄🎁 | REY DEL IRL 🇨🇴👑 2026-12-12 02:55",
+    "clips": [
+      {
+        "start": 2184.1,
+        "end": 2205.58,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1666.23,
+        "end": 1686.23,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1494.61,
+        "end": 1516.05,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 768.4,
+        "end": 790.28,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 959.54,
+        "end": 979.94,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "katycardona::live-katycardona-20261212-0255": {
+    "processed_at": "2026-12-12T03:53:31.140594+00:00",
+    "campaign": "katycardona",
+    "title": "Navigang día 9!! Llegué yo MAMI 🔥🔥🔥 2026-12-12 02:55",
+    "clips": [
+      {
+        "start": 53.4,
+        "end": 73.74,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 5.82,
+        "end": 28.68,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2009.58,
+        "end": 2030.2,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2222.28,
+        "end": 2243.08,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 780.08,
+        "end": 800.64,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261212-0255": {
+    "processed_at": "2026-12-12T03:53:31.163236+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NAVIGANG DIA 9 | RETOS CON LA GANGA 2026-12-12 02:55",
+    "clips": [
+      {
+        "start": 1426.32,
+        "end": 1447.74,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2223.52,
+        "end": 2243.7,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1689.17,
+        "end": 1710.35,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1658.23,
+        "end": 1679.77,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2275.9,
+        "end": 2297.26,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261212-0255": {
+    "processed_at": "2026-12-12T03:53:31.185594+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DIA 9/15 | 🎄 La Ganga 🔥 2026-12-12 02:55",
+    "clips": [
+      {
+        "start": 1482.16,
+        "end": 1503.48,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 779.4,
+        "end": 800.36,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 957.52,
+        "end": 977.92,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1022.84,
+        "end": 1044.26,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2189.64,
+        "end": 2210.4,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "samulx::live-samulx-20261212-0255": {
+    "processed_at": "2026-12-12T03:53:31.208289+00:00",
+    "campaign": "samulx",
+    "title": "RETOS GANGILES | NAVIGANG DIA 9 2026-12-12 02:55",
+    "clips": [
+      {
+        "start": 1957.6,
+        "end": 1981.94,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2202.18,
+        "end": 2222.66,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2269.9,
+        "end": 2291.26,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1648.25,
+        "end": 1669.25,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1674.75,
+        "end": 1698.25,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "westcol::live-westcol-20261212-0255": {
+    "processed_at": "2026-12-12T03:53:31.230787+00:00",
+    "campaign": "westcol",
+    "title": "NAVIGANG DIA 9 RETOS 2026-12-12 02:55",
+    "clips": [
+      {
+        "start": 2260.52,
+        "end": 2281.18,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1661.47,
+        "end": 1682.75,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 18.28,
+        "end": 38.68,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 780.52,
+        "end": 801.04,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 62.8,
+        "end": 83.02,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
