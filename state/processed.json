@@ -26444,5 +26444,42 @@
     "title": "30 MUJERES VS LA GANGA NAVIGANG DIA 10",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261213-0753": {
+    "processed_at": "2026-12-13T08:39:45.971566+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "30 MUJERES VS LA GANGA NAVIGANG DIA 10 2026-12-13 07:53",
+    "clips": [
+      {
+        "start": 1386.54,
+        "end": 1408.66,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1914.16,
+        "end": 1945.04,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 893.08,
+        "end": 916.56,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1335.98,
+        "end": 1360.36,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 861.64,
+        "end": 887.18,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
