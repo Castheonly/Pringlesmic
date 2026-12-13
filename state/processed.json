@@ -26592,5 +26592,42 @@
         "score": 7
       }
     ]
+  },
+  "momoladinastia::live-momoladinastia-20261213-1439": {
+    "processed_at": "2026-12-13T15:24:01.628536+00:00",
+    "campaign": "momoladinastia",
+    "title": "GRAN FINAL - FORMULA STREAMERS GP#5 2026-12-13 14:39",
+    "clips": [
+      {
+        "start": 210.34,
+        "end": 232.14,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1848.84,
+        "end": 1872.52,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1872.52,
+        "end": 1895.32,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1826.22,
+        "end": 1848.16,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 634.56,
+        "end": 666.21,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
