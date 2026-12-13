@@ -26215,5 +26215,116 @@
     "title": "EXCURSIÒN CON ULTRA SUMMER EN SAN ANDRÈS 🌊⛵I REY DEL IRL 🇨🇴👑",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "chanty::live-chanty-20261213-0423": {
+    "processed_at": "2026-12-13T05:13:16.499514+00:00",
+    "campaign": "chanty",
+    "title": "EXCURSIÒN CON ULTRA SUMMER EN SAN ANDRÈS 🌊⛵I REY DEL IRL 🇨🇴👑 2026-12-13 04:23",
+    "clips": [
+      {
+        "start": 2169.34,
+        "end": 2189.75,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2120.54,
+        "end": 2140.77,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 584.94,
+        "end": 613.76,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 642.96,
+        "end": 702.96,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1894.1,
+        "end": 1914.44,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261213-0423": {
+    "processed_at": "2026-12-13T05:13:16.523659+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DIA 10/15 l 🎄La Ganga🔥 2026-12-13 04:23",
+    "clips": [
+      {
+        "start": 1520.19,
+        "end": 1541.71,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1282.4,
+        "end": 1303.75,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1960.64,
+        "end": 1980.88,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1451.99,
+        "end": 1472.97,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 693.15,
+        "end": 713.73,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "westcol::live-westcol-20261213-0423": {
+    "processed_at": "2026-12-13T05:13:16.548080+00:00",
+    "campaign": "westcol",
+    "title": "NAVIGANG DIA 10 | LA GANGA VS 50 MUJERES 2026-12-13 04:23",
+    "clips": [
+      {
+        "start": 1285.24,
+        "end": 1306.82,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1521.73,
+        "end": 1542.78,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1456.33,
+        "end": 1476.95,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 512.26,
+        "end": 535.32,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 876.92,
+        "end": 905.82,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
