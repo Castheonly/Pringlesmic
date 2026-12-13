@@ -2,21 +2,6 @@
   {
     "campaign": "lonche",
     "started": 1796260531,
-    "until": "2026-12-03T01:25:21+00:00"
-  },
-  {
-    "campaign": "lasapaaaaa",
-    "started": 1796248954,
-    "until": "2026-12-03T01:25:21+00:00"
-  },
-  {
-    "campaign": "andresaguirreceo",
-    "started": 1796252976,
-    "until": "2026-12-03T01:25:21+00:00"
-  },
-  {
-    "campaign": "lonche",
-    "started": 1796260531,
     "until": "2026-12-03T02:31:59+00:00"
   },
   {
@@ -2688,5 +2673,25 @@
     "campaign": "reydelacity",
     "started": 1797109341,
     "until": "2026-12-13T01:19:44+00:00"
+  },
+  {
+    "campaign": "westcol",
+    "started": 1797109334,
+    "until": "2026-12-13T02:18:50+00:00"
+  },
+  {
+    "campaign": "lasapaaaaa",
+    "started": 1797109334,
+    "until": "2026-12-13T02:18:50+00:00"
+  },
+  {
+    "campaign": "samulx",
+    "started": 1797109334,
+    "until": "2026-12-13T02:18:50+00:00"
+  },
+  {
+    "campaign": "reydelacity",
+    "started": 1797109341,
+    "until": "2026-12-13T02:18:50+00:00"
   }
 ]
