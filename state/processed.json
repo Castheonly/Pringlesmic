@@ -26680,5 +26680,12 @@
     "title": "GRAN FINAL - FORMULA STREAMERS GP#5",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "escueladenada::GP66QS_CVC0": {
+    "processed_at": "2026-12-13T21:02:21.772549+00:00",
+    "campaign": "escueladenada",
+    "title": "Se puede amar más el hobby que el oficio que te cambió la vida? feat Lenny Tavárez",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
