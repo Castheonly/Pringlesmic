@@ -26326,5 +26326,116 @@
         "score": 5
       }
     ]
+  },
+  "chanty::live-chanty-20261213-0529": {
+    "processed_at": "2026-12-13T06:19:49.113879+00:00",
+    "campaign": "chanty",
+    "title": "EXCURSIÒN CON ULTRA SUMMER EN SAN ANDRÈS 🌊⛵I REY DEL IRL 🇨🇴👑 2026-12-13 05:28",
+    "clips": [
+      {
+        "start": 262.53,
+        "end": 322.53,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 144.0,
+        "end": 167.46,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 184.97,
+        "end": 206.43,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1618.28,
+        "end": 1639.09,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1242.88,
+        "end": 1263.0,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261213-0529": {
+    "processed_at": "2026-12-13T06:19:49.130981+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DIA 10/15 l 🎄La Ganga🔥 2026-12-13 05:29",
+    "clips": [
+      {
+        "start": 338.71,
+        "end": 359.35,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 303.8,
+        "end": 324.13,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 95.46,
+        "end": 118.51,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 233.41,
+        "end": 258.14,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 174.53,
+        "end": 195.66,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "westcol::live-westcol-20261213-0529": {
+    "processed_at": "2026-12-13T06:19:49.144865+00:00",
+    "campaign": "westcol",
+    "title": "NAVIGANG DIA 10 | LA GANGA VS 50 MUJERES 2026-12-13 05:29",
+    "clips": [
+      {
+        "start": 329.12,
+        "end": 349.32,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 165.78,
+        "end": 186.22,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 290.46,
+        "end": 311.68,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 225.33,
+        "end": 249.65,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 87.51,
+        "end": 110.17,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
