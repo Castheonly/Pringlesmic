@@ -26555,5 +26555,42 @@
         "score": 7
       }
     ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261213-1026": {
+    "processed_at": "2026-12-13T11:10:55.834580+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "Charlando con la people… 2026-12-13 10:26",
+    "clips": [
+      {
+        "start": 2302.21,
+        "end": 2324.16,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1410.25,
+        "end": 1430.35,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 650.56,
+        "end": 671.98,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1595.86,
+        "end": 1640.52,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 40.18,
+        "end": 69.6,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
