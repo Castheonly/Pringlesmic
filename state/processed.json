@@ -25546,10 +25546,10 @@
     ]
   },
   "alofokeradioshow::_g9gb84174s": {
-    "processed_at": "2026-12-12T19:43:36.403947+00:00",
+    "processed_at": "2026-12-13T00:32:00.819051+00:00",
     "campaign": "alofokeradioshow",
     "title": "SALIDA DE SALMA Y ENTRADA DE ELSA OSEGUERA DE LA CASA DE ALOFOKE 3",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "reydelacity::live-reydelacity-20261212-2113": {
@@ -25801,5 +25801,42 @@
     "title": "30 MUJERES VS LA GANGA NAVIGANG DIA 10",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "andresaguirreceo::01a26c8f-c478-78e0-a26f-8a4900c07b3f": {
+    "processed_at": "2026-12-13T00:32:00.836486+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "probando los nuevos sabores de granizados",
+    "clips": [
+      {
+        "start": 4.28,
+        "end": 25.86,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 2927.41,
+        "end": 2952.79,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 32.32,
+        "end": 57.09,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1362.68,
+        "end": 1383.97,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 72.87,
+        "end": 93.85,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
