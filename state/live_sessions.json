@@ -1,30 +1,5 @@
 [
   {
-    "campaign": "lonche",
-    "started": 1796260531,
-    "until": "2026-12-03T10:29:42+00:00"
-  },
-  {
-    "campaign": "soypan",
-    "started": 1796260531,
-    "until": "2026-12-03T10:29:42+00:00"
-  },
-  {
-    "campaign": "willito",
-    "started": 1796260531,
-    "until": "2026-12-03T10:29:42+00:00"
-  },
-  {
-    "campaign": "lonche",
-    "started": 1796296990,
-    "until": "2026-12-03T11:36:49+00:00"
-  },
-  {
-    "campaign": "lonche",
-    "started": 1796296990,
-    "until": "2026-12-03T12:30:15+00:00"
-  },
-  {
     "campaign": "samulx",
     "started": 1796325143,
     "until": "2026-12-03T19:22:05+00:00"
@@ -2663,5 +2638,10 @@
     "campaign": "lasapaaaaa",
     "started": 1797148359,
     "until": "2026-12-13T10:26:51+00:00"
+  },
+  {
+    "campaign": "momoladinastia",
+    "started": 1797172150,
+    "until": "2026-12-13T14:39:32+00:00"
   }
 ]
