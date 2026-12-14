@@ -26682,11 +26682,11 @@
     "note": "recortado en vivo"
   },
   "escueladenada::GP66QS_CVC0": {
-    "processed_at": "2026-12-14T01:33:45.176966+00:00",
+    "processed_at": "2026-12-14T03:49:47.672702+00:00",
     "campaign": "escueladenada",
     "title": "Se puede amar más el hobby que el oficio que te cambió la vida? feat Lenny Tavárez",
-    "attempts": 2,
-    "error": "ERROR: [youtube] GP66QS_CVC0: This content isn’t available."
+    "attempts": 3,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "lasapaaaaa::live-lasapaaaaa-20261213-2116": {
     "processed_at": "2026-12-13T22:07:43.229489+00:00",
