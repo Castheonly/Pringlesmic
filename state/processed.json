@@ -26682,11 +26682,11 @@
     "note": "recortado en vivo"
   },
   "escueladenada::GP66QS_CVC0": {
-    "processed_at": "2026-12-13T21:02:21.772549+00:00",
+    "processed_at": "2026-12-14T01:33:45.176966+00:00",
     "campaign": "escueladenada",
     "title": "Se puede amar más el hobby que el oficio que te cambió la vida? feat Lenny Tavárez",
-    "attempts": 1,
-    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+    "attempts": 2,
+    "error": "ERROR: [youtube] GP66QS_CVC0: This content isn’t available."
   },
   "lasapaaaaa::live-lasapaaaaa-20261213-2116": {
     "processed_at": "2026-12-13T22:07:43.229489+00:00",
@@ -27055,5 +27055,42 @@
     "title": "NAVIGANG DIA 11 LEANDRO Y PIQUIÑA SE NOS CASA",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "soypan::01a2721b-d788-728f-8c87-976a596d9a6e": {
+    "processed_at": "2026-12-14T01:33:45.200825+00:00",
+    "campaign": "soypan",
+    "title": "CHIVAS CAMPEON HOY ALV",
+    "clips": [
+      {
+        "start": 758.79,
+        "end": 779.51,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 600.51,
+        "end": 620.65,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 353.6,
+        "end": 374.92,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 461.97,
+        "end": 482.65,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 538.28,
+        "end": 558.79,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
