@@ -27550,5 +27550,104 @@
     "title": "🛞ESTAMOS CON CONE🛞España🛞LVF🛞",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "chanty::live-chanty-20261214-0336": {
+    "processed_at": "2026-12-14T04:21:35.725193+00:00",
+    "campaign": "chanty",
+    "title": "FIESTA ULTRA BLACK CON ULTRA SUMMER 🌊⛵🎊I REY DEL IRL 🇨🇴👑 2026-12-14 03:36",
+    "clips": [
+      {
+        "start": 215.51,
+        "end": 275.51,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 77.08,
+        "end": 105.28,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 115.52,
+        "end": 138.5,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 451.37,
+        "end": 476.84,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1671.07,
+        "end": 1724.63,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "jaywheelerpr::live-jaywheelerpr-20261214-0336": {
+    "processed_at": "2026-12-14T04:21:35.750757+00:00",
+    "campaign": "jaywheelerpr",
+    "title": "ESTAMOS EN UN AFTER🛞LVF🛞ESPAÑA🛞 2026-12-14 03:36",
+    "clips": [
+      {
+        "start": 144.74,
+        "end": 204.74,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 101.71,
+        "end": 144.74,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 71.4,
+        "end": 91.59,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 18.72,
+        "end": 38.78,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 38.78,
+        "end": 66.8,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "soypan::live-soypan-20261214-0336": {
+    "processed_at": "2026-12-14T04:21:35.776548+00:00",
+    "campaign": "soypan",
+    "title": "CHIVAS CAMPEON HOY ALV 2026-12-14 03:36",
+    "clips": [
+      {
+        "start": 867.0,
+        "end": 887.09,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 898.04,
+        "end": 926.95,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 536.63,
+        "end": 596.63,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
