@@ -27092,5 +27092,190 @@
         "score": 7
       }
     ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261214-0127": {
+    "processed_at": "2026-12-14T02:15:39.004424+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NAVIGANG DIA 11 MI PRIMERA BODA 2026-12-14 01:27",
+    "clips": [
+      {
+        "start": 1850.32,
+        "end": 1910.32,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1033.87,
+        "end": 1055.42,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 784.24,
+        "end": 806.01,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1820.44,
+        "end": 1842.3,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 103.68,
+        "end": 125.44,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261214-0127": {
+    "processed_at": "2026-12-14T02:15:39.030489+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DIA 11/15 | 🎄 La Gran boda 🔥 2026-12-14 01:27",
+    "clips": [
+      {
+        "start": 1033.06,
+        "end": 1057.5,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 98.46,
+        "end": 119.39,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1822.49,
+        "end": 1842.68,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2102.27,
+        "end": 2122.56,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 982.11,
+        "end": 1002.41,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "samulx::live-samulx-20261214-0127": {
+    "processed_at": "2026-12-14T02:15:39.057039+00:00",
+    "campaign": "samulx",
+    "title": "NAVIGANG DIA 11 LEANDRO Y PIQUIÑA SE NOS CASA 2026-12-14 01:27",
+    "clips": [
+      {
+        "start": 1855.49,
+        "end": 1875.56,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1043.75,
+        "end": 1067.46,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2117.84,
+        "end": 2154.7,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1826.52,
+        "end": 1846.77,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 113.78,
+        "end": 134.94,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "soypan::live-soypan-20261214-0127": {
+    "processed_at": "2026-12-14T02:15:39.083524+00:00",
+    "campaign": "soypan",
+    "title": "CHIVAS CAMPEON HOY ALV 2026-12-14 01:27",
+    "clips": [
+      {
+        "start": 1727.04,
+        "end": 1747.18,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1920.46,
+        "end": 1941.14,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1538.55,
+        "end": 1559.81,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2165.06,
+        "end": 2189.28,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1841.68,
+        "end": 1863.45,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "westcol::live-westcol-20261214-0127": {
+    "processed_at": "2026-12-14T02:15:39.112298+00:00",
+    "campaign": "westcol",
+    "title": "NAVIGANG DIA 11 | LA GRAN BODA DE LA GANGA 2026-12-14 01:27",
+    "clips": [
+      {
+        "start": 781.09,
+        "end": 803.56,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1028.72,
+        "end": 1049.36,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2105.92,
+        "end": 2142.67,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1821.72,
+        "end": 1841.97,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 642.63,
+        "end": 664.68,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
