@@ -27717,5 +27717,79 @@
         "score": 5
       }
     ]
+  },
+  "chanty::live-chanty-20261214-0531": {
+    "processed_at": "2026-12-14T06:18:36.971728+00:00",
+    "campaign": "chanty",
+    "title": "FIESTA ULTRA BLACK CON ULTRA SUMMER 🌊⛵🎊I REY DEL IRL 🇨🇴👑 2026-12-14 05:31",
+    "clips": [
+      {
+        "start": 4.9,
+        "end": 30.08,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 175.1,
+        "end": 195.46,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 111.12,
+        "end": 136.64,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 79.26,
+        "end": 103.44,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 31.1,
+        "end": 57.94,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "soypan::live-soypan-20261214-0531": {
+    "processed_at": "2026-12-14T06:18:36.991858+00:00",
+    "campaign": "soypan",
+    "title": "CHIVAS CAMPEON HOY ALV 2026-12-14 05:31",
+    "clips": [
+      {
+        "start": 3.74,
+        "end": 23.76,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 744.42,
+        "end": 765.14,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 617.53,
+        "end": 646.03,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 476.67,
+        "end": 517.1,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 530.15,
+        "end": 550.58,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
