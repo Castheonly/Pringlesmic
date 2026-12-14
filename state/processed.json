@@ -27791,5 +27791,42 @@
         "score": 8
       }
     ]
+  },
+  "soypan::live-soypan-20261214-0629": {
+    "processed_at": "2026-12-14T07:13:08.027525+00:00",
+    "campaign": "soypan",
+    "title": "Casinito con BC Game 2026-12-14 06:29",
+    "clips": [
+      {
+        "start": 0.0,
+        "end": 28.64,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1702.36,
+        "end": 1736.76,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1763.85,
+        "end": 1800.37,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1283.67,
+        "end": 1320.26,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2382.74,
+        "end": 2399.96,
+        "title": "",
+        "score": 10
+      }
+    ]
   }
 }
