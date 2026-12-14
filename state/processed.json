@@ -28057,5 +28057,12 @@
         "score": 9
       }
     ]
+  },
+  "yt-uclrbnb5::13h0DlEo_Mw": {
+    "processed_at": "2026-12-14T20:41:36.472276+00:00",
+    "campaign": "yt-uclrbnb5",
+    "title": "GALLO SE CANSO DE LOS POKéMONES",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
