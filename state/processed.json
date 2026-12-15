@@ -28374,5 +28374,79 @@
         "score": 8
       }
     ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261215-0507": {
+    "processed_at": "2026-12-15T05:57:45.321104+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NOCHE DE TODO UN POCO ENTRA.. 2026-12-15 05:07",
+    "clips": [
+      {
+        "start": 1978.96,
+        "end": 2009.78,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2013.22,
+        "end": 2042.02,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 638.38,
+        "end": 658.4,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 943.18,
+        "end": 965.1,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 24.98,
+        "end": 50.62,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "soypan::live-soypan-20261215-0507": {
+    "processed_at": "2026-12-15T05:57:45.347043+00:00",
+    "campaign": "soypan",
+    "title": "IRL EN LOS MOCHIS 2026-12-15 05:07",
+    "clips": [
+      {
+        "start": 2319.24,
+        "end": 2357.22,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1736.65,
+        "end": 1757.03,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2070.64,
+        "end": 2090.7,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2042.0,
+        "end": 2062.56,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 52.64,
+        "end": 73.57,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
