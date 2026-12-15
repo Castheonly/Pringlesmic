@@ -28189,5 +28189,79 @@
         "score": 9
       }
     ]
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261215-0301": {
+    "processed_at": "2026-12-15T03:51:11.901708+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "JUGANDO NBA Y HABLANDO UN PAR DE COSAS 2026-12-15 03:01",
+    "clips": [
+      {
+        "start": 1822.0,
+        "end": 1842.07,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 291.17,
+        "end": 312.03,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 24.2,
+        "end": 50.11,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1845.25,
+        "end": 1866.64,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2187.38,
+        "end": 2209.32,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "soypan::live-soypan-20261215-0301": {
+    "processed_at": "2026-12-15T03:51:11.927771+00:00",
+    "campaign": "soypan",
+    "title": "IRL EN LOS MOCHIS 2026-12-15 03:01",
+    "clips": [
+      {
+        "start": 182.04,
+        "end": 204.26,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2170.64,
+        "end": 2204.4,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1014.1,
+        "end": 1034.22,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 146.22,
+        "end": 170.0,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 102.02,
+        "end": 125.56,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
