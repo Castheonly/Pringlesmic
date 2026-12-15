@@ -28263,5 +28263,116 @@
         "score": 7
       }
     ]
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261215-0401": {
+    "processed_at": "2026-12-15T04:52:06.478036+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "JUGANDO NBA Y HABLANDO UN PAR DE COSAS 2026-12-15 04:01",
+    "clips": [
+      {
+        "start": 1027.08,
+        "end": 1056.34,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1067.38,
+        "end": 1087.61,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1094.75,
+        "end": 1115.31,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 437.68,
+        "end": 464.03,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 831.06,
+        "end": 853.44,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261215-0401": {
+    "processed_at": "2026-12-15T04:52:06.498915+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NOCHE DE TODO UN POCO ENTRA.. 2026-12-15 04:01",
+    "clips": [
+      {
+        "start": 894.56,
+        "end": 914.92,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 660.42,
+        "end": 682.24,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 689.44,
+        "end": 711.44,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2006.56,
+        "end": 2027.48,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 61.32,
+        "end": 81.98,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "soypan::live-soypan-20261215-0401": {
+    "processed_at": "2026-12-15T04:52:06.521813+00:00",
+    "campaign": "soypan",
+    "title": "IRL EN LOS MOCHIS 2026-12-15 04:01",
+    "clips": [
+      {
+        "start": 895.74,
+        "end": 915.77,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1863.52,
+        "end": 1888.63,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1267.92,
+        "end": 1288.48,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1067.7,
+        "end": 1127.7,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 864.9,
+        "end": 888.13,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
