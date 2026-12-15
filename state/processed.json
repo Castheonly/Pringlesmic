@@ -28675,5 +28675,190 @@
         "score": 5
       }
     ]
+  },
+  "chanty::live-chanty-20261215-2204": {
+    "processed_at": "2026-12-15T22:58:42.784179+00:00",
+    "campaign": "chanty",
+    "title": "NAVIGANG DIA 12 | LA GANGA EN LA GRANJA DEL BORREGO 🐔🎄 | EL REY DEL IRL 👑🇨🇴 2026-12-15 22:04",
+    "clips": [
+      {
+        "start": 2224.66,
+        "end": 2252.75,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2164.44,
+        "end": 2185.46,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2198.66,
+        "end": 2218.84,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2256.15,
+        "end": 2275.43,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 35.68,
+        "end": 56.42,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261215-2204": {
+    "processed_at": "2026-12-15T22:58:42.804765+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "SIENDO GRANJEROS CON EL BORREGO NAVIGANG DIA 12 2026-12-15 22:04",
+    "clips": [
+      {
+        "start": 2264.45,
+        "end": 2286.82,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2189.0,
+        "end": 2209.66,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 573.04,
+        "end": 594.66,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2220.24,
+        "end": 2240.94,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 841.77,
+        "end": 866.33,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "momoladinastia::live-momoladinastia-20261215-2204": {
+    "processed_at": "2026-12-15T22:58:42.825988+00:00",
+    "campaign": "momoladinastia",
+    "title": "ULTIMO STREAM 2026-12-15 22:04",
+    "clips": [
+      {
+        "start": 2134.42,
+        "end": 2157.22,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1204.46,
+        "end": 1232.24,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 220.81,
+        "end": 243.09,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1162.78,
+        "end": 1191.46,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1769.28,
+        "end": 1796.92,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "samulx::live-samulx-20261215-2204": {
+    "processed_at": "2026-12-15T22:58:42.846594+00:00",
+    "campaign": "samulx",
+    "title": "NAVIGANG DIA 12 VISITANDO AL BORREGO Y SU GRANJA 2026-12-15 22:04",
+    "clips": [
+      {
+        "start": 2253.39,
+        "end": 2274.43,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2210.1,
+        "end": 2230.92,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2178.94,
+        "end": 2200.88,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 31.12,
+        "end": 53.28,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 564.64,
+        "end": 587.14,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "westcol::live-westcol-20261215-2204": {
+    "processed_at": "2026-12-15T22:58:42.866749+00:00",
+    "campaign": "westcol",
+    "title": "NAVIGANG DIA 12 EN LA GRANJA DEL BORREGO 2026-12-15 22:04",
+    "clips": [
+      {
+        "start": 2235.66,
+        "end": 2263.6,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2206.2,
+        "end": 2226.82,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2180.34,
+        "end": 2202.96,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 828.44,
+        "end": 849.98,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 41.58,
+        "end": 62.32,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
