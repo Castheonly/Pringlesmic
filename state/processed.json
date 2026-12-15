@@ -28064,5 +28064,42 @@
     "title": "GALLO SE CANSO DE LOS POKéMONES",
     "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261215-0018": {
+    "processed_at": "2026-12-15T01:07:16.872071+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "JUGANDO NBA Y HABLANDO UN PAR DE COSAS 2026-12-15 00:18",
+    "clips": [
+      {
+        "start": 1666.45,
+        "end": 1686.81,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 225.61,
+        "end": 280.57,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2228.58,
+        "end": 2253.88,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2111.32,
+        "end": 2133.18,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 819.34,
+        "end": 839.99,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
