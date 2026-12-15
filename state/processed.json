@@ -28582,24 +28582,24 @@
     "note": "sin voz"
   },
   "escueladenada::5-oOkVhi9zc": {
-    "processed_at": "2026-12-15T18:32:24.285833+00:00",
+    "processed_at": "2026-12-15T19:36:32.974893+00:00",
     "campaign": "escueladenada",
     "title": "¿Deberían probibir los teléfonos en los conciertos?",
-    "attempts": 1,
+    "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "ibaillanos::inFXXQ8sez0": {
-    "processed_at": "2026-12-15T18:32:24.311703+00:00",
+    "processed_at": "2026-12-15T19:36:32.995464+00:00",
     "campaign": "ibaillanos",
     "title": "Así es la Nueva Vida de Fernanfloo",
-    "attempts": 1,
-    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+    "attempts": 2,
+    "error": "ERROR: [youtube] inFXXQ8sez0: Video unavailable. This content isn’t available."
   },
   "yt-uclrbnb5::ffPFKjnkkW4": {
-    "processed_at": "2026-12-15T18:32:24.337443+00:00",
+    "processed_at": "2026-12-15T19:36:33.017815+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "EASY - JLEXIS, DIFERENCIAS CON MAJADOR Y GUERRA CON ELENDOUX",
-    "attempts": 1,
+    "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
