@@ -28152,5 +28152,42 @@
         "score": 8
       }
     ]
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261215-0205": {
+    "processed_at": "2026-12-15T02:55:45.594021+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "JUGANDO NBA Y HABLANDO UN PAR DE COSAS 2026-12-15 02:05",
+    "clips": [
+      {
+        "start": 1879.02,
+        "end": 1906.61,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 654.59,
+        "end": 714.59,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 264.63,
+        "end": 295.08,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 184.1,
+        "end": 207.34,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 459.1,
+        "end": 483.07,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
