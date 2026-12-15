@@ -28110,10 +28110,10 @@
     "note": "recortado en vivo"
   },
   "yt-uclrbnb5::PvBqRbiezvs": {
-    "processed_at": "2026-12-15T06:09:37.937149+00:00",
+    "processed_at": "2026-12-15T10:11:27.798527+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "AUSTINCITO: SER HIJO DE ARCA, MUSICA NUEVA Y SER PAPÁ",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "andresaguirreceo::live-andresaguirreceo-20261215-0113": {
@@ -28573,5 +28573,12 @@
         "score": 7
       }
     ]
+  },
+  "lasapaaaaa::01a277a5-ac60-7dd3-9270-8a194b732f37": {
+    "processed_at": "2026-12-15T10:11:27.783125+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NAVIGANG DIA 11 MI PRIMERA BODA",
+    "clips": [],
+    "note": "sin voz"
   }
 }
