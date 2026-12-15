@@ -28462,5 +28462,42 @@
     "title": "IRL EN LOS MOCHIS",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "soypan::live-soypan-20261215-0608": {
+    "processed_at": "2026-12-15T06:56:48.758991+00:00",
+    "campaign": "soypan",
+    "title": "IRL EN LOS MOCHIS 2026-12-15 06:08",
+    "clips": [
+      {
+        "start": 1217.06,
+        "end": 1242.56,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1306.2,
+        "end": 1327.74,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1713.96,
+        "end": 1734.22,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1389.48,
+        "end": 1410.46,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1743.64,
+        "end": 1773.2,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
