@@ -28115,5 +28115,42 @@
     "title": "AUSTINCITO: SER HIJO DE ARCA, MUSICA NUEVA Y SER PAPÁ",
     "attempts": 1,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261215-0113": {
+    "processed_at": "2026-12-15T01:59:37.001833+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "JUGANDO NBA Y HABLANDO UN PAR DE COSAS 2026-12-15 01:12",
+    "clips": [
+      {
+        "start": 644.13,
+        "end": 667.9,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1396.0,
+        "end": 1416.45,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 211.23,
+        "end": 231.81,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 286.42,
+        "end": 317.39,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2226.25,
+        "end": 2243.99,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
