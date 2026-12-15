@@ -28108,5 +28108,12 @@
     "title": "JUGANDO NBA Y HABLANDO UN PAR DE COSAS",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "yt-uclrbnb5::PvBqRbiezvs": {
+    "processed_at": "2026-12-15T01:14:25.654191+00:00",
+    "campaign": "yt-uclrbnb5",
+    "title": "AUSTINCITO: SER HIJO DE ARCA, MUSICA NUEVA Y SER PAPÁ",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
