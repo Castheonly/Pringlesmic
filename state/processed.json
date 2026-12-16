@@ -28589,11 +28589,11 @@
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "ibaillanos::inFXXQ8sez0": {
-    "processed_at": "2026-12-15T19:36:32.995464+00:00",
+    "processed_at": "2026-12-16T00:38:25.633622+00:00",
     "campaign": "ibaillanos",
     "title": "Así es la Nueva Vida de Fernanfloo",
-    "attempts": 2,
-    "error": "ERROR: [youtube] inFXXQ8sez0: Video unavailable. This content isn’t available."
+    "attempts": 3,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "yt-uclrbnb5::ffPFKjnkkW4": {
     "processed_at": "2026-12-15T19:36:33.017815+00:00",
@@ -29087,5 +29087,56 @@
     "title": "NAVIGANG DIA 12 VISITANDO AL BORREGO Y SU GRANJA",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "andresaguirreceo::01a27c0f-4bf8-738d-9a51-45d3c494c538": {
+    "processed_at": "2026-12-16T00:38:25.584953+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "JUGANDO NBA Y HABLANDO UN PAR DE COSAS",
+    "clips": [
+      {
+        "start": 8.4,
+        "end": 28.46,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 89.12,
+        "end": 112.04,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 57.26,
+        "end": 89.12,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 157.18,
+        "end": 217.18,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 253.94,
+        "end": 276.68,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "escueladenada::PKDlsQIZD_k": {
+    "processed_at": "2026-12-16T00:38:25.609116+00:00",
+    "campaign": "escueladenada",
+    "title": "¿Es mucho mejor para Clara no haber ganado el Miss Universo?",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "yt-uclrbnb5::cJmwbwjff6Q": {
+    "processed_at": "2026-12-16T00:38:25.657959+00:00",
+    "campaign": "yt-uclrbnb5",
+    "title": "BIG SOTO SE EMBRIAGA CON CHENTE",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
