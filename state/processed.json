@@ -29984,5 +29984,42 @@
         "score": 5
       }
     ]
+  },
+  "soypan::live-soypan-20261216-0716": {
+    "processed_at": "2026-12-16T08:02:08.200553+00:00",
+    "campaign": "soypan",
+    "title": "JELTY FEST 2026-12-16 07:16",
+    "clips": [
+      {
+        "start": 1988.6,
+        "end": 2012.59,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1316.6,
+        "end": 1337.72,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1240.86,
+        "end": 1261.4,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1530.74,
+        "end": 1560.73,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2032.82,
+        "end": 2053.4,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
