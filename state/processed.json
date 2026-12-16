@@ -29126,17 +29126,17 @@
     ]
   },
   "escueladenada::PKDlsQIZD_k": {
-    "processed_at": "2026-12-16T00:38:25.609116+00:00",
+    "processed_at": "2026-12-16T04:54:14.907204+00:00",
     "campaign": "escueladenada",
     "title": "¿Es mucho mejor para Clara no haber ganado el Miss Universo?",
-    "attempts": 1,
+    "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "yt-uclrbnb5::cJmwbwjff6Q": {
-    "processed_at": "2026-12-16T00:38:25.657959+00:00",
+    "processed_at": "2026-12-16T04:54:14.934972+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "BIG SOTO SE EMBRIAGA CON CHENTE",
-    "attempts": 1,
+    "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "andresaguirreceo::live-andresaguirreceo-20261216-0022": {
@@ -29774,5 +29774,42 @@
     "title": "JELTY FEST",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "andresaguirreceo::01a27cfa-b1b0-7a4c-9cd7-2a47a8c06ea6": {
+    "processed_at": "2026-12-16T04:54:14.880125+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "hablando con emprendedores",
+    "clips": [
+      {
+        "start": 0.0,
+        "end": 34.5,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 133.66,
+        "end": 156.59,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 177.07,
+        "end": 198.16,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 223.12,
+        "end": 248.15,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2584.84,
+        "end": 2606.1,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
