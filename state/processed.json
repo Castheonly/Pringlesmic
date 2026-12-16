@@ -30065,5 +30065,42 @@
     "title": "hablando con emprendedores",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "soypan::live-soypan-20261216-0859": {
+    "processed_at": "2026-12-16T09:43:04.000904+00:00",
+    "campaign": "soypan",
+    "title": "JELTY FEST 2026 2026-12-16 08:59",
+    "clips": [
+      {
+        "start": 36.5,
+        "end": 68.1,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1657.39,
+        "end": 1684.43,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1911.06,
+        "end": 1930.59,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1834.57,
+        "end": 1870.49,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1693.85,
+        "end": 1721.18,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
