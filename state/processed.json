@@ -29138,5 +29138,190 @@
     "title": "BIG SOTO SE EMBRIAGA CON CHENTE",
     "attempts": 1,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261216-0022": {
+    "processed_at": "2026-12-16T01:10:02.476272+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "JUGANDO NBA Y HABLANDO UN PAR DE COSAS 2026-12-16 00:22",
+    "clips": [
+      {
+        "start": 2076.4,
+        "end": 2096.88,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2137.7,
+        "end": 2165.26,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1829.03,
+        "end": 1854.07,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 148.0,
+        "end": 170.78,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1475.32,
+        "end": 1499.04,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "chanty::live-chanty-20261216-0022": {
+    "processed_at": "2026-12-16T01:10:02.494386+00:00",
+    "campaign": "chanty",
+    "title": "NAVIGANG DIA 12 | LA GANGA EN LA GRANJA DEL BORREGO 🐔🎄 | EL REY DEL IRL 👑🇨🇴 2026-12-16 00:22",
+    "clips": [
+      {
+        "start": 1398.42,
+        "end": 1419.1,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1374.18,
+        "end": 1394.78,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 551.32,
+        "end": 576.26,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 0.0,
+        "end": 21.86,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1929.48,
+        "end": 1950.36,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261216-0022": {
+    "processed_at": "2026-12-16T01:10:02.512408+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "SIENDO GRANJEROS CON EL BORREGO NAVIGANG DIA 12 2026-12-16 00:22",
+    "clips": [
+      {
+        "start": 1425.64,
+        "end": 1447.08,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1947.52,
+        "end": 1969.96,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 433.78,
+        "end": 461.42,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1398.06,
+        "end": 1418.78,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 591.02,
+        "end": 611.94,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "samulx::live-samulx-20261216-0022": {
+    "processed_at": "2026-12-16T01:10:02.530116+00:00",
+    "campaign": "samulx",
+    "title": "NAVIGANG DIA 12 VISITANDO AL BORREGO Y SU GRANJA 2026-12-16 00:22",
+    "clips": [
+      {
+        "start": 1410.78,
+        "end": 1431.38,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1386.42,
+        "end": 1407.16,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 423.08,
+        "end": 450.16,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 583.64,
+        "end": 609.18,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 8.78,
+        "end": 30.38,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "westcol::live-westcol-20261216-0022": {
+    "processed_at": "2026-12-16T01:10:02.547977+00:00",
+    "campaign": "westcol",
+    "title": "NAVIGANG DIA 12 EN LA GRANJA DEL BORREGO 2026-12-16 00:22",
+    "clips": [
+      {
+        "start": 1422.32,
+        "end": 1442.66,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 585.8,
+        "end": 607.74,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 445.02,
+        "end": 466.22,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1398.02,
+        "end": 1418.66,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 20.38,
+        "end": 41.92,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
