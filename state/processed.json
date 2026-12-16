@@ -30111,10 +30111,17 @@
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "yt-uclrbnb5::4b4_Q6fVSpQ": {
-    "processed_at": "2026-12-16T17:41:42.898459+00:00",
+    "processed_at": "2026-12-16T21:07:35.227929+00:00",
     "campaign": "yt-uclrbnb5",
-    "title": "EL PLAN DE BUKÉLE CON HAITÍ EXPLICADO",
-    "attempts": 1,
+    "title": "JAY SE LAS CANTA AL PIP",
+    "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "escueladenada::yk57ula2XRU": {
+    "processed_at": "2026-12-16T21:07:35.210765+00:00",
+    "campaign": "escueladenada",
+    "title": "Avengers: Doomsday y las razones del declive de los superhéroes - EP #780",
+    "attempts": 1,
+    "error": "ERROR: [youtube] yk57ula2XRU: This content isn’t available."
   }
 }
