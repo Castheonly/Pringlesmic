@@ -29693,5 +29693,79 @@
         "score": 10
       }
     ]
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261216-0339": {
+    "processed_at": "2026-12-16T04:25:44.731778+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "hablando con emprendedores 2026-12-16 03:39",
+    "clips": [
+      {
+        "start": 588.62,
+        "end": 609.5,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 446.58,
+        "end": 479.68,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 75.39,
+        "end": 97.55,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 509.53,
+        "end": 536.52,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 148.48,
+        "end": 174.62,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "soypan::live-soypan-20261216-0339": {
+    "processed_at": "2026-12-16T04:25:44.747270+00:00",
+    "campaign": "soypan",
+    "title": "JELTY FEST 2026-12-16 03:39",
+    "clips": [
+      {
+        "start": 349.76,
+        "end": 375.9,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1549.3,
+        "end": 1569.98,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 188.35,
+        "end": 208.38,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1312.25,
+        "end": 1372.25,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1516.2,
+        "end": 1536.44,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
