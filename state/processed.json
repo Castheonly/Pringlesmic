@@ -30232,5 +30232,153 @@
     "title": "Ventajas de jugar golf siendo músico",
     "attempts": 1,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "bigligas::live-bigligas-20261217-2004": {
+    "processed_at": "2026-12-17T20:52:30.789102+00:00",
+    "campaign": "bigligas",
+    "title": "TORNEO DEL AÑO PRODUCTORES MUSICALES!!!!! 2026-12-17 20:04",
+    "clips": [
+      {
+        "start": 160.12,
+        "end": 180.2,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 236.34,
+        "end": 256.74,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 401.37,
+        "end": 422.81,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 789.41,
+        "end": 812.55,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 437.83,
+        "end": 460.95,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "chanty::live-chanty-20261217-2004": {
+    "processed_at": "2026-12-17T20:52:30.811565+00:00",
+    "campaign": "chanty",
+    "title": "NAVIGANG DÍA 13 🎄🎅 VISITNDO LAS CALLES DE ARGENTINA CON LA GANGA 🇦🇷 I REY DEL IRL 👑🇨🇴 2026-12-17 20:04",
+    "clips": [
+      {
+        "start": 2352.4,
+        "end": 2374.18,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2312.83,
+        "end": 2334.16,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1942.42,
+        "end": 1962.96,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1452.56,
+        "end": 1474.8,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2092.66,
+        "end": 2114.04,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261217-2004": {
+    "processed_at": "2026-12-17T20:52:30.834248+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DAY 13/15 | 🎄 LLEGAMOS A ARGENTINA🔥 2026-12-17 20:04",
+    "clips": [
+      {
+        "start": 2310.53,
+        "end": 2330.64,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2349.12,
+        "end": 2370.3,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1934.28,
+        "end": 1955.87,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1445.52,
+        "end": 1467.72,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2085.56,
+        "end": 2106.92,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "westcol::live-westcol-20261217-2004": {
+    "processed_at": "2026-12-17T20:52:30.856758+00:00",
+    "campaign": "westcol",
+    "title": "EN BUENOS AIRES ARGENTINA CON LA CREW 2026-12-17 20:04",
+    "clips": [
+      {
+        "start": 2313.07,
+        "end": 2333.22,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2347.68,
+        "end": 2369.64,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1447.96,
+        "end": 1470.26,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1936.76,
+        "end": 1957.73,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2088.1,
+        "end": 2109.48,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
