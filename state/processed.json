@@ -30118,10 +30118,10 @@
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "escueladenada::yk57ula2XRU": {
-    "processed_at": "2026-12-17T01:16:27.455737+00:00",
+    "processed_at": "2026-12-17T05:27:32.759015+00:00",
     "campaign": "escueladenada",
     "title": "Avengers: Doomsday y las razones del declive de los superhéroes - EP #780",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
