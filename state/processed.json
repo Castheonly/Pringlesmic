@@ -30123,5 +30123,79 @@
     "title": "Avengers: Doomsday y las razones del declive de los superhéroes - EP #780",
     "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "reydelacity::live-reydelacity-20261217-1900": {
+    "processed_at": "2026-12-17T19:53:09.217567+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DAY 13/15 | 🎄 LLEGAMOS A ARGENTINA🔥 2026-12-17 19:00",
+    "clips": [
+      {
+        "start": 1839.69,
+        "end": 1860.43,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1242.96,
+        "end": 1263.78,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1416.26,
+        "end": 1437.74,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1206.28,
+        "end": 1228.18,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 560.89,
+        "end": 581.57,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "westcol::live-westcol-20261217-1900": {
+    "processed_at": "2026-12-17T19:53:09.233820+00:00",
+    "campaign": "westcol",
+    "title": "EN BUENOS AIRES ARGENTINA CON LA CREW 2026-12-17 19:00",
+    "clips": [
+      {
+        "start": 1970.96,
+        "end": 1993.06,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1375.47,
+        "end": 1396.31,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1340.33,
+        "end": 1360.75,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1543.81,
+        "end": 1564.72,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 693.84,
+        "end": 714.04,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
