@@ -30211,5 +30211,86 @@
     "title": "EN BUENOS AIRES ARGENTINA CON LA CREW",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "bigligas::01a28569-ace8-709a-a312-57ee120c6d64": {
+    "processed_at": "2026-12-17T20:35:37.653882+00:00",
+    "campaign": "bigligas",
+    "title": "TORNEO DEL AÑO PRODUCTORES MUSICALES!!!!!",
+    "clips": [
+      {
+        "start": 2868.16,
+        "end": 2891.32,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2834.84,
+        "end": 2856.52,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 3062.02,
+        "end": 3100.92,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 823.38,
+        "end": 883.38,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 799.74,
+        "end": 820.56,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "chanty::01a28585-4750-762c-96a3-5f4d8fc0179e": {
+    "processed_at": "2026-12-17T20:35:37.681582+00:00",
+    "campaign": "chanty",
+    "title": "NAVIGANG DÍA 13 🎄🎅 VISITNDO LAS CALLES DE ARGENTINA CON LA GANGA 🇦🇷 I REY DEL IRL 👑🇨🇴",
+    "clips": [
+      {
+        "start": 1069.31,
+        "end": 1092.01,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 862.61,
+        "end": 882.65,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1019.67,
+        "end": 1040.33,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1390.45,
+        "end": 1410.72,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 769.56,
+        "end": 790.24,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "escueladenada::Lxm3VZ-VEZw": {
+    "processed_at": "2026-12-17T20:35:37.709615+00:00",
+    "campaign": "escueladenada",
+    "title": "Ventajas de jugar golf siendo músico",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
