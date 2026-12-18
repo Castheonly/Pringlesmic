@@ -31134,5 +31134,190 @@
         "score": 9
       }
     ]
+  },
+  "bigligas::live-bigligas-20261218-0248": {
+    "processed_at": "2026-12-18T03:41:50.502826+00:00",
+    "campaign": "bigligas",
+    "title": "TORNEO DEL AÑO PRODUCTORES MUSICALES!!!!! 2026-12-18 02:48",
+    "clips": [
+      {
+        "start": 0.0,
+        "end": 21.18,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 93.81,
+        "end": 119.25,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 52.52,
+        "end": 75.4,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 168.79,
+        "end": 192.3,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 31.02,
+        "end": 52.52,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "chanty::live-chanty-20261218-0248": {
+    "processed_at": "2026-12-18T03:41:50.520037+00:00",
+    "campaign": "chanty",
+    "title": "NAVIGANG DÍA 13 🎄🎅 VISITANDO LAS CALLES DE ARGENTINA CON LA GANGA 🇦🇷 I REY DEL IRL 👑🇨🇴 2026-12-18 02:48",
+    "clips": [
+      {
+        "start": 1753.58,
+        "end": 1775.36,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2287.38,
+        "end": 2308.34,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2256.2,
+        "end": 2276.29,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2020.13,
+        "end": 2040.96,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2195.97,
+        "end": 2221.55,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "katycardona::live-katycardona-20261218-0248": {
+    "processed_at": "2026-12-18T03:41:50.538071+00:00",
+    "campaign": "katycardona",
+    "title": "Llegamos a tumaco 🔥🔥a darla TODA! 2026-12-18 02:48",
+    "clips": [
+      {
+        "start": 101.82,
+        "end": 145.44,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 145.52,
+        "end": 205.52,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 229.92,
+        "end": 289.91999999999996,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 704.9,
+        "end": 764.9,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 812.8,
+        "end": 872.8,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261218-0248": {
+    "processed_at": "2026-12-18T03:41:50.555711+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DAY 13/15 | 🎄 LLEGAMOS A ARGENTINA🔥 2026-12-18 02:48",
+    "clips": [
+      {
+        "start": 1744.92,
+        "end": 1769.86,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2248.02,
+        "end": 2269.48,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2352.72,
+        "end": 2369.83,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2277.54,
+        "end": 2298.25,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1781.49,
+        "end": 1801.59,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "westcol::live-westcol-20261218-0248": {
+    "processed_at": "2026-12-18T03:41:50.573690+00:00",
+    "campaign": "westcol",
+    "title": "EN BUENOS AIRES ARGENTINA CON LA CREW 2026-12-18 02:48",
+    "clips": [
+      {
+        "start": 1745.12,
+        "end": 1767.44,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2268.41,
+        "end": 2293.23,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2214.32,
+        "end": 2234.82,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1790.37,
+        "end": 1810.38,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2354.42,
+        "end": 2371.86,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
