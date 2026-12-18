@@ -30227,11 +30227,11 @@
     "note": "recortado en vivo"
   },
   "escueladenada::Lxm3VZ-VEZw": {
-    "processed_at": "2026-12-18T09:43:16.018223+00:00",
+    "processed_at": "2026-12-18T13:58:51.886533+00:00",
     "campaign": "escueladenada",
     "title": "Ventajas de jugar golf siendo músico",
-    "attempts": 2,
-    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+    "attempts": 3,
+    "error": "ERROR: [youtube] Lxm3VZ-VEZw: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
   },
   "bigligas::live-bigligas-20261217-2004": {
     "processed_at": "2026-12-17T20:52:30.789102+00:00",
