@@ -30826,17 +30826,17 @@
     ]
   },
   "escueladenada::QXT9uoFbDEc": {
-    "processed_at": "2026-12-18T05:06:08.693182+00:00",
+    "processed_at": "2026-12-18T05:28:04.437142+00:00",
     "campaign": "escueladenada",
     "title": "La verdad detrás del polémico vestido de Clara Vegas explicado por ella misma",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "yt-uclrbnb5::6EP--0t2XVw": {
-    "processed_at": "2026-12-18T05:06:08.712320+00:00",
+    "processed_at": "2026-12-18T05:28:04.455661+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "FINCHE QUIERE PELEAR CON GALLO",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "bigligas::live-bigligas-20261218-0035": {
