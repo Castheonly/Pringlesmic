@@ -31727,5 +31727,153 @@
         "score": 8
       }
     ]
+  },
+  "chanty::live-chanty-20261218-0718": {
+    "processed_at": "2026-12-18T08:06:20.989642+00:00",
+    "campaign": "chanty",
+    "title": "NAVIGANG DÍA 13 🎄🎅 VISITANDO LAS CALLES DE ARGENTINA CON LA GANGA 🇦🇷 I REY DEL IRL 👑🇨🇴 2026-12-18 07:18",
+    "clips": [
+      {
+        "start": 840.42,
+        "end": 861.5,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1340.07,
+        "end": 1363.54,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1157.84,
+        "end": 1178.04,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2005.22,
+        "end": 2025.32,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 288.86,
+        "end": 309.5,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261218-0718": {
+    "processed_at": "2026-12-18T08:06:21.013768+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "NAVIGANG DÍA 13 EN ARGENTINA 🇦🇷 2026-12-18 07:18",
+    "clips": [
+      {
+        "start": 834.34,
+        "end": 855.07,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1329.33,
+        "end": 1352.79,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2002.15,
+        "end": 2024.35,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 287.7,
+        "end": 308.28,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 311.6,
+        "end": 337.11,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261218-0718": {
+    "processed_at": "2026-12-18T08:06:21.038187+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DAY 13/15 | 🎄 LLEGAMOS A ARGENTINA🔥 2026-12-18 07:18",
+    "clips": [
+      {
+        "start": 862.5,
+        "end": 893.03,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1347.61,
+        "end": 1370.71,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1174.37,
+        "end": 1194.91,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 305.68,
+        "end": 326.24,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2019.21,
+        "end": 2040.8,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "westcol::live-westcol-20261218-0718": {
+    "processed_at": "2026-12-18T08:06:21.062623+00:00",
+    "campaign": "westcol",
+    "title": "EN BUENOS AIRES ARGENTINA CON LA CREW 2026-12-18 07:18",
+    "clips": [
+      {
+        "start": 849.34,
+        "end": 879.92,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1339.72,
+        "end": 1362.96,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1158.06,
+        "end": 1180.74,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 762.5,
+        "end": 782.64,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 291.5,
+        "end": 312.16,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
