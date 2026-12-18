@@ -31468,5 +31468,116 @@
     "title": "Llegamos a tumaco 🔥🔥a darla TODA!",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "chanty::live-chanty-20261218-0504": {
+    "processed_at": "2026-12-18T05:53:25.526564+00:00",
+    "campaign": "chanty",
+    "title": "NAVIGANG DÍA 13 🎄🎅 VISITANDO LAS CALLES DE ARGENTINA CON LA GANGA 🇦🇷 I REY DEL IRL 👑🇨🇴 2026-12-18 05:04",
+    "clips": [
+      {
+        "start": 488.59,
+        "end": 509.07,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 725.86,
+        "end": 756.54,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 0.0,
+        "end": 20.42,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2269.2,
+        "end": 2309.35,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 539.38,
+        "end": 599.38,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261218-0504": {
+    "processed_at": "2026-12-18T05:53:25.549503+00:00",
+    "campaign": "reydelacity",
+    "title": "#NaviGANG DAY 13/15 | 🎄 LLEGAMOS A ARGENTINA🔥 2026-12-18 05:04",
+    "clips": [
+      {
+        "start": 2257.34,
+        "end": 2291.2,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 665.86,
+        "end": 685.91,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 429.68,
+        "end": 450.24,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2209.22,
+        "end": 2249.76,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 456.29,
+        "end": 478.01,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "westcol::live-westcol-20261218-0504": {
+    "processed_at": "2026-12-18T05:53:25.572770+00:00",
+    "campaign": "westcol",
+    "title": "EN BUENOS AIRES ARGENTINA CON LA CREW 2026-12-18 05:04",
+    "clips": [
+      {
+        "start": 711.81,
+        "end": 733.3,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 151.18,
+        "end": 211.18,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 881.48,
+        "end": 902.98,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 94.68,
+        "end": 116.36,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2252.95,
+        "end": 2293.24,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
