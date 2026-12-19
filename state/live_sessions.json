@@ -2,101 +2,6 @@
   {
     "campaign": "westcol",
     "started": 1796760806,
-    "until": "2026-12-09T01:10:35+00:00"
-  },
-  {
-    "campaign": "lonche",
-    "started": 1796753998,
-    "until": "2026-12-09T01:10:35+00:00"
-  },
-  {
-    "campaign": "soypan",
-    "started": 1796753998,
-    "until": "2026-12-09T01:10:35+00:00"
-  },
-  {
-    "campaign": "willito",
-    "started": 1796753998,
-    "until": "2026-12-09T01:10:35+00:00"
-  },
-  {
-    "campaign": "lasapaaaaa",
-    "started": 1796760826,
-    "until": "2026-12-09T01:10:35+00:00"
-  },
-  {
-    "campaign": "reydelacity",
-    "started": 1796760811,
-    "until": "2026-12-09T01:10:35+00:00"
-  },
-  {
-    "campaign": "samulx",
-    "started": 1796760818,
-    "until": "2026-12-09T01:10:35+00:00"
-  },
-  {
-    "campaign": "chanty",
-    "started": 1796760823,
-    "until": "2026-12-09T01:10:35+00:00"
-  },
-  {
-    "campaign": "westcol",
-    "started": 1796760806,
-    "until": "2026-12-09T02:21:25+00:00"
-  },
-  {
-    "campaign": "lasapaaaaa",
-    "started": 1796760826,
-    "until": "2026-12-09T02:21:25+00:00"
-  },
-  {
-    "campaign": "samulx",
-    "started": 1796760818,
-    "until": "2026-12-09T02:21:25+00:00"
-  },
-  {
-    "campaign": "chanty",
-    "started": 1796760823,
-    "until": "2026-12-09T02:21:25+00:00"
-  },
-  {
-    "campaign": "reydelacity",
-    "started": 1796760811,
-    "until": "2026-12-09T02:21:25+00:00"
-  },
-  {
-    "campaign": "westcol",
-    "started": 1796760806,
-    "until": "2026-12-09T03:34:15+00:00"
-  },
-  {
-    "campaign": "reydelacity",
-    "started": 1796760811,
-    "until": "2026-12-09T03:34:15+00:00"
-  },
-  {
-    "campaign": "lasapaaaaa",
-    "started": 1796760826,
-    "until": "2026-12-09T03:34:15+00:00"
-  },
-  {
-    "campaign": "samulx",
-    "started": 1796760818,
-    "until": "2026-12-09T03:34:15+00:00"
-  },
-  {
-    "campaign": "chanty",
-    "started": 1796760823,
-    "until": "2026-12-09T03:34:15+00:00"
-  },
-  {
-    "campaign": "andresaguirreceo",
-    "started": 1796784582,
-    "until": "2026-12-09T03:34:15+00:00"
-  },
-  {
-    "campaign": "westcol",
-    "started": 1796760806,
     "until": "2026-12-09T04:39:39+00:00"
   },
   {
@@ -1608,5 +1513,10 @@
     "campaign": "katycardona",
     "started": 1797625529,
     "until": "2026-12-19T00:56:28+00:00"
+  },
+  {
+    "campaign": "andresaguirreceo",
+    "started": 1797652280,
+    "until": "2026-12-19T03:52:54+00:00"
   }
 ]
