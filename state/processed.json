@@ -32518,5 +32518,42 @@
     "title": "CONOCIENDO ARGENTINA POR PRIMERA VEZ CON LA GANGA",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "andresaguirreceo::01a2907c-29d0-718d-b71c-aaba87ed3be5": {
+    "processed_at": "2026-12-19T23:17:12.264595+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "haciendo la logistica de mi nueva discoteca en bogota",
+    "clips": [
+      {
+        "start": 147.65,
+        "end": 207.65,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 795.33,
+        "end": 815.67,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1001.87,
+        "end": 1023.09,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 721.89,
+        "end": 742.16,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 535.97,
+        "end": 558.07,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
