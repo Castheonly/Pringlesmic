@@ -32423,5 +32423,79 @@
     "title": "CONOCIENDO DISCOTECAS EN BOGOTA",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "chanty::live-chanty-20261219-2144": {
+    "processed_at": "2026-12-19T22:31:07.789049+00:00",
+    "campaign": "chanty",
+    "title": "IRL POR ARGENTINA CON LA GANGA 2026-12-19 21:44",
+    "clips": [
+      {
+        "start": 1793.42,
+        "end": 1814.9,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1893.42,
+        "end": 1915.86,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1818.2,
+        "end": 1838.72,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2232.2,
+        "end": 2252.56,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1008.59,
+        "end": 1029.17,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261219-2144": {
+    "processed_at": "2026-12-19T22:31:07.806226+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "LLEGANDO ARGENTINA PARA TANQUEAR A LA GNAGA 2026-12-19 21:44",
+    "clips": [
+      {
+        "start": 2013.74,
+        "end": 2035.76,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1864.79,
+        "end": 1886.83,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1172.74,
+        "end": 1232.74,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 2196.57,
+        "end": 2218.13,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 2098.2,
+        "end": 2118.78,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
