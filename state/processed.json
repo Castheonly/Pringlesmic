@@ -32080,5 +32080,42 @@
     "title": "Día de lancha… pescando y mucho más! 2026-12-19 00:56",
     "clips": [],
     "note": "sin grabación: ERROR: [kick:live] katycardona: Failed to download m3u8 information: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)"
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261219-0352": {
+    "processed_at": "2026-12-19T04:41:04.792827+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "hablando con emprendedores 2026-12-19 03:52",
+    "clips": [
+      {
+        "start": 34.58,
+        "end": 54.64,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 198.0,
+        "end": 237.64,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 276.08,
+        "end": 310.58,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 82.47,
+        "end": 109.0,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 0.6,
+        "end": 34.58,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
