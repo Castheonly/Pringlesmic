@@ -31999,5 +31999,42 @@
         "score": 7
       }
     ]
+  },
+  "katycardona::live-katycardona-20261218-2312": {
+    "processed_at": "2026-12-18T23:58:07.486567+00:00",
+    "campaign": "katycardona",
+    "title": "Día de lancha… pescando y mucho más! 2026-12-18 23:12",
+    "clips": [
+      {
+        "start": 1458.25,
+        "end": 1479.46,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 74.66,
+        "end": 134.66,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 2335.07,
+        "end": 2356.1,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1417.18,
+        "end": 1437.71,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 2272.04,
+        "end": 2293.65,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
