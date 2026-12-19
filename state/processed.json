@@ -32379,5 +32379,42 @@
         "score": 5
       }
     ]
+  },
+  "soypan::live-soypan-20261219-0824": {
+    "processed_at": "2026-12-19T08:58:53.155411+00:00",
+    "campaign": "soypan",
+    "title": "Concierto de Luis R con @edwinmendozza @Jelty y @tigerfoods77 2026-12-19 08:24",
+    "clips": [
+      {
+        "start": 1265.25,
+        "end": 1290.52,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 37.64,
+        "end": 58.36,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 219.14,
+        "end": 241.94,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 0.86,
+        "end": 22.54,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1195.12,
+        "end": 1222.69,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
