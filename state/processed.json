@@ -32555,5 +32555,116 @@
         "score": 6
       }
     ]
+  },
+  "chanty::live-chanty-20261219-2241": {
+    "processed_at": "2026-12-19T23:34:31.108227+00:00",
+    "campaign": "chanty",
+    "title": "IRL POR ARGENTINA CON LA GANGA 🇦🇷 💪 I KING OF IRL 👑🇨🇴 2026-12-19 22:41",
+    "clips": [
+      {
+        "start": 988.55,
+        "end": 1048.55,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 264.6,
+        "end": 284.88,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1907.61,
+        "end": 1929.53,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 307.7,
+        "end": 329.3,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 584.83,
+        "end": 605.73,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261219-2241": {
+    "processed_at": "2026-12-19T23:34:31.138021+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "IRL EN ARGENTINA CON LA GANGA 2026-12-19 22:41",
+    "clips": [
+      {
+        "start": 1646.26,
+        "end": 1666.3,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1010.43,
+        "end": 1070.4299999999998,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1841.8,
+        "end": 1862.36,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 319.12,
+        "end": 339.3,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 48.33,
+        "end": 83.75,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "samulx::live-samulx-20261219-2241": {
+    "processed_at": "2026-12-19T23:34:31.168653+00:00",
+    "campaign": "samulx",
+    "title": "CONOCIENDO ARGENTINA POR PRIMERA VEZ CON LA GANGA 2026-12-19 22:41",
+    "clips": [
+      {
+        "start": 1842.91,
+        "end": 1863.07,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1648.28,
+        "end": 1668.78,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1715.42,
+        "end": 1775.42,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 611.92,
+        "end": 632.78,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 328.96,
+        "end": 349.08,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
