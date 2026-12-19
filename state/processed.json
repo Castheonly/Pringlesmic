@@ -32205,5 +32205,79 @@
         "score": 5
       }
     ]
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261219-0546": {
+    "processed_at": "2026-12-19T06:32:41.730002+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "CONOCIENDO DISCOTECAS EN BOGOTA 2026-12-19 05:46",
+    "clips": [
+      {
+        "start": 2256.5,
+        "end": 2283.78,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 705.85,
+        "end": 730.56,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 654.21,
+        "end": 692.29,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 576.78,
+        "end": 606.86,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 608.76,
+        "end": 653.03,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "soypan::live-soypan-20261219-0546": {
+    "processed_at": "2026-12-19T06:32:41.763084+00:00",
+    "campaign": "soypan",
+    "title": "Concierto de Luis R con @edwinmendozza @Jelty y @tigerfoods77 2026-12-19 05:46",
+    "clips": [
+      {
+        "start": 1334.94,
+        "end": 1355.64,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1305.81,
+        "end": 1331.82,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 67.98,
+        "end": 88.64,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1630.0,
+        "end": 1690.0,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 39.58,
+        "end": 60.18,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
