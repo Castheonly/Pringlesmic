@@ -32131,5 +32131,79 @@
     "title": "Concierto de Luis R con @edwinmendozza @Jelty y @tigerfoods77",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261219-0446": {
+    "processed_at": "2026-12-19T05:35:40.774477+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "hablando con emprendedores 2026-12-19 04:46",
+    "clips": [
+      {
+        "start": 2136.5,
+        "end": 2174.01,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 935.58,
+        "end": 960.27,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1184.01,
+        "end": 1205.69,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 2103.38,
+        "end": 2133.14,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 888.52,
+        "end": 911.82,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "soypan::live-soypan-20261219-0446": {
+    "processed_at": "2026-12-19T05:35:40.803916+00:00",
+    "campaign": "soypan",
+    "title": "Concierto de Luis R con @edwinmendozza @Jelty y @tigerfoods77 2026-12-19 04:46",
+    "clips": [
+      {
+        "start": 317.65,
+        "end": 339.8,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1076.38,
+        "end": 1097.18,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 413.6,
+        "end": 434.42,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1148.55,
+        "end": 1169.28,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1436.96,
+        "end": 1458.16,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
