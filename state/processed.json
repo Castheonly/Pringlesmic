@@ -33228,5 +33228,42 @@
     "title": "MI PRIMERA MARRANADA EN BOGOTA",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "soypan::01a2918c-45f8-7ca7-bf9b-066c86c68fe9": {
+    "processed_at": "2026-12-20T04:20:28.093264+00:00",
+    "campaign": "soypan",
+    "title": "Reveal de mi NUEVA Lamborghini Urus Performante",
+    "clips": [
+      {
+        "start": 853.42,
+        "end": 876.02,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 727.26,
+        "end": 747.96,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 989.38,
+        "end": 1009.88,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 953.4,
+        "end": 973.52,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 931.68,
+        "end": 953.12,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
