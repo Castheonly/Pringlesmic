@@ -33073,5 +33073,153 @@
         "score": 6
       }
     ]
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261220-0303": {
+    "processed_at": "2026-12-20T03:51:37.287145+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "MI PRIMERA MARRANADA EN BOGOTA 2026-12-20 03:03",
+    "clips": [
+      {
+        "start": 501.51,
+        "end": 522.54,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 805.09,
+        "end": 826.73,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 888.28,
+        "end": 921.97,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 460.8,
+        "end": 501.51,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 582.2,
+        "end": 602.72,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "chanty::live-chanty-20261220-0303": {
+    "processed_at": "2026-12-20T03:51:37.316568+00:00",
+    "campaign": "chanty",
+    "title": "IRL POR ARGENTINA CON LA GANGA 🇦🇷 💪 I KING OF IRL 👑🇨🇴 2026-12-20 03:03",
+    "clips": [
+      {
+        "start": 1883.84,
+        "end": 1904.64,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1920.74,
+        "end": 1941.21,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 575.44,
+        "end": 596.64,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 495.87,
+        "end": 555.62,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2034.64,
+        "end": 2057.26,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261220-0303": {
+    "processed_at": "2026-12-20T03:51:37.346446+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "IRL EN ARGENTINA CON LA GANGA 2026-12-20 03:03",
+    "clips": [
+      {
+        "start": 1865.84,
+        "end": 1886.68,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 355.6,
+        "end": 377.45,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2097.26,
+        "end": 2157.26,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1897.84,
+        "end": 1918.43,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2016.5,
+        "end": 2040.33,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "samulx::live-samulx-20261220-0303": {
+    "processed_at": "2026-12-20T03:51:37.375843+00:00",
+    "campaign": "samulx",
+    "title": "CONOCIENDO ARGENTINA POR PRIMERA VEZ CON LA GANGA 2026-12-20 03:03",
+    "clips": [
+      {
+        "start": 1869.86,
+        "end": 1890.68,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 144.08,
+        "end": 166.22,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1901.8,
+        "end": 1922.41,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2020.9,
+        "end": 2044.33,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 354.42,
+        "end": 375.88,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
