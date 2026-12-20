@@ -33797,5 +33797,42 @@
         "score": 5
       }
     ]
+  },
+  "willito::live-willito-20261220-2015": {
+    "processed_at": "2026-12-20T21:01:23.934495+00:00",
+    "campaign": "willito",
+    "title": "TENEMOS UNA SORPRESA HOY!! 2026-12-20 20:15",
+    "clips": [
+      {
+        "start": 926.2,
+        "end": 986.2,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 878.05,
+        "end": 898.93,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1076.9,
+        "end": 1105.62,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2124.09,
+        "end": 2162.95,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1055.4,
+        "end": 1076.9,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
