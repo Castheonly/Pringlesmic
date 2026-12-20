@@ -33635,5 +33635,79 @@
         "score": 5
       }
     ]
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261220-0623": {
+    "processed_at": "2026-12-20T07:11:32.599890+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "MI PRIMERA MARRANADA EN BOGOTA 2026-12-20 06:23",
+    "clips": [
+      {
+        "start": 892.1,
+        "end": 916.11,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 289.64,
+        "end": 313.15,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1920.0,
+        "end": 1950.12,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 583.03,
+        "end": 605.79,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 938.23,
+        "end": 961.3,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "soypan::live-soypan-20261220-0623": {
+    "processed_at": "2026-12-20T07:11:32.630465+00:00",
+    "campaign": "soypan",
+    "title": "Reveal de mi NUEVA Lamborghini Urus Performante 2026-12-20 06:23",
+    "clips": [
+      {
+        "start": 1738.1,
+        "end": 1758.74,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 485.78,
+        "end": 509.09,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1391.98,
+        "end": 1412.81,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1519.54,
+        "end": 1540.5,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1135.47,
+        "end": 1157.14,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
