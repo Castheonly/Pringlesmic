@@ -33716,5 +33716,42 @@
     "title": "Reveal de mi NUEVA Lamborghini Urus Performante 2026-12-20 07:22",
     "clips": [],
     "note": "sin voz"
+  },
+  "soypan::live-soypan-20261220-0804": {
+    "processed_at": "2026-12-20T08:37:08.559221+00:00",
+    "campaign": "soypan",
+    "title": "Reveal de mi NUEVA Lamborghini Urus Performante 2026-12-20 08:04",
+    "clips": [
+      {
+        "start": 1187.13,
+        "end": 1208.58,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 99.91,
+        "end": 123.8,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 588.05,
+        "end": 608.91,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 15.52,
+        "end": 36.02,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 71.89,
+        "end": 93.99,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
