@@ -33834,5 +33834,79 @@
         "score": 5
       }
     ]
+  },
+  "chanty::live-chanty-20261220-2107": {
+    "processed_at": "2026-12-20T21:54:29.054721+00:00",
+    "campaign": "chanty",
+    "title": "IRL POR ARGENTINA CON LA GANGA 🇦🇷 💪 I KING OF IRL 👑🇨🇴 2026-12-20 21:07",
+    "clips": [
+      {
+        "start": 1820.18,
+        "end": 1842.81,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 877.04,
+        "end": 897.26,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1202.34,
+        "end": 1223.52,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1843.11,
+        "end": 1863.63,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1798.18,
+        "end": 1819.98,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "willito::live-willito-20261220-2107": {
+    "processed_at": "2026-12-20T21:54:29.079936+00:00",
+    "campaign": "willito",
+    "title": "TENEMOS UNA SORPRESA HOY!! 2026-12-20 21:07",
+    "clips": [
+      {
+        "start": 1868.77,
+        "end": 1891.45,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1735.24,
+        "end": 1755.94,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 328.52,
+        "end": 348.97,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 547.66,
+        "end": 572.42,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1686.42,
+        "end": 1706.86,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
