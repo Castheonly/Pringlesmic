@@ -33760,5 +33760,42 @@
     "title": "72 HORAS CON LA GANGA DIA 3/4",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "willito::live-willito-20261220-1921": {
+    "processed_at": "2026-12-20T20:09:14.952265+00:00",
+    "campaign": "willito",
+    "title": "TENEMOS UNA SORPRESA HOY!! 2026-12-20 19:21",
+    "clips": [
+      {
+        "start": 2307.04,
+        "end": 2328.08,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1995.24,
+        "end": 2055.24,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1343.69,
+        "end": 1394.4,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1137.68,
+        "end": 1158.0,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1895.5,
+        "end": 1916.33,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
