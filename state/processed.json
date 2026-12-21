@@ -34144,5 +34144,116 @@
         "score": 5
       }
     ]
+  },
+  "chanty::live-chanty-20261221-0016": {
+    "processed_at": "2026-12-21T01:06:50.073080+00:00",
+    "campaign": "chanty",
+    "title": "IRL POR ARGENTINA CON LA GANGA 🇦🇷 💪 I KING OF IRL 👑🇨🇴 2026-12-21 00:16",
+    "clips": [
+      {
+        "start": 1820.13,
+        "end": 1880.13,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 715.88,
+        "end": 741.68,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1227.42,
+        "end": 1287.42,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1624.34,
+        "end": 1644.86,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1986.14,
+        "end": 2009.74,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261221-0016": {
+    "processed_at": "2026-12-21T01:06:50.098783+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "IRL EN ARGENTINA CON LA GANGA 2026-12-21 00:16",
+    "clips": [
+      {
+        "start": 1819.07,
+        "end": 1879.07,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 715.78,
+        "end": 736.64,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1742.38,
+        "end": 1762.84,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1640.38,
+        "end": 1660.43,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1707.34,
+        "end": 1728.94,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "willito::live-willito-20261221-0016": {
+    "processed_at": "2026-12-21T01:06:50.125249+00:00",
+    "campaign": "willito",
+    "title": "TENEMOS UNA SORPRESA HOY!! 2026-12-21 00:16",
+    "clips": [
+      {
+        "start": 2203.68,
+        "end": 2235.21,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 563.74,
+        "end": 586.02,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 648.5,
+        "end": 683.16,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 777.47,
+        "end": 837.47,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1453.5,
+        "end": 1513.5,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
