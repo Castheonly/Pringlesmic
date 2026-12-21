@@ -34898,5 +34898,19 @@
     "title": "CASINO NOCTURNO",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "ibaillanos::L2j7mLa9BK8": {
+    "processed_at": "2026-12-21T21:58:05.114759+00:00",
+    "campaign": "ibaillanos",
+    "title": "Volvió a Casa Después de 5 Años...",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "yt-uclrbnb5::g_sR_ASAsq8": {
+    "processed_at": "2026-12-21T21:58:05.136239+00:00",
+    "campaign": "yt-uclrbnb5",
+    "title": "AMENAZAN A GALLO EN EVENTO Y PELEA EN GALLIMBO",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
