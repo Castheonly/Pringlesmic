@@ -34255,5 +34255,153 @@
         "score": 6
       }
     ]
+  },
+  "chanty::live-chanty-20261221-0123": {
+    "processed_at": "2026-12-21T02:13:26.819187+00:00",
+    "campaign": "chanty",
+    "title": "IRL POR ARGENTINA CON LA GANGA 🇦🇷 💪 I KING OF IRL 👑🇨🇴 2026-12-21 01:23",
+    "clips": [
+      {
+        "start": 233.93,
+        "end": 255.97,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 36.5,
+        "end": 58.1,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 71.08,
+        "end": 92.38,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1196.36,
+        "end": 1219.38,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1428.01,
+        "end": 1450.07,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261221-0123": {
+    "processed_at": "2026-12-21T02:13:26.852386+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "IRL EN ARGENTINA CON LA GANGA 2026-12-21 01:23",
+    "clips": [
+      {
+        "start": 641.06,
+        "end": 661.3,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 359.47,
+        "end": 419.47,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1438.44,
+        "end": 1459.92,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 56.38,
+        "end": 80.14,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 322.99,
+        "end": 343.87,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261221-0123": {
+    "processed_at": "2026-12-21T02:13:26.884512+00:00",
+    "campaign": "reydelacity",
+    "title": "VOLVIMOS A NUEVA YORK 2026-12-21 01:23",
+    "clips": [
+      {
+        "start": 2097.98,
+        "end": 2129.75,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1317.41,
+        "end": 1338.88,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2318.5,
+        "end": 2338.4,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2289.38,
+        "end": 2310.76,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 294.96,
+        "end": 316.72,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "willito::live-willito-20261221-0123": {
+    "processed_at": "2026-12-21T02:13:26.915905+00:00",
+    "campaign": "willito",
+    "title": "TENEMOS UNA SORPRESA HOY!! 2026-12-21 01:23",
+    "clips": [
+      {
+        "start": 592.28,
+        "end": 615.08,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1841.5,
+        "end": 1901.5,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 624.7,
+        "end": 663.06,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1983.4,
+        "end": 2043.4,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1672.64,
+        "end": 1697.96,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
