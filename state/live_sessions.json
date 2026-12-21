@@ -1,10 +1,5 @@
 [
   {
-    "campaign": "soypan",
-    "started": 1796955721,
-    "until": "2026-12-11T05:36:34+00:00"
-  },
-  {
     "campaign": "lonche",
     "started": 1796970183,
     "until": "2026-12-11T06:31:06+00:00"
@@ -1558,5 +1553,15 @@
     "campaign": "chanty",
     "started": 1797800653,
     "until": "2026-12-21T04:45:18+00:00"
+  },
+  {
+    "campaign": "lasapaaaaa",
+    "started": 1797802830,
+    "until": "2026-12-21T05:48:37+00:00"
+  },
+  {
+    "campaign": "chanty",
+    "started": 1797800653,
+    "until": "2026-12-21T05:48:37+00:00"
   }
 ]
