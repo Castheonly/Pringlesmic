@@ -34403,5 +34403,116 @@
         "score": 5
       }
     ]
+  },
+  "chanty::live-chanty-20261221-0229": {
+    "processed_at": "2026-12-21T03:21:14.691450+00:00",
+    "campaign": "chanty",
+    "title": "IRL POR ARGENTINA CON LA GANGA 🇦🇷 💪 I KING OF IRL 👑🇨🇴 2026-12-21 02:29",
+    "clips": [
+      {
+        "start": 2017.34,
+        "end": 2077.34,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1569.68,
+        "end": 1590.58,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1975.66,
+        "end": 1997.08,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 65.02,
+        "end": 85.2,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 13.28,
+        "end": 33.36,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261221-0229": {
+    "processed_at": "2026-12-21T03:21:14.708843+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "IRL EN ARGENTINA CON LA GANGA 2026-12-21 02:29",
+    "clips": [
+      {
+        "start": 1646.72,
+        "end": 1667.38,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 2037.34,
+        "end": 2097.34,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1914.96,
+        "end": 1936.81,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1584.5,
+        "end": 1607.3,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 106.52,
+        "end": 166.51999999999998,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261221-0229": {
+    "processed_at": "2026-12-21T03:21:14.726671+00:00",
+    "campaign": "reydelacity",
+    "title": "VOLVIMOS A NUEVA YORK 2026-12-21 02:29",
+    "clips": [
+      {
+        "start": 808.24,
+        "end": 842.68,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 682.84,
+        "end": 705.97,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2176.87,
+        "end": 2199.47,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 850.79,
+        "end": 901.89,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 654.54,
+        "end": 675.36,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
