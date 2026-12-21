@@ -34743,5 +34743,79 @@
         "score": 7
       }
     ]
+  },
+  "chanty::live-chanty-20261221-0548": {
+    "processed_at": "2026-12-21T06:06:44.606803+00:00",
+    "campaign": "chanty",
+    "title": "IRL POR ARGENTINA CON LA GANGA 🇦🇷 💪 I KING OF IRL 👑🇨🇴 2026-12-21 05:48",
+    "clips": [
+      {
+        "start": 569.54,
+        "end": 590.08,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 367.71,
+        "end": 388.31,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 37.6,
+        "end": 65.44,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 80.16,
+        "end": 101.24,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 300.59,
+        "end": 321.35,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261221-0548": {
+    "processed_at": "2026-12-21T06:06:44.627140+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "IRL EN ARGENTINA CON LA GANGA 2026-12-21 05:48",
+    "clips": [
+      {
+        "start": 571.8,
+        "end": 593.14,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 364.2,
+        "end": 385.76,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 311.14,
+        "end": 332.66,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 89.72,
+        "end": 115.91,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 48.36,
+        "end": 69.24,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
