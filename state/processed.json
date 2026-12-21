@@ -34817,5 +34817,42 @@
         "score": 7
       }
     ]
+  },
+  "soypan::live-soypan-20261221-0705": {
+    "processed_at": "2026-12-21T07:51:18.372391+00:00",
+    "campaign": "soypan",
+    "title": "CASINO NOCTURNO 2026-12-21 07:05",
+    "clips": [
+      {
+        "start": 1327.29,
+        "end": 1351.52,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 13.53,
+        "end": 38.74,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 663.4,
+        "end": 684.47,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 55.53,
+        "end": 78.17,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1079.5,
+        "end": 1105.0,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
