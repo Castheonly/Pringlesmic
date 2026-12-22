@@ -35817,5 +35817,42 @@
         "score": 6
       }
     ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261222-0815": {
+    "processed_at": "2026-12-22T09:02:48.433195+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "HABLANDO UN RATO Y LUEGO GTA VI TODA LA NOCHE 2026-12-22 08:15",
+    "clips": [
+      {
+        "start": 149.68,
+        "end": 173.56,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2323.42,
+        "end": 2347.6,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 921.98,
+        "end": 942.59,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2106.63,
+        "end": 2137.57,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 723.65,
+        "end": 744.21,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
