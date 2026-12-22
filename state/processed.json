@@ -34958,40 +34958,10 @@
     "note": "recortado en vivo"
   },
   "reydelacity::01a29b57-ac80-7269-a2be-b047b15d3a02": {
-    "processed_at": "2026-12-22T02:14:27.953401+00:00",
+    "processed_at": "2026-12-22T02:20:08.976736+00:00",
     "campaign": "reydelacity",
     "title": "REGALANDO TENIS A MIS FANATICOS",
-    "clips": [
-      {
-        "start": 141.6,
-        "end": 178.23,
-        "title": "",
-        "score": 10
-      },
-      {
-        "start": 27.81,
-        "end": 62.44,
-        "title": "",
-        "score": 10
-      },
-      {
-        "start": 264.42,
-        "end": 296.53,
-        "title": "",
-        "score": 10
-      },
-      {
-        "start": 111.4,
-        "end": 141.6,
-        "title": "",
-        "score": 10
-      },
-      {
-        "start": 237.25,
-        "end": 259.98,
-        "title": "",
-        "score": 10
-      }
-    ]
+    "clips": [],
+    "note": "recortado en vivo"
   }
 }
