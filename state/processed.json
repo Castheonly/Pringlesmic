@@ -35737,5 +35737,85 @@
         "score": 6
       }
     ]
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261222-0718": {
+    "processed_at": "2026-12-22T08:05:00.314856+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "CLASE DE INTELIGENCIA FINANCIERA 2026-12-22 07:18",
+    "clips": []
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261222-0718": {
+    "processed_at": "2026-12-22T08:05:00.349242+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "HABLANDO UN RATO Y LUEGO GTA VI TODA LA NOCHE 2026-12-22 07:18",
+    "clips": [
+      {
+        "start": 1172.48,
+        "end": 1195.91,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1938.81,
+        "end": 1959.82,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 719.4,
+        "end": 750.3,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 833.81,
+        "end": 858.43,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1196.11,
+        "end": 1217.77,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "soypan::live-soypan-20261222-0718": {
+    "processed_at": "2026-12-22T08:05:00.384656+00:00",
+    "campaign": "soypan",
+    "title": "Cita doble con @edwinmendozza AndyBatiz y BelaPunkk 2026-12-22 07:18",
+    "clips": [
+      {
+        "start": 493.32,
+        "end": 515.44,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 212.12,
+        "end": 232.92,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 186.38,
+        "end": 207.6,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 249.78,
+        "end": 278.56,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 342.64,
+        "end": 364.32,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
