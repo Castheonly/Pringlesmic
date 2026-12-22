@@ -34900,14 +34900,14 @@
     "note": "recortado en vivo"
   },
   "ibaillanos::L2j7mLa9BK8": {
-    "processed_at": "2026-12-22T02:14:27.931813+00:00",
+    "processed_at": "2026-12-22T02:30:04.063699+00:00",
     "campaign": "ibaillanos",
     "title": "Volvió a Casa Después de 5 Años...",
     "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "yt-uclrbnb5::g_sR_ASAsq8": {
-    "processed_at": "2026-12-22T02:14:27.975339+00:00",
+    "processed_at": "2026-12-22T02:30:04.126480+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "AMENAZAN A GALLO EN EVENTO Y PELEA EN GALLIMBO",
     "attempts": 2,
@@ -34963,5 +34963,42 @@
     "title": "REGALANDO TENIS A MIS FANATICOS",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "katycardona::01a29b81-6048-73a7-a10b-d653df3dc6c6": {
+    "processed_at": "2026-12-22T02:30:04.094569+00:00",
+    "campaign": "katycardona",
+    "title": "En Medellín Mor!! Vean con quien ando…",
+    "clips": [
+      {
+        "start": 434.53,
+        "end": 460.02,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 370.58,
+        "end": 390.62,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 664.55,
+        "end": 686.01,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 560.6,
+        "end": 581.7,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 405.78,
+        "end": 427.28,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
