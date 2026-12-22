@@ -34912,5 +34912,42 @@
     "title": "AMENAZAN A GALLO EN EVENTO Y PELEA EN GALLIMBO",
     "attempts": 1,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261222-0107": {
+    "processed_at": "2026-12-22T01:54:36.368099+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "MI PRIMERA MARRANADA EN BOGOTA 2026-12-22 01:07",
+    "clips": [
+      {
+        "start": 1479.96,
+        "end": 1500.82,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 2092.2,
+        "end": 2113.1,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 966.12,
+        "end": 991.88,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1947.8,
+        "end": 1970.19,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1282.32,
+        "end": 1308.24,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
