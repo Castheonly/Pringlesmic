@@ -35928,5 +35928,79 @@
         "score": 9
       }
     ]
+  },
+  "chanty::live-chanty-20261222-2155": {
+    "processed_at": "2026-12-22T23:04:00.403483+00:00",
+    "campaign": "chanty",
+    "title": ")🐴 TARDE AGROPECUARIA | NOCHE DE MARRANADA NAVIDEÑA CON LA W 🎄🐖🔥 2026-12-22 21:55",
+    "clips": [
+      {
+        "start": 1637.33,
+        "end": 1667.88,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2299.88,
+        "end": 2321.76,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2125.98,
+        "end": 2146.88,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1670.36,
+        "end": 1730.36,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1571.6,
+        "end": 1593.39,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "westcol::live-westcol-20261222-2155": {
+    "processed_at": "2026-12-22T23:04:00.429540+00:00",
+    "campaign": "westcol",
+    "title": "LA MARRANADA DE LA W TODA LA TARDE Y NOCHE 2026-12-22 21:55",
+    "clips": [
+      {
+        "start": 917.92,
+        "end": 938.0,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1379.96,
+        "end": 1402.96,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 146.48,
+        "end": 168.36,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1988.65,
+        "end": 2018.46,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 435.68,
+        "end": 455.88,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
