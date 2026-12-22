@@ -35000,5 +35000,79 @@
         "score": 5
       }
     ]
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261222-0200": {
+    "processed_at": "2026-12-22T02:47:33.600007+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "CLASE DE INTELIGENCIA FINANCIERA 2026-12-22 02:00",
+    "clips": [
+      {
+        "start": 73.16,
+        "end": 133.16,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 17.76,
+        "end": 37.78,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1537.98,
+        "end": 1562.1,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1341.66,
+        "end": 1363.86,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1306.08,
+        "end": 1330.44,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261222-0200": {
+    "processed_at": "2026-12-22T02:47:33.617496+00:00",
+    "campaign": "reydelacity",
+    "title": "REGALANDO TENIS A MIS FANATICOS 2026-12-22 02:00",
+    "clips": [
+      {
+        "start": 2380.88,
+        "end": 2397.9,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2360.47,
+        "end": 2380.88,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2319.22,
+        "end": 2341.22,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2232.83,
+        "end": 2260.04,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 650.05,
+        "end": 670.07,
+        "title": "",
+        "score": 10
+      }
+    ]
   }
 }
