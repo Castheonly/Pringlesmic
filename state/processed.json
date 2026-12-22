@@ -35891,5 +35891,42 @@
         "score": 8
       }
     ]
+  },
+  "westcol::live-westcol-20261222-2053": {
+    "processed_at": "2026-12-22T21:50:03.953653+00:00",
+    "campaign": "westcol",
+    "title": "LA MARRANADA DE LA W TODA LA TARDE Y NOCHE 2026-12-22 20:52",
+    "clips": [
+      {
+        "start": 2002.94,
+        "end": 2023.14,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2107.8,
+        "end": 2130.54,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1940.28,
+        "end": 1961.62,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2044.44,
+        "end": 2089.68,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1811.24,
+        "end": 1831.9,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
