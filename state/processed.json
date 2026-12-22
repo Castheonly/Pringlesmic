@@ -34900,18 +34900,18 @@
     "note": "recortado en vivo"
   },
   "ibaillanos::L2j7mLa9BK8": {
-    "processed_at": "2026-12-22T02:30:04.063699+00:00",
+    "processed_at": "2026-12-22T06:17:59.931162+00:00",
     "campaign": "ibaillanos",
     "title": "Volvió a Casa Después de 5 Años...",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "yt-uclrbnb5::g_sR_ASAsq8": {
-    "processed_at": "2026-12-22T02:30:04.126480+00:00",
+    "processed_at": "2026-12-22T06:17:59.964754+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "AMENAZAN A GALLO EN EVENTO Y PELEA EN GALLIMBO",
-    "attempts": 2,
-    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+    "attempts": 3,
+    "error": "ERROR: [youtube] g_sR_ASAsq8: This content isn’t available."
   },
   "andresaguirreceo::live-andresaguirreceo-20261222-0107": {
     "processed_at": "2026-12-22T01:54:36.368099+00:00",
