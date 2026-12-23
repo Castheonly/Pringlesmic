@@ -36667,5 +36667,166 @@
         "score": 7
       }
     ]
+  },
+  "chanty::live-chanty-20261223-0527": {
+    "processed_at": "2026-12-23T06:15:26.981072+00:00",
+    "campaign": "chanty",
+    "title": "REVELACIÓN DE MI NUEVA NAVE 🚀 / NOCHE DE MARRANADA CON LA W 🎄🔥 I REY DEL IRL 👑🇨🇴 2026-12-23 05:27",
+    "clips": [
+      {
+        "start": 96.33,
+        "end": 114.15,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 72.52,
+        "end": 93.11,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 22.98,
+        "end": 51.93,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261223-0527": {
+    "processed_at": "2026-12-23T06:15:27.003501+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "HABLANDO UN POCO DE TODO 2026-12-23 05:27",
+    "clips": [
+      {
+        "start": 874.23,
+        "end": 915.03,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 826.5,
+        "end": 871.93,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 316.0,
+        "end": 368.02,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 161.92,
+        "end": 186.97,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 370.26,
+        "end": 391.22,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261223-0527": {
+    "processed_at": "2026-12-23T06:15:27.026060+00:00",
+    "campaign": "reydelacity",
+    "title": "REGALANDO TENIS A MIS FANATICOS 2026-12-23 05:27",
+    "clips": [
+      {
+        "start": 662.41,
+        "end": 683.19,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 409.19,
+        "end": 456.43,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1896.38,
+        "end": 1950.24,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 875.43,
+        "end": 895.6,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 459.15,
+        "end": 480.37,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "soypan::live-soypan-20261223-0527": {
+    "processed_at": "2026-12-23T06:15:27.047892+00:00",
+    "campaign": "soypan",
+    "title": "DONDE HUBO FUEGO, CENIZAS QUEDAN 2026-12-23 05:27",
+    "clips": [
+      {
+        "start": 166.23,
+        "end": 189.97,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2189.42,
+        "end": 2211.87,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1147.61,
+        "end": 1169.77,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 212.03,
+        "end": 255.38,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1113.14,
+        "end": 1133.8,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "westcol::live-westcol-20261223-0527": {
+    "processed_at": "2026-12-23T06:15:27.070075+00:00",
+    "campaign": "westcol",
+    "title": "LA MARRANADA DE LA W TODA LA TARDE Y NOCHE 2026-12-23 05:27",
+    "clips": [
+      {
+        "start": 87.98,
+        "end": 147.98000000000002,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 65.08,
+        "end": 86.06,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 17.63,
+        "end": 44.42,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
