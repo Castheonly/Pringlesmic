@@ -36504,5 +36504,117 @@
         "score": 6
       }
     ]
+  },
+  "chanty::live-chanty-20261223-0423": {
+    "processed_at": "2026-12-23T05:12:56.029163+00:00",
+    "campaign": "chanty",
+    "title": "REVELACIÓN DE MI NUEVA NAVE 🚀 / NOCHE DE MARRANADA CON LA W 🎄🔥 I REY DEL IRL 👑🇨🇴 2026-12-23 04:23",
+    "clips": [
+      {
+        "start": 293.66,
+        "end": 353.66,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 870.37,
+        "end": 896.39,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261223-0423": {
+    "processed_at": "2026-12-23T05:12:56.058652+00:00",
+    "campaign": "reydelacity",
+    "title": "REGALANDO TENIS A MIS FANATICOS 2026-12-23 04:23",
+    "clips": [
+      {
+        "start": 2343.04,
+        "end": 2375.43,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1685.35,
+        "end": 1707.59,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1815.5,
+        "end": 1838.78,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1939.03,
+        "end": 1961.53,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1997.25,
+        "end": 2020.71,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "soypan::live-soypan-20261223-0423": {
+    "processed_at": "2026-12-23T05:12:56.088733+00:00",
+    "campaign": "soypan",
+    "title": "REGALANDO JUGUETES 2026-12-23 04:23",
+    "clips": [
+      {
+        "start": 2250.28,
+        "end": 2270.64,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 463.43,
+        "end": 485.47,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 495.07,
+        "end": 524.98,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1266.32,
+        "end": 1287.1,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 99.83,
+        "end": 123.32,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "westcol::live-westcol-20261223-0423": {
+    "processed_at": "2026-12-23T05:12:56.119129+00:00",
+    "campaign": "westcol",
+    "title": "LA MARRANADA DE LA W TODA LA TARDE Y NOCHE 2026-12-23 04:23",
+    "clips": [
+      {
+        "start": 874.4,
+        "end": 918.52,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 294.45,
+        "end": 354.45,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
