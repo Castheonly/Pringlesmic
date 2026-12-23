@@ -37102,11 +37102,11 @@
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "escueladenada::5kNBAwMB7M0": {
-    "processed_at": "2026-12-23T19:03:06.821632+00:00",
+    "processed_at": "2026-12-23T23:33:04.066121+00:00",
     "campaign": "escueladenada",
     "title": "La razón por la que Marvel ya no saca buenas películas",
-    "attempts": 1,
-    "error": "ERROR: [youtube] 5kNBAwMB7M0: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
+    "attempts": 2,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "reydelacity::live-reydelacity-20261223-2040": {
     "processed_at": "2026-12-23T21:25:08.604934+00:00",
@@ -37225,5 +37225,86 @@
     "title": "HOY TOCA IRL EN LAS CALLES DE NUEVA YORK 😈",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "lasapaaaaa::01a2a522-20d8-7a99-9f56-6459d85c5e26": {
+    "processed_at": "2026-12-23T23:33:04.088916+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "HOY CONTINUAMOS GTA VI HASTA LA MADRUGADA",
+    "clips": [
+      {
+        "start": 888.2,
+        "end": 908.5,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 965.5,
+        "end": 986.34,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 857.32,
+        "end": 881.4,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 6.16,
+        "end": 28.02,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1019.48,
+        "end": 1039.94,
+        "title": "",
+        "score": 6
+      }
+    ]
+  },
+  "samulx::01a2a504-8e88-76af-a575-12cad453aa59": {
+    "processed_at": "2026-12-23T23:33:04.112391+00:00",
+    "campaign": "samulx",
+    "title": "CONOCIENDO ARGENTINA POR PRIMERA VEZ CON LA GANGA",
+    "clips": [
+      {
+        "start": 1823.21,
+        "end": 1845.15,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 716.31,
+        "end": 736.69,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2365.71,
+        "end": 2388.81,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1849.03,
+        "end": 1870.95,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1219.44,
+        "end": 1241.86,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "yt-uclrbnb5::waOeV6kv49I": {
+    "processed_at": "2026-12-23T23:33:04.135247+00:00",
+    "campaign": "yt-uclrbnb5",
+    "title": "LA NAVIDAD ES DE POBRES",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
