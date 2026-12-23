@@ -36092,10 +36092,10 @@
     "note": "recortado en vivo"
   },
   "yt-uclrbnb5::ivYoN1caOgs": {
-    "processed_at": "2026-12-23T00:33:13.748574+00:00",
+    "processed_at": "2026-12-23T05:40:43.479152+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "OZUNA TIRA AL MEDIO A SU HATER #1",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "chanty::live-chanty-20261223-0014": {
@@ -36630,5 +36630,42 @@
     "title": "REGALANDO TENIS A MIS FANATICOS",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "lasapaaaaa::01a2a145-6f60-7368-a290-389ee5e17171": {
+    "processed_at": "2026-12-23T05:40:43.456838+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "HABLANDO UN POCO DE TODO",
+    "clips": [
+      {
+        "start": 1437.33,
+        "end": 1458.21,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 326.5,
+        "end": 346.8,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 193.98,
+        "end": 214.3,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 223.4,
+        "end": 244.48,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 459.04,
+        "end": 479.76,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
