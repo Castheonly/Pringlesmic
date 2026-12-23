@@ -36097,5 +36097,79 @@
     "title": "OZUNA TIRA AL MEDIO A SU HATER #1",
     "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "chanty::live-chanty-20261223-0014": {
+    "processed_at": "2026-12-23T01:02:41.264796+00:00",
+    "campaign": "chanty",
+    "title": "REVELACIÓN DE MI NUEVA NAVE 🚀 / NOCHE DE MARRANADA CON LA W 🎄🔥 I REY DEL IRL 👑🇨🇴 2026-12-23 00:14",
+    "clips": [
+      {
+        "start": 2239.69,
+        "end": 2276.22,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1624.13,
+        "end": 1644.21,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1153.14,
+        "end": 1175.88,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1575.1,
+        "end": 1598.74,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 563.76,
+        "end": 584.28,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "westcol::live-westcol-20261223-0014": {
+    "processed_at": "2026-12-23T01:02:41.296996+00:00",
+    "campaign": "westcol",
+    "title": "LA MARRANADA DE LA W TODA LA TARDE Y NOCHE 2026-12-23 00:14",
+    "clips": [
+      {
+        "start": 1661.54,
+        "end": 1683.96,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1205.63,
+        "end": 1233.04,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1610.8,
+        "end": 1631.06,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2275.97,
+        "end": 2314.73,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 780.44,
+        "end": 805.95,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
