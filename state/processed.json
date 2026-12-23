@@ -36090,5 +36090,12 @@
     "title": "LA MARRANADA DE LA W TODA LA TARDE Y NOCHE",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "yt-uclrbnb5::ivYoN1caOgs": {
+    "processed_at": "2026-12-23T00:16:46.028388+00:00",
+    "campaign": "yt-uclrbnb5",
+    "title": "OZUNA TIRA AL MEDIO A SU HATER #1",
+    "attempts": 1,
+    "error": "ERROR: [youtube] ivYoN1caOgs: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
   }
 }
