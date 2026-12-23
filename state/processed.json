@@ -36982,5 +36982,42 @@
     "campaign": "soypan",
     "title": "DONDE HUBO FUEGO, CENIZAS QUEDAN 2026-12-23 07:36",
     "clips": []
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261223-0832": {
+    "processed_at": "2026-12-23T09:19:14.838792+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "HOY CONTINUAMOS GTA VI HASTA LA MADRUGADA 2026-12-23 08:32",
+    "clips": [
+      {
+        "start": 1387.66,
+        "end": 1410.91,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1302.0,
+        "end": 1360.2,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 468.77,
+        "end": 490.21,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 237.5,
+        "end": 275.69,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 296.42,
+        "end": 320.74,
+        "title": "",
+        "score": 10
+      }
+    ]
   }
 }
