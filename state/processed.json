@@ -36939,5 +36939,48 @@
         "score": 5
       }
     ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261223-0736": {
+    "processed_at": "2026-12-23T08:26:43.840845+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "HOY CONTINUAMOS GTA VI HASTA LA MADRUGADA 2026-12-23 07:36",
+    "clips": [
+      {
+        "start": 1580.68,
+        "end": 1606.82,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1192.64,
+        "end": 1212.7,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1170.8,
+        "end": 1192.08,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 977.01,
+        "end": 1004.46,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1509.9,
+        "end": 1561.7,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "soypan::live-soypan-20261223-0736": {
+    "processed_at": "2026-12-23T08:26:43.870253+00:00",
+    "campaign": "soypan",
+    "title": "DONDE HUBO FUEGO, CENIZAS QUEDAN 2026-12-23 07:36",
+    "clips": []
   }
 }
