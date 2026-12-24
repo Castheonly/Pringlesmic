@@ -37306,5 +37306,116 @@
     "title": "LA NAVIDAD ES DE POBRES",
     "attempts": 1,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261223-2318": {
+    "processed_at": "2026-12-24T00:06:55.602183+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "CONTINUAMOS GTA VI HOY TODA LA NOCHE Y MADRUGADA 2026-12-23 23:18",
+    "clips": [
+      {
+        "start": 2185.98,
+        "end": 2215.07,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1444.52,
+        "end": 1468.8,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 673.57,
+        "end": 694.49,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2282.55,
+        "end": 2304.77,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2325.7,
+        "end": 2348.54,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261223-2318": {
+    "processed_at": "2026-12-24T00:06:55.632138+00:00",
+    "campaign": "reydelacity",
+    "title": "HOY TOCA IRL EN LAS CALLES DE NUEVA YORK 😈 2026-12-23 23:18",
+    "clips": [
+      {
+        "start": 589.27,
+        "end": 609.69,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2198.61,
+        "end": 2220.26,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 830.02,
+        "end": 851.32,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2116.1,
+        "end": 2136.48,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 618.09,
+        "end": 646.7,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "samulx::live-samulx-20261223-2318": {
+    "processed_at": "2026-12-24T00:06:55.662744+00:00",
+    "campaign": "samulx",
+    "title": "CONTANDO MI EXPERIENCIA DE MARACAIBO 2026-12-23 23:18",
+    "clips": [
+      {
+        "start": 2023.39,
+        "end": 2047.98,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 202.37,
+        "end": 227.97,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1493.72,
+        "end": 1514.66,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1422.18,
+        "end": 1447.08,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 242.27,
+        "end": 262.39,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
