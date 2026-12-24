@@ -37824,5 +37824,153 @@
         "score": 7
       }
     ]
+  },
+  "chanty::live-chanty-20261224-0340": {
+    "processed_at": "2026-12-24T04:29:14.360285+00:00",
+    "campaign": "chanty",
+    "title": "NOCHE CON EL CABALLO 🐴🔥 ¡MAÑANA ESTAMOS EN CALI EN FERIAS! 🎄 | EL REY DEL IRL 👑🇨🇴 2026-12-24 03:40",
+    "clips": [
+      {
+        "start": 802.64,
+        "end": 824.31,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2347.19,
+        "end": 2399.97,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1039.02,
+        "end": 1059.96,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 433.34,
+        "end": 456.96,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1856.0,
+        "end": 1877.14,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261224-0340": {
+    "processed_at": "2026-12-24T04:29:14.380597+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "HOY CONTINUAMOS GTA VI HASTA LA MADRUGADA 2026-12-24 03:40",
+    "clips": [
+      {
+        "start": 1908.47,
+        "end": 1939.08,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1317.26,
+        "end": 1339.92,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2020.31,
+        "end": 2044.19,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1998.59,
+        "end": 2020.27,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 410.32,
+        "end": 454.22,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261224-0340": {
+    "processed_at": "2026-12-24T04:29:14.401161+00:00",
+    "campaign": "reydelacity",
+    "title": "HOY TOCA IRL EN LAS CALLES DE NUEVA YORK 😈 2026-12-24 03:40",
+    "clips": [
+      {
+        "start": 2343.3,
+        "end": 2382.96,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1589.84,
+        "end": 1610.72,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 379.7,
+        "end": 401.4,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1949.42,
+        "end": 1970.1,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1274.22,
+        "end": 1294.66,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "soypan::live-soypan-20261224-0340": {
+    "processed_at": "2026-12-24T04:29:14.421524+00:00",
+    "campaign": "soypan",
+    "title": "SE PERDIO EL RANCHO 2026-12-24 03:40",
+    "clips": [
+      {
+        "start": 123.96,
+        "end": 181.01,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1284.14,
+        "end": 1309.56,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2175.2,
+        "end": 2196.12,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1199.78,
+        "end": 1222.12,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2130.0,
+        "end": 2151.26,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
