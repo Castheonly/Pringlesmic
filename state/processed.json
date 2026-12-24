@@ -38316,5 +38316,42 @@
     "title": "SE PERDIO EL RANCHO",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261224-0928": {
+    "processed_at": "2026-12-24T10:18:10.240073+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "HOY CONTINUAMOS GTA VI HASTA LA MADRUGADA 2026-12-24 09:28",
+    "clips": [
+      {
+        "start": 253.83,
+        "end": 313.83000000000004,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2290.41,
+        "end": 2312.11,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 903.6,
+        "end": 925.22,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 214.87,
+        "end": 251.86,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2317.85,
+        "end": 2338.64,
+        "title": "",
+        "score": 10
+      }
+    ]
   }
 }
