@@ -1,10 +1,5 @@
 [
   {
-    "campaign": "katycardona",
-    "started": 1797262220,
-    "until": "2026-12-14T20:03:06+00:00"
-  },
-  {
     "campaign": "andresaguirreceo",
     "started": 1797293135,
     "until": "2026-12-15T00:18:55+00:00"
@@ -1378,5 +1373,10 @@
     "campaign": "momoladinastia",
     "started": 1798140233,
     "until": "2026-12-24T19:33:27+00:00"
+  },
+  {
+    "campaign": "momoladinastia",
+    "started": 1798140233,
+    "until": "2026-12-24T20:24:39+00:00"
   }
 ]
