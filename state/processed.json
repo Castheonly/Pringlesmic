@@ -37102,10 +37102,10 @@
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "escueladenada::5kNBAwMB7M0": {
-    "processed_at": "2026-12-23T23:33:04.066121+00:00",
+    "processed_at": "2026-12-24T00:25:55.054230+00:00",
     "campaign": "escueladenada",
     "title": "La razón por la que Marvel ya no saca buenas películas",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "reydelacity::live-reydelacity-20261223-2040": {
@@ -37301,10 +37301,10 @@
     ]
   },
   "yt-uclrbnb5::waOeV6kv49I": {
-    "processed_at": "2026-12-23T23:33:04.135247+00:00",
+    "processed_at": "2026-12-24T00:25:55.081492+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "LA NAVIDAD ES DE POBRES",
-    "attempts": 1,
+    "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "lasapaaaaa::live-lasapaaaaa-20261223-2318": {
