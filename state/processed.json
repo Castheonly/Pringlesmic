@@ -37993,5 +37993,122 @@
     "title": "maggiepepe - Videos sorted by Date",
     "attempts": 1,
     "error": "No se descargó maggiepepe_preview"
+  },
+  "chanty::live-chanty-20261224-0445": {
+    "processed_at": "2026-12-24T05:34:07.890102+00:00",
+    "campaign": "chanty",
+    "title": "🐴 NOCHE CON EL CABALLO, MAÑANA CALI. SE VIENEN FERIAS | 🎄🐖🔥 2026-12-24 04:45",
+    "clips": [
+      {
+        "start": 0.0,
+        "end": 22.11,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 145.13,
+        "end": 175.01,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 58.75,
+        "end": 79.31,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 102.49,
+        "end": 123.91,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 81.55,
+        "end": 102.11,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261224-0445": {
+    "processed_at": "2026-12-24T05:34:07.920343+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "HOY CONTINUAMOS GTA VI HASTA LA MADRUGADA 2026-12-24 04:45",
+    "clips": [
+      {
+        "start": 536.93,
+        "end": 574.65,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 454.93,
+        "end": 475.77,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 600.74,
+        "end": 621.99,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 197.59,
+        "end": 229.93,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 59.82,
+        "end": 84.39,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261224-0445": {
+    "processed_at": "2026-12-24T05:34:08.117490+00:00",
+    "campaign": "reydelacity",
+    "title": "HOY TOCA IRL EN LAS CALLES DE NUEVA YORK 😈 2026-12-24 04:45",
+    "clips": []
+  },
+  "soypan::live-soypan-20261224-0445": {
+    "processed_at": "2026-12-24T05:34:08.146384+00:00",
+    "campaign": "soypan",
+    "title": "SE PERDIO EL RANCHO 2026-12-24 04:45",
+    "clips": [
+      {
+        "start": 1400.9,
+        "end": 1437.69,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1662.83,
+        "end": 1683.47,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 25.7,
+        "end": 50.28,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 185.43,
+        "end": 205.82,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 115.25,
+        "end": 136.17,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
