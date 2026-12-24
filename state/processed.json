@@ -38110,5 +38110,55 @@
         "score": 7
       }
     ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261224-0550": {
+    "processed_at": "2026-12-24T06:37:34.972861+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "HOY CONTINUAMOS GTA VI HASTA LA MADRUGADA 2026-12-24 05:50",
+    "clips": [
+      {
+        "start": 2317.33,
+        "end": 2339.08,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 785.16,
+        "end": 808.9,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1882.81,
+        "end": 1904.4,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2257.32,
+        "end": 2277.9,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 198.86,
+        "end": 221.45,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "soypan::live-soypan-20261224-0550": {
+    "processed_at": "2026-12-24T06:37:35.007545+00:00",
+    "campaign": "soypan",
+    "title": "SE PERDIO EL RANCHO 2026-12-24 05:50",
+    "clips": [
+      {
+        "start": 0.56,
+        "end": 60.56,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
