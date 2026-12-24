@@ -37676,5 +37676,153 @@
         "score": 5
       }
     ]
+  },
+  "chanty::live-chanty-20261224-0235": {
+    "processed_at": "2026-12-24T03:24:14.390289+00:00",
+    "campaign": "chanty",
+    "title": "NOCHE CON EL CABALLO 🐴🔥 ¡MAÑANA ESTAMOS EN CALI EN FERIAS! 🎄 | EL REY DEL IRL 👑🇨🇴 2026-12-24 02:34",
+    "clips": [
+      {
+        "start": 326.8,
+        "end": 360.1,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2225.11,
+        "end": 2245.51,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2145.22,
+        "end": 2166.36,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1806.72,
+        "end": 1829.4,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 541.87,
+        "end": 562.21,
+        "title": "",
+        "score": 8
+      }
+    ]
+  },
+  "lasapaaaaa::live-lasapaaaaa-20261224-0235": {
+    "processed_at": "2026-12-24T03:24:14.413602+00:00",
+    "campaign": "lasapaaaaa",
+    "title": "HOY CONTINUAMOS GTA VI HASTA LA MADRUGADA 2026-12-24 02:34",
+    "clips": [
+      {
+        "start": 1913.06,
+        "end": 1937.2,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1871.68,
+        "end": 1895.36,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 740.07,
+        "end": 760.84,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2241.91,
+        "end": 2271.0,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1479.51,
+        "end": 1503.56,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261224-0235": {
+    "processed_at": "2026-12-24T03:24:14.437138+00:00",
+    "campaign": "reydelacity",
+    "title": "HOY TOCA IRL EN LAS CALLES DE NUEVA YORK 😈 2026-12-24 02:34",
+    "clips": [
+      {
+        "start": 1809.9,
+        "end": 1830.66,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1681.36,
+        "end": 1701.38,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 14.52,
+        "end": 37.17,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1787.0,
+        "end": 1807.26,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 687.18,
+        "end": 709.28,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "samulx::live-samulx-20261224-0235": {
+    "processed_at": "2026-12-24T03:24:14.460212+00:00",
+    "campaign": "samulx",
+    "title": "Petareño suelto en MARACAIBO 2026-12-24 02:34",
+    "clips": [
+      {
+        "start": 2301.7,
+        "end": 2325.08,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2000.11,
+        "end": 2020.67,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1976.2,
+        "end": 1998.77,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 787.25,
+        "end": 815.56,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2048.22,
+        "end": 2108.22,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
