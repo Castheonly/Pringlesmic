@@ -38473,10 +38473,10 @@
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "alofokeradioshow::bDR2nv8yMBM": {
-    "processed_at": "2026-12-25T19:56:30.677623+00:00",
+    "processed_at": "2026-12-25T21:21:58.048271+00:00",
     "campaign": "alofokeradioshow",
     "title": "SE UNEN A LA META LOS PARTICIPANTES DE LA CASA DE ALOFOKE 3",
-    "attempts": 1,
-    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+    "attempts": 2,
+    "error": "ERROR: [youtube] bDR2nv8yMBM: This content isn’t available."
   }
 }
