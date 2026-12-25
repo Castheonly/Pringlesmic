@@ -38466,10 +38466,10 @@
     ]
   },
   "yt-uclrbnb5::9Xjm9aES1lM": {
-    "processed_at": "2026-12-25T00:18:25.679468+00:00",
+    "processed_at": "2026-12-25T04:22:32.921651+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "PICA QUIERE LA MUJER DE FINCHE",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
