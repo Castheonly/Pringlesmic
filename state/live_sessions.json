@@ -2,11 +2,6 @@
   {
     "campaign": "soypan",
     "started": 1797387496,
-    "until": "2026-12-16T06:25:35+00:00"
-  },
-  {
-    "campaign": "soypan",
-    "started": 1797387496,
     "until": "2026-12-16T07:16:47+00:00"
   },
   {
@@ -1173,5 +1168,10 @@
     "campaign": "soypan",
     "started": 1798247091,
     "until": "2026-12-26T05:43:10+00:00"
+  },
+  {
+    "campaign": "soypan",
+    "started": 1798247091,
+    "until": "2026-12-26T06:35:48+00:00"
   }
 ]
