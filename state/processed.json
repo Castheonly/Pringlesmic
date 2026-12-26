@@ -39074,5 +39074,42 @@
         "score": 6
       }
     ]
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261226-2211": {
+    "processed_at": "2026-12-26T22:37:50.166501+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "CLASE DE INTELIGENCIA FINANCIERA 2026-12-26 22:11",
+    "clips": [
+      {
+        "start": 991.95,
+        "end": 1013.89,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 696.98,
+        "end": 723.85,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 126.44,
+        "end": 148.82,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 374.35,
+        "end": 394.51,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 342.93,
+        "end": 365.39,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
