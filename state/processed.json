@@ -38478,5 +38478,42 @@
     "title": "SE UNEN A LA META LOS PARTICIPANTES DE LA CASA DE ALOFOKE 3",
     "attempts": 2,
     "error": "ERROR: [youtube] bDR2nv8yMBM: This content isn’t available."
+  },
+  "chanty::live-chanty-20261226-0055": {
+    "processed_at": "2026-12-26T01:41:13.465607+00:00",
+    "campaign": "chanty",
+    "title": "DE ROSE POR CALI EN MI NUEVO CARRO | FELIZ NAVIDAD MUCHACHOS 2026-12-26 00:55",
+    "clips": [
+      {
+        "start": 544.7,
+        "end": 566.55,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 184.0,
+        "end": 204.4,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 205.38,
+        "end": 228.24,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 984.42,
+        "end": 1004.65,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 803.22,
+        "end": 825.5,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
