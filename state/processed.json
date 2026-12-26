@@ -38781,5 +38781,79 @@
         "score": 8
       }
     ]
+  },
+  "chanty::live-chanty-20261226-0442": {
+    "processed_at": "2026-12-26T05:32:07.061518+00:00",
+    "campaign": "chanty",
+    "title": "DE ROSE POR CALI EN MI NUEVO CARRO | FELIZ NAVIDAD MUCHACHOS 2026-12-26 04:42",
+    "clips": [
+      {
+        "start": 49.18,
+        "end": 73.36,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 74.14,
+        "end": 96.1,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 167.17,
+        "end": 186.69,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 111.84,
+        "end": 133.49,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 24.69,
+        "end": 47.96,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "soypan::live-soypan-20261226-0442": {
+    "processed_at": "2026-12-26T05:32:07.085989+00:00",
+    "campaign": "soypan",
+    "title": "ARMANDO CASITAS CON EDWIN 2026-12-26 04:42",
+    "clips": [
+      {
+        "start": 2246.24,
+        "end": 2266.3,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2279.52,
+        "end": 2301.18,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1252.32,
+        "end": 1272.56,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2045.37,
+        "end": 2065.54,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1311.3,
+        "end": 1331.61,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
