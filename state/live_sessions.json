@@ -1,10 +1,5 @@
 [
   {
-    "campaign": "soypan",
-    "started": 1797387496,
-    "until": "2026-12-16T08:59:07+00:00"
-  },
-  {
     "campaign": "westcol",
     "started": 1797533266,
     "until": "2026-12-17T19:00:51+00:00"
@@ -1173,5 +1168,10 @@
     "campaign": "soypan",
     "started": 1798247091,
     "until": "2026-12-26T08:12:01+00:00"
+  },
+  {
+    "campaign": "andresaguirreceo",
+    "started": 1798313270,
+    "until": "2026-12-26T19:32:59+00:00"
   }
 ]
