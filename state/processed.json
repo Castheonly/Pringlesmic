@@ -38473,11 +38473,11 @@
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "alofokeradioshow::bDR2nv8yMBM": {
-    "processed_at": "2026-12-25T21:21:58.048271+00:00",
+    "processed_at": "2026-12-26T01:59:49.281921+00:00",
     "campaign": "alofokeradioshow",
     "title": "SE UNEN A LA META LOS PARTICIPANTES DE LA CASA DE ALOFOKE 3",
-    "attempts": 2,
-    "error": "ERROR: [youtube] bDR2nv8yMBM: This content isn’t available."
+    "attempts": 3,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "chanty::live-chanty-20261226-0055": {
     "processed_at": "2026-12-26T01:41:13.465607+00:00",
@@ -38522,5 +38522,42 @@
     "title": "DE ROSE POR CALI EN MI NUEVO CARRO | FELIZ NAVIDAD MUCHACHOS",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "soypan::01a2afe1-0b38-7e86-85d5-61f4c7ffb265": {
+    "processed_at": "2026-12-26T01:59:49.317061+00:00",
+    "campaign": "soypan",
+    "title": "FELIZ NAVIDAD PLEBESS",
+    "clips": [
+      {
+        "start": 663.16,
+        "end": 683.47,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2304.24,
+        "end": 2331.12,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 383.46,
+        "end": 404.74,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 891.1,
+        "end": 912.34,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 240.5,
+        "end": 261.24,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
