@@ -39111,5 +39111,42 @@
         "score": 8
       }
     ]
+  },
+  "andresaguirreceo::01a2b47c-da78-78a2-914a-0557b1b258d9": {
+    "processed_at": "2026-12-26T23:47:44.093315+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "CLASE DE INTELIGENCIA FINANCIERA",
+    "clips": [
+      {
+        "start": 519.6,
+        "end": 542.1,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 446.76,
+        "end": 470.16,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 73.11,
+        "end": 95.26,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 0.0,
+        "end": 21.22,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 380.06,
+        "end": 401.32,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
