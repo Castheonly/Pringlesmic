@@ -38899,5 +38899,42 @@
         "score": 8
       }
     ]
+  },
+  "soypan::live-soypan-20261226-0635": {
+    "processed_at": "2026-12-26T07:21:59.939394+00:00",
+    "campaign": "soypan",
+    "title": "ARMANDO CASITAS CON EDWIN 2026-12-26 06:35",
+    "clips": [
+      {
+        "start": 1555.84,
+        "end": 1591.76,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1765.5,
+        "end": 1814.54,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1727.88,
+        "end": 1748.6,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1353.08,
+        "end": 1374.52,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2033.38,
+        "end": 2055.14,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
