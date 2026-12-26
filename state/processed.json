@@ -38559,5 +38559,79 @@
         "score": 7
       }
     ]
+  },
+  "chanty::live-chanty-20261226-0147": {
+    "processed_at": "2026-12-26T02:33:58.156010+00:00",
+    "campaign": "chanty",
+    "title": "DE ROSE POR CALI EN MI NUEVO CARRO | FELIZ NAVIDAD MUCHACHOS 2026-12-26 01:47",
+    "clips": [
+      {
+        "start": 1944.68,
+        "end": 1968.65,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1968.65,
+        "end": 2009.86,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1911.51,
+        "end": 1932.87,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1100.33,
+        "end": 1160.33,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2165.78,
+        "end": 2198.85,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "soypan::live-soypan-20261226-0147": {
+    "processed_at": "2026-12-26T02:33:58.176979+00:00",
+    "campaign": "soypan",
+    "title": "FELIZ NAVIDAD PLEBESS 2026-12-26 01:47",
+    "clips": [
+      {
+        "start": 2038.18,
+        "end": 2059.19,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1691.16,
+        "end": 1712.08,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1744.35,
+        "end": 1764.49,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2291.42,
+        "end": 2312.66,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2324.48,
+        "end": 2357.74,
+        "title": "",
+        "score": 10
+      }
+    ]
   }
 }
