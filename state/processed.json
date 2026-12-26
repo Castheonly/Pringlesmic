@@ -38862,5 +38862,42 @@
     "title": "VALU TALKS ABOUT THE MOMENT THAT LED TO HER EXPULSION FROM LA CASA DE ALOFOKE 3",
     "attempts": 1,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "soypan::live-soypan-20261226-0543": {
+    "processed_at": "2026-12-26T06:29:59.189977+00:00",
+    "campaign": "soypan",
+    "title": "ARMANDO CASITAS CON EDWIN 2026-12-26 05:43",
+    "clips": [
+      {
+        "start": 169.95,
+        "end": 192.72,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1474.38,
+        "end": 1494.65,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 73.08,
+        "end": 93.1,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1243.06,
+        "end": 1263.74,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1217.79,
+        "end": 1238.7,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
