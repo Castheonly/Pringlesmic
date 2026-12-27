@@ -39708,5 +39708,42 @@
         "score": 5
       }
     ]
+  },
+  "westcol::live-westcol-20261227-2112": {
+    "processed_at": "2026-12-27T21:58:55.076108+00:00",
+    "campaign": "westcol",
+    "title": "SE NOS FUE DICIEMBRE MUCHACHOS 2026-12-27 21:12",
+    "clips": [
+      {
+        "start": 1813.68,
+        "end": 1839.38,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 205.97,
+        "end": 228.03,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 668.96,
+        "end": 691.22,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1647.6,
+        "end": 1668.29,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1730.38,
+        "end": 1753.62,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
