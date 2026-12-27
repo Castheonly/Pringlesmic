@@ -39634,5 +39634,42 @@
     "title": "Chatroulette con Fernanfloo 10 Años Después",
     "attempts": 1,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "westcol::live-westcol-20261227-1924": {
+    "processed_at": "2026-12-27T20:13:47.583211+00:00",
+    "campaign": "westcol",
+    "title": "SE NOS FUE DICIEMBRE MUCHACHOS 2026-12-27 19:24",
+    "clips": [
+      {
+        "start": 1059.12,
+        "end": 1119.12,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 907.67,
+        "end": 950.88,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1725.88,
+        "end": 1777.41,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 820.98,
+        "end": 854.32,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 854.32,
+        "end": 875.07,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
