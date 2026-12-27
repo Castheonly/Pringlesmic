@@ -39259,5 +39259,42 @@
         "score": 10
       }
     ]
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261227-0241": {
+    "processed_at": "2026-12-27T02:49:54.681034+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "Jugando con mi hijo 2026-12-27 02:40",
+    "clips": [
+      {
+        "start": 8.26,
+        "end": 29.1,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 33.48,
+        "end": 54.34,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 191.57,
+        "end": 251.57,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 101.79,
+        "end": 123.22,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 123.22,
+        "end": 183.22,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
