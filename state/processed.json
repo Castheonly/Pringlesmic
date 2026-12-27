@@ -39627,5 +39627,12 @@
     "title": "SE NOS FUE DICIEMBRE MUCHACHOS",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "ibaillanos::OSXjhRuMP_E": {
+    "processed_at": "2026-12-27T19:26:13.703519+00:00",
+    "campaign": "ibaillanos",
+    "title": "Chatroulette con Fernanfloo 10 Años Después",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
