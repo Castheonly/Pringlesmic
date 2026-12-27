@@ -39583,5 +39583,42 @@
     "title": "REYDELACITY EN EL PARTY MÁS GRANDE DE PR CON YOVNGCHIMI",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "westcol::live-westcol-20261227-1831": {
+    "processed_at": "2026-12-27T19:18:48.069315+00:00",
+    "campaign": "westcol",
+    "title": "SE NOS FUE DICIEMBRE MUCHACHOS 2026-12-27 18:31",
+    "clips": [
+      {
+        "start": 21.3,
+        "end": 41.96,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 41.96,
+        "end": 74.66,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 505.5,
+        "end": 531.88,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 74.66,
+        "end": 104.56,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 405.92,
+        "end": 430.95,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
