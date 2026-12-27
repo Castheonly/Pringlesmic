@@ -39303,5 +39303,42 @@
     "title": "CLASE DE INTELIGENCIA FINANCIERA",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "chanty::01a2b544-6480-74e3-ab8a-0abdf1692d24": {
+    "processed_at": "2026-12-27T03:53:51.724884+00:00",
+    "campaign": "chanty",
+    "title": "DE ROSE POR CALI EN MI NUEVO CARRO | FELIZ NAVIDAD MUCHACHOS",
+    "clips": [
+      {
+        "start": 288.08,
+        "end": 313.01,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 484.44,
+        "end": 544.44,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 656.41,
+        "end": 677.94,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 734.33,
+        "end": 785.71,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 677.94,
+        "end": 723.9,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
