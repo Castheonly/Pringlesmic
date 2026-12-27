@@ -39384,5 +39384,42 @@
     "title": "CASINITO NOCTURNO YICO YICO",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "soypan::live-soypan-20261227-0541": {
+    "processed_at": "2026-12-27T05:56:17.004130+00:00",
+    "campaign": "soypan",
+    "title": "CASINITO NOCTURNO YICO YICO 2026-12-27 05:41",
+    "clips": [
+      {
+        "start": 547.57,
+        "end": 568.22,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 29.66,
+        "end": 57.64,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 211.4,
+        "end": 231.59,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 451.08,
+        "end": 471.28,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 153.95,
+        "end": 174.47,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
