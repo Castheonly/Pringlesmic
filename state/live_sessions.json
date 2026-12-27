@@ -2,16 +2,6 @@
   {
     "campaign": "westcol",
     "started": 1797533266,
-    "until": "2026-12-17T19:00:51+00:00"
-  },
-  {
-    "campaign": "reydelacity",
-    "started": 1797533278,
-    "until": "2026-12-17T19:00:51+00:00"
-  },
-  {
-    "campaign": "westcol",
-    "started": 1797533266,
     "until": "2026-12-17T20:04:07+00:00"
   },
   {
@@ -1243,5 +1233,10 @@
     "campaign": "westcol",
     "started": 1798396302,
     "until": "2026-12-27T18:31:59+00:00"
+  },
+  {
+    "campaign": "westcol",
+    "started": 1798396302,
+    "until": "2026-12-27T19:24:46+00:00"
   }
 ]
