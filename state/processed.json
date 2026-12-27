@@ -39495,5 +39495,42 @@
         "score": 7
       }
     ]
+  },
+  "reydelacity::live-reydelacity-20261227-0856": {
+    "processed_at": "2026-12-27T09:43:04.578462+00:00",
+    "campaign": "reydelacity",
+    "title": "REYDELACITY EN EL PARTY MÁS GRANDE DE PR CON YOVNGCHIMI 2026-12-27 08:55",
+    "clips": [
+      {
+        "start": 273.6,
+        "end": 295.36,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1651.53,
+        "end": 1693.26,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 231.84,
+        "end": 264.74,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 849.34,
+        "end": 870.06,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 899.78,
+        "end": 959.78,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
