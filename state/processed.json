@@ -39340,5 +39340,42 @@
         "score": 5
       }
     ]
+  },
+  "soypan::live-soypan-20261227-0446": {
+    "processed_at": "2026-12-27T05:35:38.369328+00:00",
+    "campaign": "soypan",
+    "title": "CASINITO NOCTURNO YICO YICO 2026-12-27 04:46",
+    "clips": [
+      {
+        "start": 721.66,
+        "end": 752.95,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1280.08,
+        "end": 1340.08,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1235.24,
+        "end": 1258.22,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 965.95,
+        "end": 1025.95,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 776.06,
+        "end": 798.56,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
