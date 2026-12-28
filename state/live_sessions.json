@@ -2,31 +2,6 @@
   {
     "campaign": "westcol",
     "started": 1797533266,
-    "until": "2026-12-18T02:48:50+00:00"
-  },
-  {
-    "campaign": "reydelacity",
-    "started": 1797533278,
-    "until": "2026-12-18T02:48:50+00:00"
-  },
-  {
-    "campaign": "chanty",
-    "started": 1797536434,
-    "until": "2026-12-18T02:48:50+00:00"
-  },
-  {
-    "campaign": "katycardona",
-    "started": 1797558753,
-    "until": "2026-12-18T02:48:50+00:00"
-  },
-  {
-    "campaign": "bigligas",
-    "started": 1797534625,
-    "until": "2026-12-18T02:48:50+00:00"
-  },
-  {
-    "campaign": "westcol",
-    "started": 1797533266,
     "until": "2026-12-18T03:58:15+00:00"
   },
   {
@@ -1148,5 +1123,20 @@
     "campaign": "katycardona",
     "started": 1798418410,
     "until": "2026-12-28T02:40:18+00:00"
+  },
+  {
+    "campaign": "soypan",
+    "started": 1798425845,
+    "until": "2026-12-28T03:34:21+00:00"
+  },
+  {
+    "campaign": "katycardona",
+    "started": 1798418410,
+    "until": "2026-12-28T03:34:22+00:00"
+  },
+  {
+    "campaign": "chanty",
+    "started": 1798426841,
+    "until": "2026-12-28T03:34:22+00:00"
   }
 ]
