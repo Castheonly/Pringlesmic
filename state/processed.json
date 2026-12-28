@@ -39789,5 +39789,42 @@
         "score": 5
       }
     ]
+  },
+  "katycardona::live-katycardona-20261228-0049": {
+    "processed_at": "2026-12-28T01:41:32.086980+00:00",
+    "campaign": "katycardona",
+    "title": "Volvimos al barrio visitando a mi familia!! 2026-12-28 00:49",
+    "clips": [
+      {
+        "start": 903.62,
+        "end": 930.81,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 20.3,
+        "end": 45.06,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1577.18,
+        "end": 1597.84,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1094.42,
+        "end": 1154.29,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1050.67,
+        "end": 1077.39,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
