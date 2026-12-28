@@ -39900,5 +39900,116 @@
         "score": 7
       }
     ]
+  },
+  "chanty::live-chanty-20261228-0334": {
+    "processed_at": "2026-12-28T04:22:46.237204+00:00",
+    "campaign": "chanty",
+    "title": "CHUPI STREAM CON PIPE BUENO Y JESSI URIBE EN LA FERIA DE CALI 🎉🍺🕺I REY DEL IRL 👑🇨🇴 2026-12-28 03:34",
+    "clips": [
+      {
+        "start": 789.71,
+        "end": 810.18,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2147.65,
+        "end": 2168.94,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1023.47,
+        "end": 1043.49,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 744.88,
+        "end": 783.54,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 505.45,
+        "end": 526.21,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "katycardona::live-katycardona-20261228-0334": {
+    "processed_at": "2026-12-28T04:22:46.265774+00:00",
+    "campaign": "katycardona",
+    "title": "Volvimos al barrio visitando a mi familia!! 2026-12-28 03:34",
+    "clips": [
+      {
+        "start": 87.38,
+        "end": 136.34,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 6.42,
+        "end": 27.34,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 250.28,
+        "end": 310.28,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 398.96,
+        "end": 456.31,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 150.94,
+        "end": 186.76,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "soypan::live-soypan-20261228-0334": {
+    "processed_at": "2026-12-28T04:22:46.293886+00:00",
+    "campaign": "soypan",
+    "title": "IRL PASADO DE MIERDA 2026-12-28 03:34",
+    "clips": [
+      {
+        "start": 301.94,
+        "end": 324.16,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1924.36,
+        "end": 1946.1,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1502.92,
+        "end": 1556.0,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 248.58,
+        "end": 271.1,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1838.02,
+        "end": 1862.53,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
