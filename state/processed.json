@@ -40247,5 +40247,86 @@
         "score": 6
       }
     ]
+  },
+  "chanty::live-chanty-20261228-0647": {
+    "processed_at": "2026-12-28T07:36:01.212467+00:00",
+    "campaign": "chanty",
+    "title": "CHUPI STREAM CON PIPE BUENO Y JESSI URIBE EN LA FERIA DE CALI 🎉🍺🕺I REY DEL IRL 👑🇨🇴 2026-12-28 06:47",
+    "clips": [
+      {
+        "start": 968.44,
+        "end": 990.63,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1800.76,
+        "end": 1823.44,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 517.84,
+        "end": 539.84,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2103.97,
+        "end": 2125.13,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 549.48,
+        "end": 570.5,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "katycardona::live-katycardona-20261228-0647": {
+    "processed_at": "2026-12-28T07:36:01.248318+00:00",
+    "campaign": "katycardona",
+    "title": "Volvimos al barrio visitando a mi familia!! 2026-12-28 06:47",
+    "clips": [],
+    "note": "sin voz"
+  },
+  "soypan::live-soypan-20261228-0647": {
+    "processed_at": "2026-12-28T07:36:01.284924+00:00",
+    "campaign": "soypan",
+    "title": "IRL PASADO DE MIERDA 2026-12-28 06:47",
+    "clips": [
+      {
+        "start": 2224.2,
+        "end": 2245.1,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2134.0,
+        "end": 2156.58,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 327.24,
+        "end": 348.12,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1301.43,
+        "end": 1323.53,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 352.62,
+        "end": 372.96,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
