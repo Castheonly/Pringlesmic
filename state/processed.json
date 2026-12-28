@@ -39629,10 +39629,10 @@
     "note": "recortado en vivo"
   },
   "ibaillanos::OSXjhRuMP_E": {
-    "processed_at": "2026-12-27T20:42:50.211204+00:00",
+    "processed_at": "2026-12-28T00:56:32.795675+00:00",
     "campaign": "ibaillanos",
-    "title": "Chatroulette con Fernanfloo 10 Años Después",
-    "attempts": 2,
+    "title": "Omegle con Fernanfloo 10 Años Después",
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "westcol::live-westcol-20261227-1924": {
@@ -39752,5 +39752,42 @@
     "title": "SE NOS FUE DICIEMBRE MUCHACHOS 2026-12-27 22:04",
     "clips": [],
     "note": "sin grabación: ERROR: [kick:live] westcol: The channel is not currently live"
+  },
+  "katycardona::01a2ba17-2a10-7bef-afaf-7044c821f6e5": {
+    "processed_at": "2026-12-28T00:56:32.826758+00:00",
+    "campaign": "katycardona",
+    "title": "Volvimos al barrio visitando a mi familia!!",
+    "clips": [
+      {
+        "start": 330.21,
+        "end": 360.88,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 501.8,
+        "end": 524.32,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 580.32,
+        "end": 599.94,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 463.11,
+        "end": 484.38,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 549.76,
+        "end": 580.32,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
