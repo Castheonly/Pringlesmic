@@ -40396,5 +40396,42 @@
         "score": 8
       }
     ]
+  },
+  "soypan::live-soypan-20261228-0841": {
+    "processed_at": "2026-12-28T08:53:03.584283+00:00",
+    "campaign": "soypan",
+    "title": "CASINITO NOCTURNO 2026-12-28 08:41",
+    "clips": [
+      {
+        "start": 343.82,
+        "end": 366.09,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 411.99,
+        "end": 433.54,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 276.08,
+        "end": 299.84,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 94.08,
+        "end": 118.52,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 374.09,
+        "end": 394.39,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
