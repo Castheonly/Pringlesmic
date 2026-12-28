@@ -40328,5 +40328,73 @@
         "score": 7
       }
     ]
+  },
+  "chanty::live-chanty-20261228-0746": {
+    "processed_at": "2026-12-28T08:31:19.856037+00:00",
+    "campaign": "chanty",
+    "title": "CHUPI STREAM CON PIPE BUENO Y JESSI URIBE EN LA FERIA DE CALI 🎉🍺🕺I REY DEL IRL 👑🇨🇴 2026-12-28 07:46",
+    "clips": [
+      {
+        "start": 79.5,
+        "end": 121.12,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 0.5,
+        "end": 22.03,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 22.03,
+        "end": 46.84,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 53.72,
+        "end": 73.86,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "soypan::live-soypan-20261228-0746": {
+    "processed_at": "2026-12-28T08:31:19.888617+00:00",
+    "campaign": "soypan",
+    "title": "IRL PASADO DE MIERDA 2026-12-28 07:46",
+    "clips": [
+      {
+        "start": 2330.29,
+        "end": 2352.29,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2300.53,
+        "end": 2320.54,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2210.54,
+        "end": 2233.03,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2182.26,
+        "end": 2205.3,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1749.7,
+        "end": 1771.08,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
