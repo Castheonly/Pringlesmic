@@ -41096,10 +41096,10 @@
     "note": "recortado en vivo"
   },
   "yt-uclrbnb5::Cqoz9_7jhgE": {
-    "processed_at": "2026-12-29T21:22:49.923651+00:00",
+    "processed_at": "2026-12-29T22:25:58.683286+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "LA ALDEA EN FUEGO: ANUEL Y MYKE TOWERS SE ESTÁN TIRANDO",
-    "attempts": 1,
+    "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "katycardona::live-katycardona-20261229-2121": {
@@ -41173,6 +41173,43 @@
         "end": 2284.62,
         "title": "",
         "score": 10
+      }
+    ]
+  },
+  "momoladinastia::01a2c3be-5340-7901-a2d3-6c55f18a961f": {
+    "processed_at": "2026-12-29T22:25:58.653674+00:00",
+    "campaign": "momoladinastia",
+    "title": "FELIZ AÑO CABRAS",
+    "clips": [
+      {
+        "start": 243.73,
+        "end": 267.97,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1085.75,
+        "end": 1105.99,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 388.86,
+        "end": 409.44,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1555.45,
+        "end": 1576.67,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 956.82,
+        "end": 981.83,
+        "title": "",
+        "score": 7
       }
     ]
   }
