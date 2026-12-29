@@ -40858,5 +40858,42 @@
     "title": "IRL con La Cukis y Edwin",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "soypan::live-soypan-20261229-0743": {
+    "processed_at": "2026-12-29T08:18:07.559593+00:00",
+    "campaign": "soypan",
+    "title": "PILATES CON CUKIS Y EDWIN 2026-12-29 07:43",
+    "clips": [
+      {
+        "start": 1310.95,
+        "end": 1331.45,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 453.7,
+        "end": 475.49,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 505.28,
+        "end": 525.62,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 551.98,
+        "end": 572.44,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1351.12,
+        "end": 1411.12,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
