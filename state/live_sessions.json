@@ -1,35 +1,5 @@
 [
   {
-    "campaign": "katycardona",
-    "started": 1797625529,
-    "until": "2026-12-18T20:33:21+00:00"
-  },
-  {
-    "campaign": "katycardona",
-    "started": 1797625529,
-    "until": "2026-12-18T21:25:32+00:00"
-  },
-  {
-    "campaign": "katycardona",
-    "started": 1797625529,
-    "until": "2026-12-18T22:19:49+00:00"
-  },
-  {
-    "campaign": "katycardona",
-    "started": 1797625529,
-    "until": "2026-12-18T23:12:26+00:00"
-  },
-  {
-    "campaign": "katycardona",
-    "started": 1797625529,
-    "until": "2026-12-19T00:03:57+00:00"
-  },
-  {
-    "campaign": "katycardona",
-    "started": 1797625529,
-    "until": "2026-12-19T00:56:28+00:00"
-  },
-  {
     "campaign": "andresaguirreceo",
     "started": 1797652280,
     "until": "2026-12-19T03:52:54+00:00"
@@ -1123,5 +1093,10 @@
     "campaign": "soypan",
     "started": 1798425845,
     "until": "2026-12-28T08:41:30+00:00"
+  },
+  {
+    "campaign": "katycardona",
+    "started": 1798507613,
+    "until": "2026-12-29T01:57:42+00:00"
   }
 ]
