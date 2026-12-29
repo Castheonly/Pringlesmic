@@ -40491,5 +40491,42 @@
     "title": "No se imaginan lo que tengo que contarles!!",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "katycardona::live-katycardona-20261229-0249": {
+    "processed_at": "2026-12-29T03:37:27.492722+00:00",
+    "campaign": "katycardona",
+    "title": "No se imaginan lo que tengo que contarles!! 2026-12-29 02:49",
+    "clips": [
+      {
+        "start": 2087.19,
+        "end": 2109.12,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1507.03,
+        "end": 1529.25,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 635.29,
+        "end": 666.63,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1325.85,
+        "end": 1349.16,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 732.07,
+        "end": 792.07,
+        "title": "",
+        "score": 10
+      }
+    ]
   }
 }
