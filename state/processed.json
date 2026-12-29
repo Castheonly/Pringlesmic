@@ -40528,5 +40528,116 @@
         "score": 10
       }
     ]
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261229-0343": {
+    "processed_at": "2026-12-29T04:36:04.584924+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "CLASE DE INTELIGENCIA FINANCIERA 2026-12-29 03:43",
+    "clips": [
+      {
+        "start": 245.8,
+        "end": 266.12,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 627.46,
+        "end": 649.98,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 590.08,
+        "end": 610.9,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2109.78,
+        "end": 2169.78,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 297.29,
+        "end": 318.53,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "katycardona::live-katycardona-20261229-0343": {
+    "processed_at": "2026-12-29T04:36:04.605968+00:00",
+    "campaign": "katycardona",
+    "title": "No se imaginan lo que tengo que contarles!! 2026-12-29 03:43",
+    "clips": [
+      {
+        "start": 2299.16,
+        "end": 2319.88,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1370.68,
+        "end": 1393.96,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 368.56,
+        "end": 393.16,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1673.03,
+        "end": 1733.03,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2084.41,
+        "end": 2106.75,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "soypan::live-soypan-20261229-0343": {
+    "processed_at": "2026-12-29T04:36:04.627322+00:00",
+    "campaign": "soypan",
+    "title": "PILATES CON CUKIS Y EDWIN 2026-12-29 03:43",
+    "clips": [
+      {
+        "start": 2335.27,
+        "end": 2358.44,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 2198.07,
+        "end": 2248.78,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2158.57,
+        "end": 2179.01,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2127.21,
+        "end": 2149.23,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 2099.76,
+        "end": 2120.19,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
