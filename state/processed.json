@@ -40639,5 +40639,86 @@
         "score": 7
       }
     ]
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261229-0452": {
+    "processed_at": "2026-12-29T05:40:08.049706+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "CLASE DE INTELIGENCIA FINANCIERA 2026-12-29 04:52",
+    "clips": [
+      {
+        "start": 1405.7,
+        "end": 1427.28,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1121.36,
+        "end": 1141.59,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2150.02,
+        "end": 2170.54,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2271.74,
+        "end": 2294.23,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2297.71,
+        "end": 2318.35,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "katycardona::live-katycardona-20261229-0452": {
+    "processed_at": "2026-12-29T05:40:08.079396+00:00",
+    "campaign": "katycardona",
+    "title": "No se imaginan lo que tengo que contarles!! 2026-12-29 04:52",
+    "clips": [],
+    "note": "sin grabación: ERROR: [kick:live] katycardona: Failed to download m3u8 information: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)"
+  },
+  "soypan::live-soypan-20261229-0452": {
+    "processed_at": "2026-12-29T05:40:08.108805+00:00",
+    "campaign": "soypan",
+    "title": "PILATES CON CUKIS Y EDWIN 2026-12-29 04:52",
+    "clips": [
+      {
+        "start": 281.05,
+        "end": 302.24,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1979.83,
+        "end": 2000.29,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 442.92,
+        "end": 463.0,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 802.16,
+        "end": 822.56,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 227.39,
+        "end": 247.64,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
