@@ -41101,5 +41101,79 @@
     "title": "LA ALDEA EN FUEGO: ANUEL Y MYKE TOWERS SE ESTÁN TIRANDO",
     "attempts": 1,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "katycardona::live-katycardona-20261229-2121": {
+    "processed_at": "2026-12-29T22:08:30.741991+00:00",
+    "campaign": "katycardona",
+    "title": "Repartiendo regalos a los niños ❤️❤️😍 2026-12-29 21:21",
+    "clips": [
+      {
+        "start": 1962.06,
+        "end": 1983.16,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 316.13,
+        "end": 340.34,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 353.17,
+        "end": 413.17,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 16.7,
+        "end": 38.12,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 79.72,
+        "end": 108.0,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261229-2121": {
+    "processed_at": "2026-12-29T22:08:30.763445+00:00",
+    "campaign": "reydelacity",
+    "title": "🟥 El MEJOR STREAMER 👑 🟥 LA GANGA 💯 🟥 FELIZ NAVIDAD 🎄 🟥 TEAM KABRA 🐐 🟥 MODO KABRA 🔥 🟥 2027 PRIME 🚀 🟥 REPÚBLICA DOMINICANA 🟥 NEW YORK 🗽 🟥 2026-12-29 21:21",
+    "clips": [
+      {
+        "start": 396.49,
+        "end": 431.51,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1745.72,
+        "end": 1768.97,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 478.69,
+        "end": 498.83,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 365.91,
+        "end": 386.03,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2262.18,
+        "end": 2284.62,
+        "title": "",
+        "score": 10
+      }
+    ]
   }
 }
