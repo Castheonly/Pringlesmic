@@ -40720,5 +40720,79 @@
         "score": 6
       }
     ]
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261229-0551": {
+    "processed_at": "2026-12-29T06:39:09.044789+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "CLASE DE INTELIGENCIA FINANCIERA 2026-12-29 05:50",
+    "clips": [
+      {
+        "start": 2139.82,
+        "end": 2163.52,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 127.5,
+        "end": 150.0,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 201.28,
+        "end": 221.54,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1669.32,
+        "end": 1690.02,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2234.6,
+        "end": 2256.62,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "soypan::live-soypan-20261229-0551": {
+    "processed_at": "2026-12-29T06:39:09.068682+00:00",
+    "campaign": "soypan",
+    "title": "PILATES CON CUKIS Y EDWIN 2026-12-29 05:50",
+    "clips": [
+      {
+        "start": 2231.24,
+        "end": 2252.82,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1907.12,
+        "end": 1928.96,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 258.14,
+        "end": 278.26,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 337.72,
+        "end": 360.08,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 419.66,
+        "end": 440.31,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
