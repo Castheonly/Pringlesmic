@@ -40447,5 +40447,42 @@
     "title": "LA ALDEA EN FUEGO! COSCU LE TIRA A KENDO!",
     "attempts": 1,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "katycardona::live-katycardona-20261229-0157": {
+    "processed_at": "2026-12-29T02:44:01.881324+00:00",
+    "campaign": "katycardona",
+    "title": "No se imaginan lo que tengo que contarles!! 2026-12-29 01:57",
+    "clips": [
+      {
+        "start": 718.02,
+        "end": 739.08,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 202.0,
+        "end": 224.0,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 2112.3,
+        "end": 2139.06,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 94.08,
+        "end": 114.86,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 840.49,
+        "end": 861.34,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
