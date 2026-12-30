@@ -41957,5 +41957,42 @@
         "score": 6
       }
     ]
+  },
+  "westcol::live-westcol-20261230-2210": {
+    "processed_at": "2026-12-30T22:57:03.818663+00:00",
+    "campaign": "westcol",
+    "title": "ULTIMO STREAM DEL AÑO 2026-12-30 22:10",
+    "clips": [
+      {
+        "start": 759.08,
+        "end": 783.24,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1015.36,
+        "end": 1039.06,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 293.5,
+        "end": 314.44,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 682.96,
+        "end": 708.98,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 272.32,
+        "end": 293.5,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
