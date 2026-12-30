@@ -41434,5 +41434,79 @@
         "score": 8
       }
     ]
+  },
+  "chanty::live-chanty-20261230-0121": {
+    "processed_at": "2026-12-30T02:09:18.149616+00:00",
+    "campaign": "chanty",
+    "title": "SOBREVIVIENDO EN LA MODELO ⛓️ / EL REY DEL IRL 👑🇨🇴 2026-12-30 01:21",
+    "clips": [
+      {
+        "start": 1889.22,
+        "end": 1910.78,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1918.82,
+        "end": 1967.56,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 346.0,
+        "end": 367.04,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 3.58,
+        "end": 25.88,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1767.66,
+        "end": 1787.68,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261230-0121": {
+    "processed_at": "2026-12-30T02:09:18.171024+00:00",
+    "campaign": "reydelacity",
+    "title": "🟥 El MEJOR STREAMER 👑 🟥 LA GANGA 💯 🟥 FELIZ NAVIDAD 🎄 🟥 TEAM KABRA 🐐 🟥 MODO KABRA 🔥 🟥 2027 PRIME 🚀 🟥 REPÚBLICA DOMINICANA 🟥 NEW YORK 🗽 🟥 2026-12-30 01:21",
+    "clips": [
+      {
+        "start": 510.06,
+        "end": 548.66,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 551.42,
+        "end": 569.06,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 69.29,
+        "end": 90.57,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 475.46,
+        "end": 501.38,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 18.95,
+        "end": 41.04,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
