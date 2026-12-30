@@ -41795,5 +41795,42 @@
     "title": "🎄HACIENDO CASAS DE JENGIBRE🎄 CON ZHAMI🎄",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "soypan::live-soypan-20261230-0609": {
+    "processed_at": "2026-12-30T06:53:54.326028+00:00",
+    "campaign": "soypan",
+    "title": "PAN QUIERO ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y EST 2026-12-30 06:09",
+    "clips": [
+      {
+        "start": 1852.32,
+        "end": 1872.96,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 48.98,
+        "end": 108.97999999999999,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 872.38,
+        "end": 893.56,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 205.34,
+        "end": 226.55,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1778.68,
+        "end": 1809.26,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
