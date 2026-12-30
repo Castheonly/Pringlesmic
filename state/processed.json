@@ -41626,5 +41626,116 @@
         "score": 7
       }
     ]
+  },
+  "jaywheelerpr::live-jaywheelerpr-20261230-0412": {
+    "processed_at": "2026-12-30T04:58:21.675624+00:00",
+    "campaign": "jaywheelerpr",
+    "title": "🎄HACIENDO CASAS DE JENGIBRE🎄 CON ZHAMI🎄 2026-12-30 04:12",
+    "clips": [
+      {
+        "start": 401.7,
+        "end": 424.06,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 856.0,
+        "end": 877.42,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 262.15,
+        "end": 319.08,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 602.51,
+        "end": 624.84,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 644.58,
+        "end": 704.58,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "katycardona::live-katycardona-20261230-0412": {
+    "processed_at": "2026-12-30T04:58:21.713986+00:00",
+    "campaign": "katycardona",
+    "title": "Vendiendo Kanquiña en las calles de Cali! 2026-12-30 04:12",
+    "clips": [
+      {
+        "start": 1748.71,
+        "end": 1768.97,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1703.92,
+        "end": 1725.46,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1779.13,
+        "end": 1800.59,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1807.66,
+        "end": 1828.97,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1547.21,
+        "end": 1567.68,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "soypan::live-soypan-20261230-0412": {
+    "processed_at": "2026-12-30T04:58:21.752387+00:00",
+    "campaign": "soypan",
+    "title": "PAN QUIERO ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y EST 2026-12-30 04:12",
+    "clips": [
+      {
+        "start": 2084.5,
+        "end": 2106.34,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1932.18,
+        "end": 1952.2,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2356.4,
+        "end": 2376.8,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2125.42,
+        "end": 2149.66,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1766.84,
+        "end": 1826.84,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
