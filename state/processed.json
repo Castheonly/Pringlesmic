@@ -41832,5 +41832,42 @@
         "score": 7
       }
     ]
+  },
+  "soypan::live-soypan-20261230-0700": {
+    "processed_at": "2026-12-30T07:49:31.660840+00:00",
+    "campaign": "soypan",
+    "title": "PAN QUIERO ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y EST 2026-12-30 06:59",
+    "clips": [
+      {
+        "start": 2379.83,
+        "end": 2399.74,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 352.44,
+        "end": 373.08,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1607.72,
+        "end": 1628.52,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 746.46,
+        "end": 766.8,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1653.11,
+        "end": 1677.07,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
