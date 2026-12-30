@@ -2,21 +2,6 @@
   {
     "campaign": "lasapaaaaa",
     "started": 1797716656,
-    "until": "2026-12-20T01:59:45+00:00"
-  },
-  {
-    "campaign": "samulx",
-    "started": 1797718426,
-    "until": "2026-12-20T01:59:45+00:00"
-  },
-  {
-    "campaign": "chanty",
-    "started": 1797716308,
-    "until": "2026-12-20T01:59:45+00:00"
-  },
-  {
-    "campaign": "lasapaaaaa",
-    "started": 1797716656,
     "until": "2026-12-20T03:03:15+00:00"
   },
   {
@@ -1118,5 +1103,10 @@
     "campaign": "chanty",
     "started": 1798591982,
     "until": "2026-12-30T01:21:51+00:00"
+  },
+  {
+    "campaign": "chanty",
+    "started": 1798591982,
+    "until": "2026-12-30T02:20:05+00:00"
   }
 ]
