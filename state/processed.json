@@ -41994,5 +41994,79 @@
         "score": 7
       }
     ]
+  },
+  "reydelacity::live-reydelacity-20261230-2302": {
+    "processed_at": "2026-12-30T23:49:52.961516+00:00",
+    "campaign": "reydelacity",
+    "title": "🟩 El MEJOR STREAMER 👑 🟩 REBRANDING💯 🟩 FELIZ NAVIDAD 🎄 🟩 TEAM KABRA 🐐 🟩 LA GANGA 💯 🔥 🟩 2027 PRIME 🚀 🟩 REPÚBLICA DOMINICANA 🇩🇴 🟩 NEW YORK 🗽 2026-12-30 23:02",
+    "clips": [
+      {
+        "start": 1782.67,
+        "end": 1804.55,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 503.94,
+        "end": 524.66,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2171.5,
+        "end": 2191.96,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2241.64,
+        "end": 2263.21,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 2201.46,
+        "end": 2221.54,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "westcol::live-westcol-20261230-2302": {
+    "processed_at": "2026-12-30T23:49:52.985011+00:00",
+    "campaign": "westcol",
+    "title": "ULTIMO STREAM DEL AÑO 2026-12-30 23:02",
+    "clips": [
+      {
+        "start": 2141.63,
+        "end": 2176.52,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2179.24,
+        "end": 2199.42,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2111.35,
+        "end": 2141.63,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 213.59,
+        "end": 235.21,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1454.38,
+        "end": 1476.97,
+        "title": "",
+        "score": 10
+      }
+    ]
   }
 }
