@@ -41913,5 +41913,12 @@
     "title": "EL BOMBARDEO DE CUBA EXPLICADO",
     "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "westcol::01a2c8c8-7898-7619-a29e-1e830dd9669b": {
+    "processed_at": "2026-12-30T22:07:29.934702+00:00",
+    "campaign": "westcol",
+    "title": "ULTIMO STREAM DEL AÑO",
+    "clips": [],
+    "note": "recortado en vivo"
   }
 }
