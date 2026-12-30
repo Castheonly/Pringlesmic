@@ -41552,5 +41552,79 @@
         "score": 5
       }
     ]
+  },
+  "jaywheelerpr::live-jaywheelerpr-20261230-0316": {
+    "processed_at": "2026-12-30T04:01:25.610125+00:00",
+    "campaign": "jaywheelerpr",
+    "title": "🎄HACIENDO CASAS DE JENGIBRE🎄 CON ZHAMI🎄 2026-12-30 03:16",
+    "clips": [
+      {
+        "start": 140.28,
+        "end": 161.34,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 645.2,
+        "end": 665.48,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 864.12,
+        "end": 885.76,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2127.08,
+        "end": 2147.31,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 399.75,
+        "end": 420.01,
+        "title": "",
+        "score": 10
+      }
+    ]
+  },
+  "soypan::live-soypan-20261230-0316": {
+    "processed_at": "2026-12-30T04:01:25.633781+00:00",
+    "campaign": "soypan",
+    "title": "PAN QUIERO ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y EST 2026-12-30 03:16",
+    "clips": [
+      {
+        "start": 945.4,
+        "end": 965.58,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1282.14,
+        "end": 1307.17,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1315.86,
+        "end": 1375.86,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 865.47,
+        "end": 888.08,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1624.12,
+        "end": 1646.74,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
