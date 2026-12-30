@@ -41908,10 +41908,10 @@
     ]
   },
   "yt-uclrbnb5::uO911ZxIOiQ": {
-    "processed_at": "2026-12-30T16:10:43.389616+00:00",
+    "processed_at": "2026-12-30T20:14:18.933121+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "EL BOMBARDEO DE CUBA EXPLICADO",
-    "attempts": 1,
+    "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
