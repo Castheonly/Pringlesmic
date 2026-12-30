@@ -41360,5 +41360,79 @@
         "score": 10
       }
     ]
+  },
+  "momoladinastia::live-momoladinastia-20261230-0015": {
+    "processed_at": "2026-12-30T01:10:54.366151+00:00",
+    "campaign": "momoladinastia",
+    "title": "FELIZ AÑO CABRAS 2026-12-30 00:15",
+    "clips": [
+      {
+        "start": 308.76,
+        "end": 329.6,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 380.43,
+        "end": 403.27,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 118.67,
+        "end": 138.92,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 347.68,
+        "end": 370.07,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 732.28,
+        "end": 792.28,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20261230-0015": {
+    "processed_at": "2026-12-30T01:10:54.389854+00:00",
+    "campaign": "reydelacity",
+    "title": "🟥 El MEJOR STREAMER 👑 🟥 LA GANGA 💯 🟥 FELIZ NAVIDAD 🎄 🟥 TEAM KABRA 🐐 🟥 MODO KABRA 🔥 🟥 2027 PRIME 🚀 🟥 REPÚBLICA DOMINICANA 🟥 NEW YORK 🗽 🟥 2026-12-30 00:15",
+    "clips": [
+      {
+        "start": 122.08,
+        "end": 176.21,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 1304.99,
+        "end": 1364.99,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 180.91,
+        "end": 240.91,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 337.49,
+        "end": 367.96,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1563.82,
+        "end": 1597.37,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
