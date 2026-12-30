@@ -41515,5 +41515,42 @@
     "title": "CHUPISTREAM CON PIPE BUENO Y JESSI URIBE EN LAS FERIA CALI",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "chanty::live-chanty-20261230-0220": {
+    "processed_at": "2026-12-30T03:10:08.091178+00:00",
+    "campaign": "chanty",
+    "title": "CAÍMOS PRESO DE NUEVO ESTAMOS EN LA PICOTA ⛓️ / EL REY DE LAS CELDAS 🇨🇴👑 2026-12-30 02:19",
+    "clips": [
+      {
+        "start": 458.9,
+        "end": 479.6,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1400.48,
+        "end": 1423.04,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1319.5,
+        "end": 1342.54,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1537.96,
+        "end": 1558.38,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 498.76,
+        "end": 558.76,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
