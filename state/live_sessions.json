@@ -1018,5 +1018,20 @@
     "campaign": "katycardona",
     "started": 1798678371,
     "until": "2026-12-31T02:36:11+00:00"
+  },
+  {
+    "campaign": "westcol",
+    "started": 1798664911,
+    "until": "2026-12-31T03:34:34+00:00"
+  },
+  {
+    "campaign": "soypan",
+    "started": 1798685726,
+    "until": "2026-12-31T03:34:34+00:00"
+  },
+  {
+    "campaign": "katycardona",
+    "started": 1798678371,
+    "until": "2026-12-31T03:34:34+00:00"
   }
 ]
