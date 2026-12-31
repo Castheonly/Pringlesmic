@@ -42806,5 +42806,42 @@
         "score": 7
       }
     ]
+  },
+  "chanty::live-chanty-20261231-2312": {
+    "processed_at": "2026-12-31T23:37:57.375365+00:00",
+    "campaign": "chanty",
+    "title": "FALTAN 5 PA’ LAS 12 🎆 / ÚLTIMO IRL DEL AÑO CON EL CUCHO 👴🏼 | EL REY DEL IRL 👑 2026-12-31 23:12",
+    "clips": [
+      {
+        "start": 400.54,
+        "end": 422.88,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 641.54,
+        "end": 664.26,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 449.54,
+        "end": 473.82,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 943.42,
+        "end": 964.12,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 50.0,
+        "end": 71.9,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
