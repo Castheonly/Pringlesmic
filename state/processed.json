@@ -42341,5 +42341,116 @@
         "score": 9
       }
     ]
+  },
+  "katycardona::live-katycardona-20261231-0334": {
+    "processed_at": "2026-12-31T04:22:51.923718+00:00",
+    "campaign": "katycardona",
+    "title": "Vendiendo Kanquiña en las calles de Cali! Parte 2 2026-12-31 03:34",
+    "clips": [
+      {
+        "start": 864.35,
+        "end": 884.53,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 921.2,
+        "end": 981.2,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 2158.18,
+        "end": 2218.18,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 253.87,
+        "end": 275.09,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 218.57,
+        "end": 239.63,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "soypan::live-soypan-20261231-0334": {
+    "processed_at": "2026-12-31T04:22:51.958722+00:00",
+    "campaign": "soypan",
+    "title": "PAN QUIERO ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y EST 2026-12-31 03:34",
+    "clips": [
+      {
+        "start": 1167.33,
+        "end": 1214.33,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 454.92,
+        "end": 476.12,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1976.27,
+        "end": 2022.92,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 421.16,
+        "end": 441.96,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 1871.22,
+        "end": 1891.88,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "westcol::live-westcol-20261231-0334": {
+    "processed_at": "2026-12-31T04:22:51.998739+00:00",
+    "campaign": "westcol",
+    "title": "ULTIMO STREAM DEL AÑO 2026-12-31 03:34",
+    "clips": [
+      {
+        "start": 1201.2,
+        "end": 1261.2,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 879.8,
+        "end": 939.8,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1400.86,
+        "end": 1460.86,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1319.19,
+        "end": 1341.95,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 73.96,
+        "end": 94.04,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
