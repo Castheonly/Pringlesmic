@@ -42732,5 +42732,42 @@
     "title": "DESPIDIENDO EL AÑO CON LOS VILLANOS",
     "attempts": 2,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "chanty::live-chanty-20261231-2127": {
+    "processed_at": "2026-12-31T22:16:00.835690+00:00",
+    "campaign": "chanty",
+    "title": "CHUPISTREAM CON PIPE BUENO Y JESSI URIBE EN LAS FERIA CALI 2026-12-31 21:27",
+    "clips": [
+      {
+        "start": 1156.29,
+        "end": 1176.87,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 828.16,
+        "end": 860.15,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1218.81,
+        "end": 1240.05,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 199.18,
+        "end": 220.06,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1654.5,
+        "end": 1678.14,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
