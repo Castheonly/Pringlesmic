@@ -42651,5 +42651,79 @@
         "score": 5
       }
     ]
+  },
+  "andresaguirreceo::live-andresaguirreceo-20261231-0647": {
+    "processed_at": "2026-12-31T07:36:00.559717+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "MI MARRANADA EN CHIGORODO 2026-12-31 06:47",
+    "clips": [
+      {
+        "start": 508.97,
+        "end": 532.27,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 433.99,
+        "end": 457.28,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 457.28,
+        "end": 478.58,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 726.25,
+        "end": 754.73,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 271.77,
+        "end": 331.77,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "soypan::live-soypan-20261231-0647": {
+    "processed_at": "2026-12-31T07:36:00.585105+00:00",
+    "campaign": "soypan",
+    "title": "PAN QUIERO ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y ESTO Y EST 2026-12-31 06:47",
+    "clips": [
+      {
+        "start": 1216.61,
+        "end": 1239.99,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 91.83,
+        "end": 112.15,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1242.52,
+        "end": 1262.71,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 613.74,
+        "end": 635.1,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 69.03,
+        "end": 89.87,
+        "title": "",
+        "score": 7
+      }
+    ]
   }
 }
