@@ -42267,5 +42267,79 @@
     "title": "Vendiendo Kanquiña en las calles de Cali! Parte 2",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "katycardona::live-katycardona-20261231-0236": {
+    "processed_at": "2026-12-31T03:23:17.216445+00:00",
+    "campaign": "katycardona",
+    "title": "Vendiendo Kanquiña en las calles de Cali! Parte 2 2026-12-31 02:36",
+    "clips": [
+      {
+        "start": 29.9,
+        "end": 52.3,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 729.47,
+        "end": 750.03,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 833.52,
+        "end": 854.21,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 488.18,
+        "end": 510.12,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 913.07,
+        "end": 934.23,
+        "title": "",
+        "score": 9
+      }
+    ]
+  },
+  "westcol::live-westcol-20261231-0236": {
+    "processed_at": "2026-12-31T03:23:17.251437+00:00",
+    "campaign": "westcol",
+    "title": "ULTIMO STREAM DEL AÑO 2026-12-31 02:36",
+    "clips": [
+      {
+        "start": 515.79,
+        "end": 536.31,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1738.28,
+        "end": 1758.96,
+        "title": "",
+        "score": 10
+      },
+      {
+        "start": 2326.62,
+        "end": 2349.0,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 494.17,
+        "end": 515.31,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1902.38,
+        "end": 1931.82,
+        "title": "",
+        "score": 9
+      }
+    ]
   }
 }
