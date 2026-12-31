@@ -2,21 +2,6 @@
   {
     "campaign": "reydelacity",
     "started": 1797814543,
-    "until": "2026-12-21T03:37:26+00:00"
-  },
-  {
-    "campaign": "lasapaaaaa",
-    "started": 1797802830,
-    "until": "2026-12-21T03:37:26+00:00"
-  },
-  {
-    "campaign": "chanty",
-    "started": 1797800653,
-    "until": "2026-12-21T03:37:26+00:00"
-  },
-  {
-    "campaign": "reydelacity",
-    "started": 1797814543,
     "until": "2026-12-21T04:45:18+00:00"
   },
   {
@@ -1033,5 +1018,20 @@
     "campaign": "katycardona",
     "started": 1798678371,
     "until": "2026-12-31T03:34:34+00:00"
+  },
+  {
+    "campaign": "westcol",
+    "started": 1798664911,
+    "until": "2026-12-31T04:38:58+00:00"
+  },
+  {
+    "campaign": "soypan",
+    "started": 1798685726,
+    "until": "2026-12-31T04:38:58+00:00"
+  },
+  {
+    "campaign": "andresaguirreceo",
+    "started": 1798689087,
+    "until": "2026-12-31T04:38:58+00:00"
   }
 ]
