@@ -42850,5 +42850,42 @@
     "title": "CHUPISTREAM CON PIPE BUENO Y JESSI URIBE EN LAS FERIA CALI",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "soypan::live-soypan-20270101-0356": {
+    "processed_at": "2027-01-01T04:43:30.951857+00:00",
+    "campaign": "soypan",
+    "title": "FELIZ AÑO NUEVO VENGAN STREAM MUY CORTO 2027-01-01 03:56",
+    "clips": [
+      {
+        "start": 1745.58,
+        "end": 1766.03,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1556.65,
+        "end": 1578.69,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 2364.05,
+        "end": 2384.53,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 2311.24,
+        "end": 2332.81,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1525.18,
+        "end": 1553.81,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
