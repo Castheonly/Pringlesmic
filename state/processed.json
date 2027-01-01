@@ -42990,5 +42990,42 @@
     "title": "MI MARRANADA EN CHIGORODO",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "andresaguirreceo::live-andresaguirreceo-20270101-2155": {
+    "processed_at": "2027-01-01T22:42:20.146589+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "MI MARRANADA EN CHIGORODO 2027-01-01 21:55",
+    "clips": [
+      {
+        "start": 1514.56,
+        "end": 1535.08,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1657.6,
+        "end": 1677.8,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1181.79,
+        "end": 1202.1,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1606.76,
+        "end": 1634.52,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1273.18,
+        "end": 1310.72,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
