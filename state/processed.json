@@ -42969,5 +42969,19 @@
         "score": 5
       }
     ]
+  },
+  "ibaillanos::YNYBn1bnd_o": {
+    "processed_at": "2027-01-01T21:10:24.132324+00:00",
+    "campaign": "ibaillanos",
+    "title": "Volví a mi Antiguo Colegio",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
+  },
+  "yt-uclrbnb5::7dD6F9A_91s": {
+    "processed_at": "2027-01-01T21:10:24.173553+00:00",
+    "campaign": "yt-uclrbnb5",
+    "title": "GALLO Y CHENTE RECIBEN EL 2027",
+    "attempts": 1,
+    "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   }
 }
