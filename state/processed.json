@@ -42938,5 +42938,36 @@
     "title": "FELIZ AÑO!!!!",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "jaywheelerpr::01a2cfee-07c8-715b-baf2-cac8f396e946": {
+    "processed_at": "2027-01-01T12:56:14.008281+00:00",
+    "campaign": "jaywheelerpr",
+    "title": "FELIZ AÑO!!!!",
+    "clips": [
+      {
+        "start": 96.46,
+        "end": 151.19,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 172.19,
+        "end": 207.43,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 0.59,
+        "end": 40.59,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 46.15,
+        "end": 80.78,
+        "title": "",
+        "score": 5
+      }
+    ]
   }
 }
