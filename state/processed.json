@@ -43027,5 +43027,42 @@
         "score": 8
       }
     ]
+  },
+  "andresaguirreceo::live-andresaguirreceo-20270101-2248": {
+    "processed_at": "2027-01-01T23:35:31.029904+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "empezó 2027 en chigorodo 2027-01-01 22:47",
+    "clips": [
+      {
+        "start": 1678.73,
+        "end": 1738.73,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1424.05,
+        "end": 1474.85,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2169.0,
+        "end": 2201.48,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2037.51,
+        "end": 2059.76,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1990.24,
+        "end": 2015.45,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
