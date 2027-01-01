@@ -42894,5 +42894,42 @@
     "title": "FELIZ AÑO NUEVO VENGAN STREAM MUY CORTO",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "jaywheelerpr::live-jaywheelerpr-20270101-0711": {
+    "processed_at": "2027-01-01T07:57:06.594630+00:00",
+    "campaign": "jaywheelerpr",
+    "title": "FELIZ AÑO!!!! 2027-01-01 07:11",
+    "clips": [
+      {
+        "start": 1024.87,
+        "end": 1064.27,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1634.02,
+        "end": 1656.56,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1064.27,
+        "end": 1107.7,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1292.6,
+        "end": 1316.35,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1111.68,
+        "end": 1171.68,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
