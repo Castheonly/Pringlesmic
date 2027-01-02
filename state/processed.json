@@ -43367,5 +43367,42 @@
         "score": 10
       }
     ]
+  },
+  "katycardona::live-katycardona-20270102-0330": {
+    "processed_at": "2027-01-02T04:15:23.062223+00:00",
+    "campaign": "katycardona",
+    "title": "Nos vamos de viaje familiar ❤️ 2027-01-02 03:30",
+    "clips": [
+      {
+        "start": 117.62,
+        "end": 177.62,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 718.14,
+        "end": 741.9,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1118.24,
+        "end": 1139.16,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1196.32,
+        "end": 1217.74,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 18.05,
+        "end": 78.05,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
