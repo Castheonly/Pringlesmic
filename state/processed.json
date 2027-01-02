@@ -43404,5 +43404,49 @@
         "score": 6
       }
     ]
+  },
+  "chanty::live-chanty-20270102-0421": {
+    "processed_at": "2027-01-02T05:06:35.672917+00:00",
+    "campaign": "chanty",
+    "title": "NOCHE CHILL FELIZ AÑO MUCHACHOS 2027-01-02 04:20",
+    "clips": [
+      {
+        "start": 812.68,
+        "end": 837.65,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2368.59,
+        "end": 2389.73,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1466.25,
+        "end": 1490.26,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 1538.48,
+        "end": 1559.52,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2347.39,
+        "end": 2368.59,
+        "title": "",
+        "score": 7
+      }
+    ]
+  },
+  "katycardona::live-katycardona-20270102-0421": {
+    "processed_at": "2027-01-02T05:06:35.704113+00:00",
+    "campaign": "katycardona",
+    "title": "Nos vamos de viaje familiar ❤️ 2027-01-02 04:21",
+    "clips": [],
+    "note": "sin voz"
   }
 }
