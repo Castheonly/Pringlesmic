@@ -42971,17 +42971,17 @@
     ]
   },
   "ibaillanos::YNYBn1bnd_o": {
-    "processed_at": "2027-01-01T22:19:04.470327+00:00",
+    "processed_at": "2027-01-02T02:43:09.696248+00:00",
     "campaign": "ibaillanos",
     "title": "Volví a mi Antiguo Colegio",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "yt-uclrbnb5::7dD6F9A_91s": {
-    "processed_at": "2027-01-01T22:19:04.496284+00:00",
+    "processed_at": "2027-01-02T02:43:09.778485+00:00",
     "campaign": "yt-uclrbnb5",
     "title": "GALLO Y CHENTE RECIBEN EL 2027",
-    "attempts": 2,
+    "attempts": 3,
     "error": "YouTube bloqueó la descarga desde GitHub. Solución: agrega el secret YT_COOKIES con las cookies de una cuenta de YouTube (ver GUIA.md, sección 'Si algo falla')."
   },
   "andresaguirreceo::01a2d33a-21a0-7da9-9773-e6ddbcb3c132": {
@@ -43256,5 +43256,42 @@
     "title": "STREAM CON LAJA👹⚫El MEJOR STREAMER 👑 ⚫ FELIZ AÑO NUEVO 🎆 ⚫ TEAM KABRA 🐐 ⚫ LA GANGA 🔥 💎 ⚫ 2027 PRIME 🚀 ⚫ REPÚBLICA DOMINICANA 🇩🇴 ⚫",
     "clips": [],
     "note": "recortado en vivo"
+  },
+  "katycardona::01a2d411-18e0-773f-b5ad-f67d71c1a5ef": {
+    "processed_at": "2027-01-02T02:43:09.737303+00:00",
+    "campaign": "katycardona",
+    "title": "Nos vamos de viaje familiar ❤️",
+    "clips": [
+      {
+        "start": 2190.51,
+        "end": 2238.74,
+        "title": "",
+        "score": 7
+      },
+      {
+        "start": 2327.78,
+        "end": 2348.37,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 797.35,
+        "end": 822.01,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 763.69,
+        "end": 785.63,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 2449.86,
+        "end": 2470.04,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
