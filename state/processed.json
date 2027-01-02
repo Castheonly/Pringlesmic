@@ -43448,5 +43448,42 @@
     "title": "Nos vamos de viaje familiar ❤️ 2027-01-02 04:21",
     "clips": [],
     "note": "sin voz"
+  },
+  "chanty::live-chanty-20270102-0512": {
+    "processed_at": "2027-01-02T05:48:54.120586+00:00",
+    "campaign": "chanty",
+    "title": "NOCHE CHILL FELIZ AÑO MUCHACHOS 2027-01-02 05:12",
+    "clips": [
+      {
+        "start": 1815.76,
+        "end": 1840.38,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 714.33,
+        "end": 734.54,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 518.05,
+        "end": 538.96,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 467.93,
+        "end": 489.29,
+        "title": "",
+        "score": 6
+      },
+      {
+        "start": 1840.38,
+        "end": 1863.98,
+        "title": "",
+        "score": 6
+      }
+    ]
   }
 }
