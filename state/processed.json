@@ -43064,5 +43064,79 @@
         "score": 6
       }
     ]
+  },
+  "andresaguirreceo::live-andresaguirreceo-20270101-2341": {
+    "processed_at": "2027-01-02T00:28:45.904532+00:00",
+    "campaign": "andresaguirreceo",
+    "title": "empezó 2027 en chigorodo 2027-01-01 23:41",
+    "clips": [
+      {
+        "start": 1732.64,
+        "end": 1792.64,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 699.82,
+        "end": 724.82,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 661.76,
+        "end": 696.8,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 762.5,
+        "end": 782.83,
+        "title": "",
+        "score": 5
+      },
+      {
+        "start": 883.62,
+        "end": 905.98,
+        "title": "",
+        "score": 5
+      }
+    ]
+  },
+  "reydelacity::live-reydelacity-20270101-2341": {
+    "processed_at": "2027-01-02T00:28:45.944112+00:00",
+    "campaign": "reydelacity",
+    "title": "STREAM CON LAJA👹⚫El MEJOR STREAMER 👑 ⚫ FELIZ AÑO NUEVO 🎆 ⚫ TEAM KABRA 🐐 ⚫ LA GANGA 🔥 💎 ⚫ 2027 PRIME 🚀 ⚫ REPÚBLICA DOMINICANA 🇩🇴 ⚫ 2027-01-01 23:41",
+    "clips": [
+      {
+        "start": 229.23,
+        "end": 251.07,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1969.86,
+        "end": 1990.74,
+        "title": "",
+        "score": 9
+      },
+      {
+        "start": 1350.89,
+        "end": 1372.19,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 440.38,
+        "end": 460.52,
+        "title": "",
+        "score": 8
+      },
+      {
+        "start": 1862.62,
+        "end": 1887.18,
+        "title": "",
+        "score": 8
+      }
+    ]
   }
 }
